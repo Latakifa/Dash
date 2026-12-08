@@ -1,0 +1,9 @@
+{
+  "enabledPlugins": {
+    "security-guidance@claude-plugins-official": true,
+    "android-skills@android-skills": true
+  },
+  "env": {
+    "SECURITY_REVIEW_MODEL": "claude-sonnet-5-5"
+  }
+}

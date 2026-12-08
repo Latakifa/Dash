@@ -1,0 +1,4 @@
+<resources>
+    <!-- Placeholder; replaced by the branded splash theme in step 2. -->
+    <style name="Theme.Dash" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

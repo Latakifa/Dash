@@ -1,0 +1,21 @@
+# Secrets / machine-specific
+local.properties
+*.jks
+*.keystore
+google-services.json
+
+# Gradle / build
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Claude local settings
+.claude/settings.local.json
