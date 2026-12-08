@@ -19,14 +19,14 @@ enum class PhoneError { Invalid, Network }
 
 @Immutable
 data class PhoneUiState(
-    /** Digits typed after "+254" (a leading 0 is tolerated). */
+    /** Digits after "+254"; a typed leading 0 is dropped. */
     val digits: String = "",
     val isSubmitting: Boolean = false,
     val error: PhoneError? = null,
     /** Set once when the OTP is sent; the screen navigates and calls [PhoneViewModel.onNavigated]. */
     val otpSent: OtpDestination? = null,
 ) {
-    val canSubmit: Boolean get() = !isSubmitting && digits.trimStart('0').length == KenyanPhoneNumber.LOCAL_DIGITS
+    val canSubmit: Boolean get() = !isSubmitting && digits.length == KenyanPhoneNumber.LOCAL_DIGITS
 }
 
 @HiltViewModel
@@ -41,7 +41,7 @@ class PhoneViewModel @Inject constructor(
         val digits = input.filter(Char::isDigit).let { d ->
             // Allow pasting "+254712..." or "254712...": drop the country code.
             if (d.length > 10 && d.startsWith("254")) d.substring(3) else d
-        }.take(10)
+        }.trimStart('0').take(KenyanPhoneNumber.LOCAL_DIGITS) // the +254 prefix replaces the trunk 0
         _state.update { it.copy(digits = digits, error = null) }
     }
 

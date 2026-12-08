@@ -26,8 +26,9 @@ class PhoneViewModelTest {
         assertTrue(vm.state.value.canSubmit)
     }
 
-    @Test fun leadingZeroIsAllowed() {
+    @Test fun leadingZeroIsDropped() {
         vm.onDigitsChange("0712345678")
+        assertEquals("712345678", vm.state.value.digits)
         assertTrue(vm.state.value.canSubmit)
     }
 

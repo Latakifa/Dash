@@ -96,7 +96,8 @@ internal fun OtpScreen(
             }
             BasicTextField(
                 state = field,
-                enabled = !state.isVerifying,
+                // readOnly (not disabled) keeps focus and the keyboard up while a code is checked.
+                readOnly = state.isVerifying,
                 inputTransformation = InputTransformation.maxLengthReject(OtpViewModel.CODE_LENGTH).then(DigitsOnly),
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
                 lineLimits = TextFieldLineLimits.SingleLine,
