@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dash logo mark (design/dash-mark.svg). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="46dp" android:height="49.5dp"
+    android:viewportWidth="246" android:viewportHeight="265">
+    <path android:fillType="evenOdd" android:pathData="M10,0 H113 A132.5,132.5 0 0 1 113,265 H10 A10,10 0 0 1 0,255 V194 H33 A11,11 0 0 0 33,172 H0 V74 H33 A11,11 0 0 0 33,52 H0 V10 A10,10 0 0 1 10,0 Z M124,212 L82.02,147.16 A50,50 0 1 1 165.98,147.16 Z M124,121 m-17,0 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="246" android:endY="265">
+                <item android:offset="0" android:color="#FF62E3A2" />
+                <item android:offset="1" android:color="#FF0E9F6E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

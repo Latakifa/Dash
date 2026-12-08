@@ -1,4 +1,12 @@
 <resources>
-    <!-- Placeholder; replaced by the branded splash theme in step 2. -->
-    <style name="Theme.Dash" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Dash" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/dash_window_background</item>
+    </style>
+
+    <!-- Launch theme: SplashScreen compat (API 24+). Swapped for Theme.Dash in MainActivity. -->
+    <style name="Theme.Dash.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/dash_window_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_mark</item>
+        <item name="postSplashScreenTheme">@style/Theme.Dash</item>
+    </style>
 </resources>

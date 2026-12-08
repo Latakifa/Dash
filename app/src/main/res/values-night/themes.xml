@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Dash" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/dash_window_background</item>
+    </style>
+</resources>
