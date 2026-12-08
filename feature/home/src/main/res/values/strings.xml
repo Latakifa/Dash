@@ -1,0 +1,4 @@
+<resources>
+    <string name="home_placeholder">You\'re signed in. The map arrives in the next step.</string>
+    <string name="home_sign_out">Sign out</string>
+</resources>
