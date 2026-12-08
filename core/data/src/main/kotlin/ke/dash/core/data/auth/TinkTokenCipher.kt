@@ -17,7 +17,7 @@ import javax.inject.Singleton
  */
 @Singleton
 class TinkTokenCipher @Inject constructor(
-    @ApplicationContext private val context: Context,
+    @param:ApplicationContext private val context: Context,
 ) : TokenCipher {
 
     private val aead: Aead by lazy {

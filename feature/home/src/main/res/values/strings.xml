@@ -1,4 +1,17 @@
 <resources>
-    <string name="home_placeholder">You\'re signed in. The map arrives in the next step.</string>
     <string name="home_sign_out">Sign out</string>
+    <string name="home_where_to">Where to?</string>
+    <string name="home_recenter">Show my location</string>
+    <string name="home_locating">Finding you…</string>
+
+    <string name="home_location_reason_title">Find your pickup faster</string>
+    <string name="home_location_reason_body">Dash uses your location to show your pickup point on the map and find riders near you.\n\nWe only use it while you\'re using the app. You can change this any time in Settings.</string>
+    <string name="home_location_allow">Allow location</string>
+    <string name="home_location_not_now">Not now</string>
+
+    <string name="home_location_off_banner">Location is off. You\'ll set your pickup by hand.</string>
+    <string name="home_location_unavailable_banner">Couldn\'t find you. Check that location is on.</string>
+    <string name="home_location_turn_on">Turn on</string>
+    <string name="home_location_open_settings">Settings</string>
+    <string name="home_location_retry">Retry</string>
 </resources>

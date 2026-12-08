@@ -33,7 +33,8 @@ plugins (`dash.android.application|library|compose|feature`, `dash.hilt`).
 - Features use only `:core:maps` interfaces and our own types. Never import MapLibre (or any map SDK)
   outside `:maps:osm`, and never depend on `:maps:*` from a feature or core module.
 - Never use `tile.openstreetmap.org` or public Nominatim. The style URL and key come from
-  `local.properties` (`MAPLIBRE_STYLE_URL`, `MAPLIBRE_API_KEY`).
+  `local.properties` (`MAPLIBRE_STYLE_URL`, `MAPLIBRE_API_KEY`; a `{key}` in the URL is replaced
+  by the key). HTTPS only; blank falls back to a tile-less style.
 - Always show OSM attribution on the map.
 
 ## Security rules

@@ -23,7 +23,7 @@ fun DashNavHost(signedIn: Boolean, navController: NavHostController = rememberNa
     val startSignedIn = remember { mutableStateOf(signedIn) }
     NavHost(navController, startDestination = if (startSignedIn.value) HomeDestination else AuthGraph) {
         authGraph(navController, onSignedIn = { navController.navigateClearingBackStack(HomeDestination) })
-        homeScreen()
+        homeScreen(onWhereTo = { /* destination search arrives in step 5 */ })
     }
     LaunchedEffect(signedIn) {
         val inAuth = navController.currentDestination?.hierarchy?.any { it.hasRoute<AuthGraph>() } == true

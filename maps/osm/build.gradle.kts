@@ -10,4 +10,6 @@ android {
 
 dependencies {
     implementation(project(":core:maps"))
+    implementation(libs.maplibre.android)
+    implementation(libs.androidx.lifecycle.runtime.compose)
 }

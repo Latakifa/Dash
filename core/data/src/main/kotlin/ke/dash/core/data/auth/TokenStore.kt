@@ -44,7 +44,7 @@ class EncryptedTokenStore @Inject constructor(
     private val dataStore: DataStore<Preferences>,
     private val cipher: TokenCipher,
     private val base64: Base64Codec,
-    @IoDispatcher private val io: CoroutineDispatcher,
+    @param:IoDispatcher private val io: CoroutineDispatcher,
 ) : TokenStore {
 
     override val token: Flow<String?> = dataStore.data

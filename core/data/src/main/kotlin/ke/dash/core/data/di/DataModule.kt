@@ -19,6 +19,8 @@ import ke.dash.core.data.auth.FakeAuthRepository
 import ke.dash.core.data.auth.TinkTokenCipher
 import ke.dash.core.data.auth.TokenCipher
 import ke.dash.core.data.auth.TokenStore
+import ke.dash.core.data.location.LocationRepository
+import ke.dash.core.data.location.PlatformLocationRepository
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import javax.inject.Qualifier
@@ -38,6 +40,7 @@ abstract class DataBindings {
     @Binds abstract fun tokenStore(impl: EncryptedTokenStore): TokenStore
     @Binds abstract fun tokenCipher(impl: TinkTokenCipher): TokenCipher
     @Binds abstract fun base64Codec(impl: AndroidBase64Codec): Base64Codec
+    @Binds abstract fun locationRepository(impl: PlatformLocationRepository): LocationRepository
 }
 
 @Module
