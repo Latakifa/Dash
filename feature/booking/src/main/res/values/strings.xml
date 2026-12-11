@@ -1,0 +1,154 @@
+<resources>
+    <string name="booking_search_placeholder">Where to?</string>
+    <string name="booking_search_title">Choose destination</string>
+    <string name="booking_choose_ride">Choose ride</string>
+    <string name="booking_boda_standard">Boda Standard</string>
+    <string name="booking_fare" translatable="false">KES %d</string>
+    <string name="booking_eta_distance">%1$d min · %2$.1f km</string>
+    <string name="booking_request_ride">Request Boda</string>
+    <string name="booking_requesting">Finding your rider…</string>
+    <string name="booking_route_loading">Finding the best route…</string>
+    <string name="booking_route_failed">Couldn\'t get a route. Check your connection and try again.</string>
+    <string name="booking_retry">Try again</string>
+    <string name="booking_too_far_title">Too far for a boda</string>
+    <string name="booking_too_far_body">Boda trips go up to %1$d km. This trip is %2$.1f km by road.</string>
+
+    <!-- Pickup -->
+    <string name="booking_back">Back</string>
+    <string name="booking_clear">Clear</string>
+    <string name="booking_change">Change</string>
+    <string name="booking_cancel">Cancel</string>
+    <string name="booking_current_location">Current location</string>
+    <string name="booking_set_pickup">Set pickup</string>
+    <string name="booking_finding_location">Finding your location…</string>
+    <string name="booking_pickup_placeholder">Search pickup point</string>
+    <string name="booking_use_current_location">Use current location</string>
+    <string name="booking_choose_on_map">Choose on map</string>
+    <string name="booking_tap_map_pickup">Tap the map to set your pickup</string>
+    <string name="booking_tap_map_destination">Tap the map to set your destination</string>
+    <string name="booking_pickup_suggestions">Pickup suggestions</string>
+    <string name="booking_popular_destinations">Popular destinations</string>
+    <string name="booking_recent">Recent</string>
+    <string name="booking_request_failed">Couldn\'t book the ride. Check your connection and try again.</string>
+    <string name="booking_set_pickup_for_fare">Set your pickup to see the fare.</string>
+
+    <!-- Location problem popup -->
+    <string name="booking_problem_denied_title">Dash can\'t see your location</string>
+    <string name="booking_problem_denied_body">Allow location so your rider can find you, or set your pickup yourself.</string>
+    <string name="booking_problem_blocked_title">Location permission is off</string>
+    <string name="booking_problem_blocked_body">Turn it on in Settings › Permissions › Location, or set your pickup yourself.</string>
+    <string name="booking_problem_off_title">Your phone\'s location is off</string>
+    <string name="booking_problem_off_body">Turn it on to use where you are, or set your pickup yourself.</string>
+    <string name="booking_problem_nofix_title">Couldn\'t find you</string>
+    <string name="booking_problem_nofix_body">We couldn\'t get your position. Try again near a window or outdoors, or set your pickup yourself.</string>
+    <string name="booking_problem_outside_title">Outside our service area</string>
+    <string name="booking_problem_outside_body">For now Dash picks up within 30 km of Murang\'a Town. Choose a pickup point in that area.</string>
+    <string name="booking_allow">Allow</string>
+    <string name="booking_settings">Settings</string>
+    <string name="booking_turn_on">Turn on</string>
+    <string name="booking_dismiss">Dismiss</string>
+
+    <!-- Saved places -->
+    <string name="saved_title">Saved places</string>
+    <string name="saved_home">Home</string>
+    <string name="saved_work">Work</string>
+    <string name="saved_add_home">Add home</string>
+    <string name="saved_add_work">Add work</string>
+    <string name="saved_other_places">Other places</string>
+    <string name="saved_add_place">Add a place</string>
+    <string name="saved_change_place">Change place</string>
+    <string name="saved_privacy">Saved on this phone only. Signing out removes them.</string>
+    <string name="saved_options">%1$s options</string>
+    <string name="saved_change">Change</string>
+    <string name="saved_remove">Remove</string>
+    <string name="saved_set_home">Set Home</string>
+    <string name="saved_set_work">Set Work</string>
+    <string name="saved_name_label">Name</string>
+    <string name="saved_name_hint">e.g. Mum\'s place</string>
+    <string name="saved_search_hint">Search for the place</string>
+    <string name="saved_map_hint">Can\'t find it? Choose on map and tap your gate. Riders see the exact spot.</string>
+    <string name="saved_tap_map">Tap the map at your gate</string>
+    <string name="saved_save_home">Save as Home</string>
+    <string name="saved_save_work">Save as Work</string>
+    <string name="saved_save_place">Save place</string>
+
+    <!-- Trip -->
+    <string name="trip_back_home">Back to home. Your trip continues.</string>
+    <string name="trip_finding">Finding your rider…</string>
+    <string name="trip_finding_body">Asking riders near you. This usually takes under a minute.</string>
+    <string name="trip_rider_coming">Your rider is on the way</string>
+    <string name="trip_rider_arrived">Your rider is here</string>
+    <string name="trip_meet_at">Meet at %1$s</string>
+    <string name="trip_minutes">%1$d min</string>
+    <string name="trip_here">Here</string>
+    <string name="trip_code_hint">Tell your rider this trip code before you get on</string>
+    <string name="trip_call">Call</string>
+    <string name="trip_call_rider">Call rider</string>
+    <string name="trip_message">Message</string>
+    <string name="trip_share">Share trip</string>
+    <string name="trip_safety">Safety</string>
+    <string name="trip_sos" translatable="false">SOS</string>
+    <string name="trip_contact_not_yet">Calling and messaging riders will work once Dash is live.</string>
+    <string name="trip_heading_to">Heading to %1$s</string>
+    <string name="trip_arrive_at">Arrive %1$s</string>
+    <string name="trip_left">%1$d min · %2$.1f km left · KES %3$d, cash</string>
+    <string name="trip_cash">Cash</string>
+    <string name="trip_cancel_request">Cancel request</string>
+    <string name="trip_cancel_ride">Cancel ride</string>
+    <string name="trip_cancel_title">Cancel this ride?</string>
+    <string name="trip_cancel_body">Your rider will be told straight away.</string>
+    <string name="trip_cancel_yes">Cancel ride</string>
+    <string name="trip_cancel_no">Keep ride</string>
+    <string name="trip_safety_call">Call 999</string>
+    <string name="trip_safety_call_body">Police, ambulance and fire</string>
+    <string name="trip_safety_send_to">Send trip to %1$s</string>
+    <string name="trip_safety_send_body">SMS with the rider, plate and route. You press send.</string>
+    <string name="trip_safety_share_other">Share trip another way</string>
+    <string name="trip_safety_share_other_body">WhatsApp or any app</string>
+    <string name="trip_safety_manage_contacts">Manage emergency contacts</string>
+    <string name="trip_safety_add_contacts">Add emergency contacts</string>
+
+    <!-- Emergency contacts -->
+    <string name="contacts_title">Emergency contacts</string>
+    <string name="contacts_intro">Up to %1$d people you trust. During a ride you can send them your trip in one tap. Dash never contacts them without you.</string>
+    <string name="contacts_add">Add from contacts</string>
+    <string name="contacts_type">Type a number</string>
+    <string name="contacts_phone">Phone number</string>
+    <string name="contacts_save">Save</string>
+    <string name="contacts_remove">Remove %1$s</string>
+    <string name="contacts_full">You have %1$d contacts, the most allowed. Remove one to add another.</string>
+    <string name="contacts_invalid">That doesn\'t look like a phone number.</string>
+    <string name="contacts_no_app">No contacts app found. Type the number instead.</string>
+    <string name="contacts_privacy">Saved on this phone only. Dash only reads the number you pick.</string>
+    <string name="trip_share_text">I\'m on a Dash boda with %1$s (%2$s, plate %3$s), from %4$s to %5$s.</string>
+    <string name="trip_share_text_no_rider">I\'ve booked a Dash boda from %1$s to %2$s.</string>
+    <string name="trip_no_app">No app on this phone can do that.</string>
+    <string name="trip_your_rider">your rider</string>
+    <string name="trip_arrived_at">You\'ve arrived at %1$s</string>
+    <string name="trip_summary">%1$s · %2$.1f km · %3$d min</string>
+    <string name="trip_total">Total</string>
+    <string name="trip_mpesa" translatable="false">M-Pesa</string>
+    <string name="trip_soon">Soon</string>
+    <string name="trip_pay_cash_body">Pay %1$s KES %2$d in cash.</string>
+    <string name="trip_rate_title">How was your ride with %1$s?</string>
+    <string name="trip_rate_star">%1$d of 5 stars</string>
+    <string name="trip_tag_safe">Safe riding</string>
+    <string name="trip_tag_on_time">On time</string>
+    <string name="trip_tag_friendly">Friendly</string>
+    <string name="trip_tag_helmet">Spare helmet</string>
+    <string name="trip_tag_route">Knew the way</string>
+    <string name="trip_note">Anything to add? (optional)</string>
+    <string name="trip_done">Done</string>
+    <string name="trip_skip_rating">Skip rating</string>
+    <string name="safety_intro">Help is one tap away, before and during every ride.</string>
+    <string name="safety_call_body">Police, ambulance and fire. Opens your phone\'s dialler.</string>
+    <string name="safety_contacts_none">Add people to send your trip to</string>
+    <string name="safety_contacts_some">%1$d saved</string>
+    <string name="safety_every_ride">On every ride</string>
+    <string name="safety_tip_plate">Check the plate and the rider\'s name match the app before you get on.</string>
+    <string name="safety_tip_code">Tell your rider the trip code. A rider who doesn\'t ask for it may not be yours.</string>
+    <string name="safety_tip_helmet">Wear the spare helmet your rider offers.</string>
+    <string name="safety_tip_share">Share your trip with someone you trust.</string>
+    <string name="safety_tip_sos">During a ride, the red SOS button calls 999.</string>
+    <string name="safety_footer">Dash never shares your trip without you.</string>
+</resources>

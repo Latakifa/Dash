@@ -9,4 +9,7 @@ android {
 dependencies {
     implementation(project(":core:data"))
     implementation(project(":core:maps"))
+    implementation(project(":core:model"))
+    implementation(project(":core:designsystem"))
+    implementation(libs.play.services.location)
 }

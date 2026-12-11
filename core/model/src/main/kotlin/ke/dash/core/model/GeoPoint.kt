@@ -10,5 +10,7 @@ data class GeoPoint(val latitude: Double, val longitude: Double) {
     companion object {
         /** Nairobi CBD (Kenyatta Avenue), used when the user's location is unknown. */
         val NairobiCbd = GeoPoint(-1.2864, 36.8172)
+        /** Murang'a Town, default starting point. */
+        val MurangaTown = GeoPoint(-0.7196, 37.1526)
     }
 }

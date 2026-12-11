@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kiswahili. Draft by Claude: have a native speaker in Murang'a check it before launch. -->
+<resources>
+    <string name="maps_osm_style_missing">Ramani haijawekwa. Weka MAPLIBRE_STYLE_URL kwenye local.properties.</string>
+</resources>

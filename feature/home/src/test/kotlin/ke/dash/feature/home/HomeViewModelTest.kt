@@ -2,12 +2,15 @@
 
 package ke.dash.feature.home
 
-import ke.dash.core.data.auth.AuthRepository
-import ke.dash.core.data.auth.OtpRequestResult
-import ke.dash.core.data.auth.VerifyOtpResult
 import ke.dash.core.data.location.LocationRepository
+import ke.dash.core.data.trip.TripRepository
+import ke.dash.core.maps.PlaceSearch
 import ke.dash.core.model.GeoPoint
-import ke.dash.core.model.PhoneNumber
+import ke.dash.core.model.PaymentMethod
+import ke.dash.core.model.Place
+import ke.dash.core.model.Route
+import ke.dash.core.model.Trip
+import ke.dash.core.model.TripStatus
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -26,29 +29,42 @@ import org.junit.Test
 
 class HomeViewModelTest {
     private val dispatcher = StandardTestDispatcher()
-    private val westlands = GeoPoint(-1.2676, 36.8108)
+    /** Near Mukuyu, inside the service area. */
+    private val mukuyu = GeoPoint(-0.7300, 37.1600)
+    private val westlands = GeoPoint(-1.2676, 36.8108) // Nairobi: outside the service area
+
+    private val murangaTown = Place("m", "Murang'a Town Centre", "Murang'a County", GeoPoint(-0.7196, 37.1526))
+    private val stage = Place("s", "Mukuyu Bus Station", "Stage", GeoPoint(-0.7302, 37.1603))
+    private val kenol = Place("k", "Kenol", "Town or village", GeoPoint(-0.9930, 37.1400))
 
     private class FakeLocation(var fix: GeoPoint?) : LocationRepository {
         var calls = 0
         override suspend fun currentLocation(): GeoPoint? { calls++; delay(100); return fix }
     }
 
-    private class FakeAuth : AuthRepository {
-        override val isSignedIn = MutableStateFlow(true)
-        override suspend fun requestOtp(phone: PhoneNumber) = OtpRequestResult.NetworkError
-        override suspend fun verifyOtp(phone: PhoneNumber, code: String) = VerifyOtpResult.NetworkError
-        override suspend fun signOut() { isSignedIn.value = false }
+    private class FakeSearch(private val places: List<Place>) : PlaceSearch {
+        override suspend fun search(query: String, near: GeoPoint?): List<Place> = places
     }
 
-    private val location = FakeLocation(westlands)
-    private val auth = FakeAuth()
+    private class FakeTrips : TripRepository {
+        override val activeTrip = MutableStateFlow<Trip?>(null)
+        override val history = MutableStateFlow<List<Trip>>(emptyList())
+        override suspend fun request(pickup: Place, destination: Place, quote: Route, fareKes: Int): Trip = error("not used")
+        override suspend fun cancel() = Unit
+        override suspend fun finish(payment: PaymentMethod, stars: Int?, tags: Set<String>, note: String) = Unit
+        override fun dismiss() = Unit
+    }
+
+    private val trips = FakeTrips()
+    private val location = FakeLocation(mukuyu)
+    private val search = FakeSearch(listOf(kenol, murangaTown, stage))
     private lateinit var vm: HomeViewModel
 
-    @Before fun setUp() { Dispatchers.setMain(dispatcher); vm = HomeViewModel(auth, location) }
+    @Before fun setUp() { Dispatchers.setMain(dispatcher); vm = HomeViewModel(location, search, trips) }
     @After fun tearDown() = Dispatchers.resetMain()
 
-    @Test fun startsAtNairobiCbdWithoutUserDot() {
-        assertEquals(GeoPoint.NairobiCbd, vm.state.value.map.camera)
+    @Test fun startsAtMurangaWithoutUserDot() {
+        assertEquals(GeoPoint.MurangaTown, vm.state.value.map.camera)
         assertNull(vm.state.value.map.userLocation)
     }
 
@@ -57,8 +73,8 @@ class HomeViewModelTest {
         assertTrue(vm.state.value.isLocating)
         advanceUntilIdle()
         val map = vm.state.value.map
-        assertEquals(westlands, map.userLocation)
-        assertEquals(westlands, map.camera)
+        assertEquals(mukuyu, map.userLocation)
+        assertEquals(mukuyu, map.camera)
         assertEquals(HomeViewModel.USER_ZOOM, map.zoom, 0.0)
         assertEquals(1L, map.cameraRequestId)
         assertFalse(vm.state.value.isLocating)
@@ -77,7 +93,7 @@ class HomeViewModelTest {
         vm.onLocationAccess(granted = true)
         advanceUntilIdle()
         assertTrue(vm.state.value.locationUnavailable)
-        assertEquals(GeoPoint.NairobiCbd, vm.state.value.map.camera)
+        assertEquals(GeoPoint.MurangaTown, vm.state.value.map.camera)
     }
 
     @Test fun repeatedGrantDoesNotRelocate() = runTest(dispatcher) {
@@ -96,9 +112,40 @@ class HomeViewModelTest {
         assertEquals(1, location.calls)
     }
 
-    @Test fun signOutDelegates() = runTest(dispatcher) {
-        vm.signOut()
+    @Test fun showsTwoSuggestionsBeforeAnyFix() = runTest(dispatcher) {
         advanceUntilIdle()
-        assertFalse(auth.isSignedIn.value)
+        assertEquals(2, vm.state.value.suggestions.size)
+    }
+
+    @Test fun suggestionsAreNearestFirstAfterFix() = runTest(dispatcher) {
+        vm.onLocationAccess(true)
+        advanceUntilIdle()
+        assertEquals(listOf(stage, murangaTown), vm.state.value.suggestions)
+    }
+
+    @Test fun userOutsideServiceAreaKeepsMapOnMuranga() = runTest(dispatcher) {
+        location.fix = westlands
+        vm.onLocationAccess(true)
+        advanceUntilIdle()
+        val s = vm.state.value
+        assertTrue(s.isOutsideServiceArea)
+        assertEquals(westlands, s.map.userLocation)
+        assertEquals(GeoPoint.MurangaTown, s.map.camera)
+
+        vm.recenter()
+        assertEquals(GeoPoint.MurangaTown, vm.state.value.map.camera)
+    }
+
+    @Test fun activeTripShowsOnHome() = runTest(dispatcher) {
+        val trip = Trip(
+            id = "t", status = TripStatus.RiderOnTheWay, pickup = stage, destination = kenol, fareKes = 950,
+            distanceMeters = 30_000, durationSeconds = 2_000, code = "4729", requestedAtMillis = 0,
+        )
+        trips.activeTrip.value = trip
+        advanceUntilIdle()
+        assertEquals(trip, vm.state.value.activeTrip)
+        trips.activeTrip.value = null
+        advanceUntilIdle()
+        assertNull(vm.state.value.activeTrip)
     }
 }

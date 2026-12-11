@@ -11,7 +11,21 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.rememberNavController
 import ke.dash.feature.auth.navigation.AuthGraph
 import ke.dash.feature.auth.navigation.authGraph
+import ke.dash.feature.booking.BookingDestination
+import ke.dash.feature.booking.EmergencyContactsDestination
+import ke.dash.feature.booking.SafetyDestination
+import ke.dash.feature.booking.SavedPlacesDestination
+import ke.dash.feature.booking.safetyScreen
+import ke.dash.feature.booking.emergencyContactsScreen
+import ke.dash.feature.booking.TripDestination
+import ke.dash.feature.booking.savedPlacesScreen
+import ke.dash.feature.booking.bookingScreen
+import ke.dash.feature.booking.tripScreen
 import ke.dash.feature.home.HomeDestination
+import ke.dash.feature.home.LanguageDestination
+import ke.dash.feature.home.SettingsDestination
+import ke.dash.feature.home.settingsScreen
+import ke.dash.feature.home.languageScreen
 import ke.dash.feature.home.homeScreen
 
 /**
@@ -23,7 +37,40 @@ fun DashNavHost(signedIn: Boolean, navController: NavHostController = rememberNa
     val startSignedIn = remember { mutableStateOf(signedIn) }
     NavHost(navController, startDestination = if (startSignedIn.value) HomeDestination else AuthGraph) {
         authGraph(navController, onSignedIn = { navController.navigateClearingBackStack(HomeDestination) })
-        homeScreen(onWhereTo = { /* destination search arrives in step 5 */ })
+        homeScreen(
+            onWhereTo = { navController.navigate(BookingDestination) },
+            onOpenTrip = { navController.navigate(TripDestination) { launchSingleTop = true } },
+            onOpenSavedPlaces = { navController.navigate(SavedPlacesDestination) { launchSingleTop = true } },
+            onOpenEmergencyContacts = { navController.navigate(EmergencyContactsDestination) { launchSingleTop = true } },
+            onOpenLanguage = { navController.navigate(LanguageDestination) { launchSingleTop = true } },
+            onOpenSafety = { navController.navigate(SafetyDestination) { launchSingleTop = true } },
+            onOpenSettings = { navController.navigate(SettingsDestination) { launchSingleTop = true } },
+        )
+        languageScreen(onBack = { navController.popBackStack() })
+        settingsScreen(
+            onBack = { navController.popBackStack() },
+            onLanguage = { navController.navigate(LanguageDestination) { launchSingleTop = true } },
+        )
+        safetyScreen(
+            onBack = { navController.popBackStack() },
+            onEmergencyContacts = { navController.navigate(EmergencyContactsDestination) { launchSingleTop = true } },
+        )
+        savedPlacesScreen(onBack = { navController.popBackStack() })
+        emergencyContactsScreen(onBack = { navController.popBackStack() })
+        bookingScreen(
+            onBack = { navController.popBackStack() },
+            // Booking leaves the back stack: back from the trip goes home, where the trip card reopens it.
+            onRideRequested = {
+                navController.navigate(TripDestination) {
+                    popUpTo<BookingDestination> { inclusive = true }
+                    launchSingleTop = true
+                }
+            },
+        )
+        tripScreen(
+            onClose = { if (!navController.popBackStack<HomeDestination>(inclusive = false)) navController.navigate(HomeDestination) },
+            onManageContacts = { navController.navigate(EmergencyContactsDestination) { launchSingleTop = true } },
+        )
     }
     LaunchedEffect(signedIn) {
         val inAuth = navController.currentDestination?.hierarchy?.any { it.hasRoute<AuthGraph>() } == true

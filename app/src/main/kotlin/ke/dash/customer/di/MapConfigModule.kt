@@ -12,5 +12,9 @@ import ke.dash.maps.osm.MapConfig
 object MapConfigModule {
     /** Values come from local.properties (gitignored) via BuildConfig. */
     @Provides
-    fun mapConfig() = MapConfig(styleUrl = BuildConfig.MAPLIBRE_STYLE_URL, apiKey = BuildConfig.MAPLIBRE_API_KEY)
+    fun mapConfig() = MapConfig(
+        styleUrl = BuildConfig.MAPLIBRE_STYLE_URL,
+        apiKey = BuildConfig.MAPLIBRE_API_KEY,
+        darkStyleUrl = BuildConfig.MAPLIBRE_STYLE_URL_DARK,
+    )
 }

@@ -1,0 +1,2827 @@
+{
+"source": "Overture Maps Foundation, release 2026-11-18.0",
+"license": "CDLA-Permissive-2.0 / Apache-2.0 (per record source)",
+"attribution": "Overture Maps Foundation",
+"min_confidence": 0.7,
+"centre": [
+-0.7196,
+37.1526
+],
+"radius_km": 30,
+"places": [
+{
+"id": "ovt-0",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.668913,
+"lon": 37.362714
+},
+{
+"id": "ovt-1",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.72414,
+"lon": 37.321728
+},
+{
+"id": "ovt-2",
+"name": "TotalEnergies Makuyu service station",
+"group": "Fuel",
+"lat": -0.936064,
+"lon": 37.134161
+},
+{
+"id": "ovt-3",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.935187,
+"lon": 37.123062
+},
+{
+"id": "ovt-4",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.934914,
+"lon": 37.139974
+},
+{
+"id": "ovt-5",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.898269,
+"lon": 37.216188
+},
+{
+"id": "ovt-6",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.551302,
+"lon": 36.945779
+},
+{
+"id": "ovt-7",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.66641,
+"lon": 37.21143
+},
+{
+"id": "ovt-8",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.72737,
+"lon": 37.15682
+},
+{
+"id": "ovt-9",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.513565,
+"lon": 37.290188
+},
+{
+"id": "ovt-10",
+"name": "Stanley's Haven",
+"group": "Hotel & lodging",
+"lat": -0.731352,
+"lon": 37.153569
+},
+{
+"id": "ovt-11",
+"name": "Nokras Murang'a Town",
+"group": "Hotel & lodging",
+"lat": -0.729351,
+"lon": 37.152189
+},
+{
+"id": "ovt-12",
+"name": "Rukenya Islands",
+"group": "Hotel & lodging",
+"lat": -0.564892,
+"lon": 37.323663
+},
+{
+"id": "ovt-13",
+"name": "ABAI Lodges & Spa",
+"group": "Hotel & lodging",
+"lat": -0.575266,
+"lon": 37.334358
+},
+{
+"id": "ovt-14",
+"name": "ABAI Lodges & Spa",
+"group": "Hotel & lodging",
+"lat": -0.622855,
+"lon": 37.263189
+},
+{
+"id": "ovt-15",
+"name": "Trotters Hotel",
+"group": "Hotel & lodging",
+"lat": -0.858547,
+"lon": 36.9581
+},
+{
+"id": "ovt-16",
+"name": "Redeemed Gospel Church Kenol",
+"group": "Church & worship",
+"lat": -0.937034,
+"lon": 37.121429
+},
+{
+"id": "ovt-17",
+"name": "Muranga Pharmacy",
+"group": "Health",
+"lat": -0.736126,
+"lon": 37.235602
+},
+{
+"id": "ovt-18",
+"name": "Muranga Pharmacy",
+"group": "Health",
+"lat": -0.716667,
+"lon": 37.15
+},
+{
+"id": "ovt-19",
+"name": "Goshen Farm Hotel",
+"group": "Hotel & lodging",
+"lat": -0.602786,
+"lon": 36.945248
+},
+{
+"id": "ovt-20",
+"name": "ACK St. Peter's Cathedral",
+"group": "Church & worship",
+"lat": -0.935838,
+"lon": 37.138598
+},
+{
+"id": "ovt-21",
+"name": "Dr. Kiano Boys Secondary School",
+"group": "School",
+"lat": -0.708816,
+"lon": 36.94397
+},
+{
+"id": "ovt-22",
+"name": "Wajee Nature Park",
+"group": "Leisure & nature",
+"lat": -0.561377,
+"lon": 37.050041
+},
+{
+"id": "ovt-23",
+"name": "Silver Brook Hotel, Othaya",
+"group": "Hotel & lodging",
+"lat": -0.553549,
+"lon": 36.944288
+},
+{
+"id": "ovt-24",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.567097,
+"lon": 37.324761
+},
+{
+"id": "ovt-25",
+"name": "Palmera Gardens Hotel",
+"group": "Hotel & lodging",
+"lat": -0.729037,
+"lon": 37.150371
+},
+{
+"id": "ovt-26",
+"name": "Golden Palm Breeze Hotel",
+"group": "Hotel & lodging",
+"lat": -0.93694,
+"lon": 37.122556
+},
+{
+"id": "ovt-27",
+"name": "Wajee Nature Park",
+"group": "Leisure & nature",
+"lat": -0.57897,
+"lon": 37.054195
+},
+{
+"id": "ovt-28",
+"name": "Ruiru Gym & Aerobics",
+"group": "Leisure & nature",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-29",
+"name": "Verona Hotel",
+"group": "Hotel & lodging",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-30",
+"name": "Bingwa Sacco Society",
+"group": "Bank & money",
+"lat": -0.50032,
+"lon": 37.278684
+},
+{
+"id": "ovt-31",
+"name": "Forthall Memorial Hospital",
+"group": "Health",
+"lat": -0.975676,
+"lon": 37.102203
+},
+{
+"id": "ovt-32",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.787336,
+"lon": 36.894187
+},
+{
+"id": "ovt-33",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.55175,
+"lon": 36.9447
+},
+{
+"id": "ovt-34",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.559276,
+"lon": 37.05257
+},
+{
+"id": "ovt-35",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.560863,
+"lon": 37.04595
+},
+{
+"id": "ovt-36",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.4822,
+"lon": 37.124959
+},
+{
+"id": "ovt-37",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.721902,
+"lon": 37.159375
+},
+{
+"id": "ovt-38",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.718028,
+"lon": 37.15898
+},
+{
+"id": "ovt-39",
+"name": "Totalenergies Sagana Bridge Service Station",
+"group": "Fuel",
+"lat": -0.772671,
+"lon": 37.269456
+},
+{
+"id": "ovt-40",
+"name": "MoneyGram",
+"group": "Bank & money",
+"lat": -0.684177,
+"lon": 37.354483
+},
+{
+"id": "ovt-41",
+"name": "Sofla Energy",
+"group": "Business & services",
+"lat": -0.789639,
+"lon": 37.135656
+},
+{
+"id": "ovt-42",
+"name": "Deliverance Church Kabati",
+"group": "Church & worship",
+"lat": -0.959962,
+"lon": 37.111943
+},
+{
+"id": "ovt-43",
+"name": "Camp Malta",
+"group": "Leisure & nature",
+"lat": -0.791759,
+"lon": 37.260612
+},
+{
+"id": "ovt-44",
+"name": "Kiuguini Primary School - Makuyu",
+"group": "School",
+"lat": -0.831327,
+"lon": 37.231808
+},
+{
+"id": "ovt-45",
+"name": "Sifa Gardens, Kutus",
+"group": "Business & services",
+"lat": -0.57188,
+"lon": 37.316716
+},
+{
+"id": "ovt-46",
+"name": "Thingira Cultural Village",
+"group": "Other",
+"lat": -0.773532,
+"lon": 37.267564
+},
+{
+"id": "ovt-47",
+"name": "Ruiru Peak Academy",
+"group": "School",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-48",
+"name": "Starwood Hotel",
+"group": "Hotel & lodging",
+"lat": -0.502779,
+"lon": 37.279149
+},
+{
+"id": "ovt-49",
+"name": "Gathinja secondary school",
+"group": "School",
+"lat": -0.712286,
+"lon": 37.042822
+},
+{
+"id": "ovt-50",
+"name": "Pcea muranga town",
+"group": "Church & worship",
+"lat": -0.6796,
+"lon": 37.19068
+},
+{
+"id": "ovt-51",
+"name": "St Teresa Kanyange Academy",
+"group": "School",
+"lat": -0.554441,
+"lon": 36.942118
+},
+{
+"id": "ovt-52",
+"name": "ACK St. James & All Matyrs Cathedral, Muranga",
+"group": "Church & worship",
+"lat": -0.71887,
+"lon": 37.158448
+},
+{
+"id": "ovt-53",
+"name": "County Assembly of Kirinyaga",
+"group": "Government & police",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-54",
+"name": "Mambo Sagana",
+"group": "Food & drink",
+"lat": -0.666134,
+"lon": 37.211273
+},
+{
+"id": "ovt-55",
+"name": "The Peoples Church Ministry Int'l.",
+"group": "Church & worship",
+"lat": -0.493124,
+"lon": 37.265491
+},
+{
+"id": "ovt-56",
+"name": "Neema Oasis School",
+"group": "School",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-57",
+"name": "Dove House Bar & Restaurant",
+"group": "Food & drink",
+"lat": -0.936143,
+"lon": 37.137982
+},
+{
+"id": "ovt-58",
+"name": "Kandara Technical and Vocational College",
+"group": "School",
+"lat": -0.944738,
+"lon": 37.076755
+},
+{
+"id": "ovt-59",
+"name": "Kineticar Auto Garage Ltd",
+"group": "Business & services",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-60",
+"name": "Family Heritage Hospital",
+"group": "Health",
+"lat": -0.72207,
+"lon": 37.1599
+},
+{
+"id": "ovt-61",
+"name": "Jangwani Camp Sagana",
+"group": "Leisure & nature",
+"lat": -0.715359,
+"lon": 37.179451
+},
+{
+"id": "ovt-62",
+"name": "Murang'a Sports Club",
+"group": "Food & drink",
+"lat": -0.720737,
+"lon": 37.159371
+},
+{
+"id": "ovt-63",
+"name": "Lake Institute of Tropical Medicine Kerugoya",
+"group": "School",
+"lat": -0.50866,
+"lon": 37.316986
+},
+{
+"id": "ovt-64",
+"name": "Living Faith Ministries - Nyeri",
+"group": "Church & worship",
+"lat": -0.703107,
+"lon": 37.265625
+},
+{
+"id": "ovt-65",
+"name": "Brookfield Academy-Karatina",
+"group": "School",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-66",
+"name": "MediVa Wellness Centre. Rehabilitation, Rejuvenation, Renewal.",
+"group": "Health",
+"lat": -0.476656,
+"lon": 37.123439
+},
+{
+"id": "ovt-67",
+"name": "The Gill's Fort - Murang'a",
+"group": "Hotel & lodging",
+"lat": -0.715725,
+"lon": 37.14751
+},
+{
+"id": "ovt-68",
+"name": "ACK St Paul's Mihuti Academy",
+"group": "School",
+"lat": -0.671167,
+"lon": 36.960518
+},
+{
+"id": "ovt-69",
+"name": "Victors Chapel International.",
+"group": "Church & worship",
+"lat": -0.491226,
+"lon": 37.080381
+},
+{
+"id": "ovt-70",
+"name": "Hotel Leisure Palace",
+"group": "Hotel & lodging",
+"lat": -0.568825,
+"lon": 37.318982
+},
+{
+"id": "ovt-71",
+"name": "Tetura Luxury Camp",
+"group": "Estate & farm",
+"lat": -0.786495,
+"lon": 37.253567
+},
+{
+"id": "ovt-72",
+"name": "Kenya School of Medical Sciences and Technology - Main Campus",
+"group": "School",
+"lat": -0.965464,
+"lon": 37.11216
+},
+{
+"id": "ovt-73",
+"name": "Ranges View Lodge",
+"group": "Hotel & lodging",
+"lat": -0.72207,
+"lon": 37.15992
+},
+{
+"id": "ovt-74",
+"name": "Kaharo Boys' Secondary School",
+"group": "School",
+"lat": -0.783333,
+"lon": 37.1333
+},
+{
+"id": "ovt-75",
+"name": "Splash Gardens - Sagana",
+"group": "Leisure & nature",
+"lat": -0.666667,
+"lon": 37.2
+},
+{
+"id": "ovt-76",
+"name": "Mentor Sacco Society",
+"group": "Bank & money",
+"lat": -0.720985,
+"lon": 37.159298
+},
+{
+"id": "ovt-77",
+"name": "Samar Farm",
+"group": "Estate & farm",
+"lat": -0.813093,
+"lon": 37.151312
+},
+{
+"id": "ovt-78",
+"name": "Techniffy Engineering Services",
+"group": "Other",
+"lat": -0.939298,
+"lon": 37.122772
+},
+{
+"id": "ovt-79",
+"name": "The Dalton Grand Hotel",
+"group": "Hotel & lodging",
+"lat": -0.721508,
+"lon": 37.159002
+},
+{
+"id": "ovt-80",
+"name": "Therema Camp",
+"group": "Leisure & nature",
+"lat": -0.693452,
+"lon": 37.246914
+},
+{
+"id": "ovt-81",
+"name": "Starehe Guest Lodge",
+"group": "Hotel & lodging",
+"lat": -0.683024,
+"lon": 37.356012
+},
+{
+"id": "ovt-82",
+"name": "Pioneer School",
+"group": "School",
+"lat": -0.79588,
+"lon": 37.13452
+},
+{
+"id": "ovt-83",
+"name": "Forthall Grill Kabati",
+"group": "Food & drink",
+"lat": -0.963867,
+"lon": 37.115984
+},
+{
+"id": "ovt-84",
+"name": "Cliffneck Auto Services-Kerugoya",
+"group": "Business & services",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-85",
+"name": "Elcom Lighting and Hardware Limited",
+"group": "Shop",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-86",
+"name": "Forthall Grill Kabati",
+"group": "Food & drink",
+"lat": -0.95,
+"lon": 37.1
+},
+{
+"id": "ovt-87",
+"name": "Murang'a mukawa and lodges",
+"group": "Hotel & lodging",
+"lat": -0.719632,
+"lon": 37.156245
+},
+{
+"id": "ovt-88",
+"name": "Forthall GRILL Kabati",
+"group": "Food & drink",
+"lat": -0.716667,
+"lon": 37.15
+},
+{
+"id": "ovt-89",
+"name": "Emmartex Haven Hotel",
+"group": "Hotel & lodging",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-90",
+"name": "Silver Slopes Resort & Spa Kagio",
+"group": "Hotel & lodging",
+"lat": -0.616601,
+"lon": 37.250086
+},
+{
+"id": "ovt-91",
+"name": "Kiamariga Boys School",
+"group": "School",
+"lat": -0.480606,
+"lon": 37.124907
+},
+{
+"id": "ovt-92",
+"name": "Wonders Tabernacle Church-Kenol",
+"group": "Church & worship",
+"lat": -0.93658,
+"lon": 37.12284
+},
+{
+"id": "ovt-93",
+"name": "Muchungucha Secondary School",
+"group": "School",
+"lat": -0.720997,
+"lon": 37.158485
+},
+{
+"id": "ovt-94",
+"name": "ACK Highland Parish",
+"group": "Church & worship",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-95",
+"name": "Quintet Hospital, Kutus",
+"group": "Health",
+"lat": -0.566667,
+"lon": 37.3167
+},
+{
+"id": "ovt-96",
+"name": "Tai Sacco Society Limited",
+"group": "Bank & money",
+"lat": -0.55,
+"lon": 37.1
+},
+{
+"id": "ovt-97",
+"name": "Emmanuel Beacon Training Institute",
+"group": "School",
+"lat": -0.9385,
+"lon": 37.123308
+},
+{
+"id": "ovt-98",
+"name": "Cupcake house Muranga",
+"group": "Food & drink",
+"lat": -0.72207,
+"lon": 37.1599
+},
+{
+"id": "ovt-99",
+"name": "Kingdom Grace Centre - Gakuyu",
+"group": "Church & worship",
+"lat": -0.89839,
+"lon": 37.18763
+},
+{
+"id": "ovt-100",
+"name": "Vintage Lounge",
+"group": "Food & drink",
+"lat": -0.481989,
+"lon": 37.122554
+},
+{
+"id": "ovt-101",
+"name": "Nyakahura secondary official wall",
+"group": "School",
+"lat": -0.716667,
+"lon": 37.15
+},
+{
+"id": "ovt-102",
+"name": "St Martin De Porres Church - Othaya",
+"group": "Church & worship",
+"lat": -0.547978,
+"lon": 36.945262
+},
+{
+"id": "ovt-103",
+"name": "Yatta College",
+"group": "School",
+"lat": -0.895449,
+"lon": 37.224424
+},
+{
+"id": "ovt-104",
+"name": "CrossPoint Bible Church, Nakuru",
+"group": "Church & worship",
+"lat": -0.656024,
+"lon": 37.394213
+},
+{
+"id": "ovt-105",
+"name": "Horizon Business Park",
+"group": "Leisure & nature",
+"lat": -0.89868,
+"lon": 37.18755
+},
+{
+"id": "ovt-106",
+"name": "Muchungucha Secondary School",
+"group": "School",
+"lat": -0.774674,
+"lon": 37.146793
+},
+{
+"id": "ovt-107",
+"name": "Samima Investments Ltd",
+"group": "Business & services",
+"lat": -0.941177,
+"lon": 37.125721
+},
+{
+"id": "ovt-108",
+"name": "Samtech Printers, Kerugoya",
+"group": "Other",
+"lat": -0.497983,
+"lon": 37.27661
+},
+{
+"id": "ovt-109",
+"name": "Kakuzi Plc",
+"group": "Estate & farm",
+"lat": -0.898542,
+"lon": 37.1866
+},
+{
+"id": "ovt-110",
+"name": "St. Augustine Gìakaibei Catholic Church Youth",
+"group": "Church & worship",
+"lat": -0.481268,
+"lon": 37.123086
+},
+{
+"id": "ovt-111",
+"name": "Rev. Dr. Clarke Academy",
+"group": "School",
+"lat": -0.730571,
+"lon": 37.155762
+},
+{
+"id": "ovt-112",
+"name": "Gospel Embassy Worship Centre",
+"group": "Church & worship",
+"lat": -0.7256,
+"lon": 37.16224
+},
+{
+"id": "ovt-113",
+"name": "Baraka Family Hope Sanctuary - Wwgck.",
+"group": "Church & worship",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-114",
+"name": "Small Villa, Kabati",
+"group": "Food & drink",
+"lat": -0.95401,
+"lon": 37.10826
+},
+{
+"id": "ovt-115",
+"name": "GreenhutguestshouseOthaya",
+"group": "Hotel & lodging",
+"lat": -0.548072,
+"lon": 36.945042
+},
+{
+"id": "ovt-116",
+"name": "Three Rivers Resort",
+"group": "Hotel & lodging",
+"lat": -0.73316,
+"lon": 37.14848
+},
+{
+"id": "ovt-117",
+"name": "Kichakani Mara Camp",
+"group": "Hotel & lodging",
+"lat": -0.678798,
+"lon": 37.355525
+},
+{
+"id": "ovt-118",
+"name": "ANCOR Christian Church",
+"group": "Church & worship",
+"lat": -0.698245,
+"lon": 36.986146
+},
+{
+"id": "ovt-119",
+"name": "G-Sports Lounge",
+"group": "Food & drink",
+"lat": -0.62422,
+"lon": 37.25618
+},
+{
+"id": "ovt-120",
+"name": "A.C.K Church Gacharaigu Parish",
+"group": "Church & worship",
+"lat": -0.683333,
+"lon": 36.9667
+},
+{
+"id": "ovt-121",
+"name": "Bekar College of Professionals - MWEA",
+"group": "School",
+"lat": -0.546562,
+"lon": 37.31781
+},
+{
+"id": "ovt-122",
+"name": "Mathira Bar and Restaurant",
+"group": "Food & drink",
+"lat": -0.483003,
+"lon": 37.12462
+},
+{
+"id": "ovt-123",
+"name": "Kahumbu secondary/githembe secondary alumina",
+"group": "School",
+"lat": -0.849805,
+"lon": 37.049658
+},
+{
+"id": "ovt-124",
+"name": "Edinburgh College Murang'a",
+"group": "School",
+"lat": -0.715332,
+"lon": 37.154843
+},
+{
+"id": "ovt-125",
+"name": "Hotel Starehe",
+"group": "Hotel & lodging",
+"lat": -0.626817,
+"lon": 37.255265
+},
+{
+"id": "ovt-126",
+"name": "Murang'a Health Care Services",
+"group": "Health",
+"lat": -0.716667,
+"lon": 37.15
+},
+{
+"id": "ovt-127",
+"name": "CliffNeck Restaurant Kerugoya",
+"group": "Food & drink",
+"lat": -0.511139,
+"lon": 37.286045
+},
+{
+"id": "ovt-128",
+"name": "Mary Immaculate Catholic Parish Karatina",
+"group": "Church & worship",
+"lat": -0.482254,
+"lon": 37.125576
+},
+{
+"id": "ovt-129",
+"name": "Bekar College of Professionals - MWEA",
+"group": "School",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-130",
+"name": "Mukinduri Family Medical Center",
+"group": "Health",
+"lat": -0.521737,
+"lon": 37.265757
+},
+{
+"id": "ovt-131",
+"name": "Sagana rafting",
+"group": "Leisure & nature",
+"lat": -0.666667,
+"lon": 37.2
+},
+{
+"id": "ovt-132",
+"name": "Makutano Family Hospital.",
+"group": "Health",
+"lat": -0.760072,
+"lon": 37.280079
+},
+{
+"id": "ovt-133",
+"name": "Breezeland Paradise Resort",
+"group": "Hotel & lodging",
+"lat": -0.830685,
+"lon": 37.231478
+},
+{
+"id": "ovt-134",
+"name": "ComfortRidge Real Estate",
+"group": "Business & services",
+"lat": -0.722102,
+"lon": 37.15986
+},
+{
+"id": "ovt-135",
+"name": "St Charles Lwanga-Kandara",
+"group": "Church & worship",
+"lat": -0.9,
+"lon": 37.0
+},
+{
+"id": "ovt-136",
+"name": "Karatina Dermatology-Skin- Clinic",
+"group": "Health",
+"lat": -0.493297,
+"lon": 37.14699
+},
+{
+"id": "ovt-137",
+"name": "Jambo Village Park Hotel",
+"group": "Hotel & lodging",
+"lat": -0.716667,
+"lon": 37.15
+},
+{
+"id": "ovt-138",
+"name": "Deliverance Church International Murang'a.",
+"group": "Church & worship",
+"lat": -0.723678,
+"lon": 37.153114
+},
+{
+"id": "ovt-139",
+"name": "Kiharu Technical College Murang'a",
+"group": "School",
+"lat": -0.72207,
+"lon": 37.15992
+},
+{
+"id": "ovt-140",
+"name": "Premier Audio Visual  Ltd",
+"group": "Shop",
+"lat": -0.703107,
+"lon": 37.265625
+},
+{
+"id": "ovt-141",
+"name": "Cafe Zilla, Kenol Murang'a County",
+"group": "Food & drink",
+"lat": -0.93105,
+"lon": 37.18479
+},
+{
+"id": "ovt-142",
+"name": "Lake Institute of Tropical Medicine-Kerugoya",
+"group": "School",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-143",
+"name": "Persea Oils and Orchards Ltd",
+"group": "Business & services",
+"lat": -0.964768,
+"lon": 37.088904
+},
+{
+"id": "ovt-144",
+"name": "Ratina Studios",
+"group": "Other",
+"lat": -0.482107,
+"lon": 37.123675
+},
+{
+"id": "ovt-145",
+"name": "Davis & Shirtliff",
+"group": "Bank & money",
+"lat": -0.722513,
+"lon": 37.155816
+},
+{
+"id": "ovt-146",
+"name": "Aljuli Engineering Ltd",
+"group": "Other",
+"lat": -0.500287,
+"lon": 37.278648
+},
+{
+"id": "ovt-147",
+"name": "Mwea Aquafish Farm",
+"group": "Business & services",
+"lat": -0.612047,
+"lon": 37.380584
+},
+{
+"id": "ovt-148",
+"name": "Pefa Church Santamore",
+"group": "Church & worship",
+"lat": -0.93677,
+"lon": 37.1228
+},
+{
+"id": "ovt-149",
+"name": "PCEA Ruiru Town Church",
+"group": "Church & worship",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-150",
+"name": "Central Driving School",
+"group": "School",
+"lat": -0.722363,
+"lon": 37.159088
+},
+{
+"id": "ovt-151",
+"name": "Karatina Medical and Surgical Clinic",
+"group": "Health",
+"lat": -0.489581,
+"lon": 37.12954
+},
+{
+"id": "ovt-152",
+"name": "Muranga Queens Hotel",
+"group": "Hotel & lodging",
+"lat": -0.721893,
+"lon": 37.159978
+},
+{
+"id": "ovt-153",
+"name": "Lucky Surgicals",
+"group": "Health",
+"lat": -0.93806,
+"lon": 37.123022
+},
+{
+"id": "ovt-154",
+"name": "Lemonade Dental Clinic Kerugoya",
+"group": "Health",
+"lat": -0.496422,
+"lon": 37.276141
+},
+{
+"id": "ovt-155",
+"name": "Rukira Technical Training Centre",
+"group": "School",
+"lat": -0.566667,
+"lon": 36.95
+},
+{
+"id": "ovt-156",
+"name": "Murang'a Land Survey Services",
+"group": "Business & services",
+"lat": -0.720809,
+"lon": 37.15795
+},
+{
+"id": "ovt-157",
+"name": "Christian Church International",
+"group": "Church & worship",
+"lat": -0.723919,
+"lon": 37.162418
+},
+{
+"id": "ovt-158",
+"name": "Skylight sports club karatina",
+"group": "Leisure & nature",
+"lat": -0.48055,
+"lon": 37.125391
+},
+{
+"id": "ovt-159",
+"name": "Kigumo TVC",
+"group": "Government & police",
+"lat": -0.82089,
+"lon": 37.0413
+},
+{
+"id": "ovt-160",
+"name": "PEMA FARMS",
+"group": "Estate & farm",
+"lat": -0.72207,
+"lon": 37.1599
+},
+{
+"id": "ovt-161",
+"name": "Kibirigwi Girls Secondary School",
+"group": "School",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-162",
+"name": "PEFA Church Riandengwa",
+"group": "Church & worship",
+"lat": -0.88485,
+"lon": 36.97895
+},
+{
+"id": "ovt-163",
+"name": "Mwea County Medical Center",
+"group": "Health",
+"lat": -0.667435,
+"lon": 37.362498
+},
+{
+"id": "ovt-164",
+"name": "Great North Resort",
+"group": "Hotel & lodging",
+"lat": -0.89868,
+"lon": 37.18755
+},
+{
+"id": "ovt-165",
+"name": "KE 777 Makutano",
+"group": "Church & worship",
+"lat": -0.759837,
+"lon": 37.288462
+},
+{
+"id": "ovt-166",
+"name": "Soko Mlimani",
+"group": "Business & services",
+"lat": -0.759487,
+"lon": 37.273522
+},
+{
+"id": "ovt-167",
+"name": "Mwea Medical Centre",
+"group": "Health",
+"lat": -0.689057,
+"lon": 37.362565
+},
+{
+"id": "ovt-168",
+"name": "Deliverance church muthaiga-thika",
+"group": "Church & worship",
+"lat": -0.729255,
+"lon": 37.152257
+},
+{
+"id": "ovt-169",
+"name": "Matiraini Village",
+"group": "Community",
+"lat": -0.482464,
+"lon": 37.122571
+},
+{
+"id": "ovt-170",
+"name": "Ice Vegas Lounge Murang'a",
+"group": "Food & drink",
+"lat": -0.722491,
+"lon": 37.161338
+},
+{
+"id": "ovt-171",
+"name": "Arbitrage Ventures Ltd",
+"group": "Shop",
+"lat": -0.729541,
+"lon": 37.272749
+},
+{
+"id": "ovt-172",
+"name": "Machere Driving School and Plant Operators College.",
+"group": "School",
+"lat": -0.493124,
+"lon": 37.265491
+},
+{
+"id": "ovt-173",
+"name": "Great North Resort",
+"group": "Hotel & lodging",
+"lat": -0.929206,
+"lon": 37.159442
+},
+{
+"id": "ovt-174",
+"name": "Vybz Lounge - Kimbimbi",
+"group": "Food & drink",
+"lat": -0.619552,
+"lon": 37.365562
+},
+{
+"id": "ovt-175",
+"name": "Kandara Sub County Office- Murang'a County Government",
+"group": "Government & police",
+"lat": -0.9,
+"lon": 37.0
+},
+{
+"id": "ovt-176",
+"name": "Tim Baby shop",
+"group": "Shop",
+"lat": -0.72162,
+"lon": 37.160341
+},
+{
+"id": "ovt-177",
+"name": "St. Joseph the Worker Mumbi Catholic Church",
+"group": "Church & worship",
+"lat": -0.7213,
+"lon": 37.159588
+},
+{
+"id": "ovt-178",
+"name": "St James Achievers School- Samson Corner, Kirinyaga",
+"group": "School",
+"lat": -0.557156,
+"lon": 37.363252
+},
+{
+"id": "ovt-179",
+"name": "FGCK Kahuro Township",
+"group": "Church & worship",
+"lat": -0.748816,
+"lon": 37.007246
+},
+{
+"id": "ovt-180",
+"name": "Bidii Supermarket",
+"group": "Food & drink",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-181",
+"name": "ACK Mt. Kenya Hospital",
+"group": "Health",
+"lat": -0.491719,
+"lon": 37.264744
+},
+{
+"id": "ovt-182",
+"name": "Glory of Christ Centre",
+"group": "Church & worship",
+"lat": -0.602745,
+"lon": 36.952512
+},
+{
+"id": "ovt-183",
+"name": "Murang'a Co-operative Creameries",
+"group": "Estate & farm",
+"lat": -0.72207,
+"lon": 37.1599
+},
+{
+"id": "ovt-184",
+"name": "Karima boys' high school",
+"group": "School",
+"lat": -0.566667,
+"lon": 36.95
+},
+{
+"id": "ovt-185",
+"name": "Sofla Lounge and Grill",
+"group": "Food & drink",
+"lat": -0.789539,
+"lon": 37.135937
+},
+{
+"id": "ovt-186",
+"name": "Kiawambogo Primary School",
+"group": "School",
+"lat": -0.683333,
+"lon": 36.9667
+},
+{
+"id": "ovt-187",
+"name": "Nyumba Live Media",
+"group": "Church & worship",
+"lat": -0.481268,
+"lon": 37.123086
+},
+{
+"id": "ovt-188",
+"name": "ACC&S Kigumo parish",
+"group": "Church & worship",
+"lat": -0.683333,
+"lon": 37.0167
+},
+{
+"id": "ovt-189",
+"name": "P.EFA NGARU Church",
+"group": "Church & worship",
+"lat": -0.493124,
+"lon": 37.265491
+},
+{
+"id": "ovt-190",
+"name": "Buffalo Grill",
+"group": "Food & drink",
+"lat": -0.667332,
+"lon": 37.362644
+},
+{
+"id": "ovt-191",
+"name": "C.F.F Othaya Church",
+"group": "Church & worship",
+"lat": -0.550729,
+"lon": 36.943216
+},
+{
+"id": "ovt-192",
+"name": "Blessed Allamano College of Technology",
+"group": "School",
+"lat": -0.671745,
+"lon": 37.2082
+},
+{
+"id": "ovt-193",
+"name": "Kandara Law Courts",
+"group": "Government & police",
+"lat": -0.9,
+"lon": 37.0
+},
+{
+"id": "ovt-194",
+"name": "Kandara Law Courts",
+"group": "Government & police",
+"lat": -0.89644,
+"lon": 37.004508
+},
+{
+"id": "ovt-195",
+"name": "Vybz Lounge - Kimbimbi",
+"group": "Food & drink",
+"lat": -0.626764,
+"lon": 37.363216
+},
+{
+"id": "ovt-196",
+"name": "St Martin's Rehabilitation and Treatment Centre",
+"group": "Health",
+"lat": -0.765431,
+"lon": 37.098217
+},
+{
+"id": "ovt-197",
+"name": "tana river",
+"group": "Other",
+"lat": -0.789276,
+"lon": 37.263752
+},
+{
+"id": "ovt-198",
+"name": "AutoSpin  Motor Bike Spare Parts",
+"group": "Other",
+"lat": -0.617658,
+"lon": 37.2604
+},
+{
+"id": "ovt-199",
+"name": "Murang'a Water & Sanitation Company Ltd (MUWASCO)",
+"group": "Business & services",
+"lat": -0.728157,
+"lon": 37.151792
+},
+{
+"id": "ovt-200",
+"name": "PCEA Gitwe Church",
+"group": "Church & worship",
+"lat": -0.55,
+"lon": 37.1
+},
+{
+"id": "ovt-201",
+"name": "JAMBO Access CYBER",
+"group": "Business & services",
+"lat": -0.466667,
+"lon": 37.2333
+},
+{
+"id": "ovt-202",
+"name": "Royale Medical Centre",
+"group": "Health",
+"lat": -0.683051,
+"lon": 37.355273
+},
+{
+"id": "ovt-203",
+"name": "PCEA Kerugoya Town Church",
+"group": "Church & worship",
+"lat": -0.49777,
+"lon": 37.275256
+},
+{
+"id": "ovt-204",
+"name": "Joleda Beauty Centre",
+"group": "Shop",
+"lat": -0.62499,
+"lon": 37.255767
+},
+{
+"id": "ovt-205",
+"name": "Tana River, Kenya",
+"group": "Leisure & nature",
+"lat": -0.671745,
+"lon": 37.208153
+},
+{
+"id": "ovt-206",
+"name": "BEKAM HOTEL Kerugoya",
+"group": "Hotel & lodging",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-207",
+"name": "BEKAM HOTEL Kerugoya",
+"group": "Hotel & lodging",
+"lat": -0.517414,
+"lon": 37.293514
+},
+{
+"id": "ovt-208",
+"name": "Kihingo Cottages",
+"group": "Hotel & lodging",
+"lat": -0.674998,
+"lon": 37.113047
+},
+{
+"id": "ovt-209",
+"name": "Kagumo Town",
+"group": "Business & services",
+"lat": -0.472047,
+"lon": 37.234924
+},
+{
+"id": "ovt-210",
+"name": "Kamuruana Hill Premier Academy & Junior Secondary",
+"group": "School",
+"lat": -0.493124,
+"lon": 37.265491
+},
+{
+"id": "ovt-211",
+"name": "Gitweku Villa Pack, White House Villa Park",
+"group": "Hotel & lodging",
+"lat": -0.685192,
+"lon": 36.966763
+},
+{
+"id": "ovt-212",
+"name": "Alpha Tavern",
+"group": "Food & drink",
+"lat": -0.6,
+"lon": 36.95
+},
+{
+"id": "ovt-213",
+"name": "Gentle cut Barbers",
+"group": "Business & services",
+"lat": -0.716667,
+"lon": 37.15
+},
+{
+"id": "ovt-214",
+"name": "Mountain Fresh Processing Plant",
+"group": "Estate & farm",
+"lat": -0.686009,
+"lon": 36.954908
+},
+{
+"id": "ovt-215",
+"name": "Cloud 9 Motel - Kibingoti",
+"group": "Hotel & lodging",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-216",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.950656,
+"lon": 37.105885
+},
+{
+"id": "ovt-217",
+"name": "Goodlife Pharmacy",
+"group": "Health",
+"lat": -0.938809,
+"lon": 37.124127
+},
+{
+"id": "ovt-218",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.947114,
+"lon": 37.119068
+},
+{
+"id": "ovt-219",
+"name": "Bonjour",
+"group": "Shop",
+"lat": -0.9347,
+"lon": 37.1399
+},
+{
+"id": "ovt-220",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.934121,
+"lon": 37.143463
+},
+{
+"id": "ovt-221",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.899548,
+"lon": 37.119164
+},
+{
+"id": "ovt-222",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.747915,
+"lon": 37.009871
+},
+{
+"id": "ovt-223",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.684651,
+"lon": 36.962617
+},
+{
+"id": "ovt-224",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.602231,
+"lon": 36.952774
+},
+{
+"id": "ovt-225",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.559131,
+"lon": 37.052524
+},
+{
+"id": "ovt-226",
+"name": "Bonjour",
+"group": "Shop",
+"lat": -0.4833,
+"lon": 37.1256
+},
+{
+"id": "ovt-227",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.728915,
+"lon": 37.151902
+},
+{
+"id": "ovt-228",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.736511,
+"lon": 37.149719
+},
+{
+"id": "ovt-229",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.684071,
+"lon": 37.354097
+},
+{
+"id": "ovt-230",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.667053,
+"lon": 37.363765
+},
+{
+"id": "ovt-231",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.73232,
+"lon": 37.32412
+},
+{
+"id": "ovt-232",
+"name": "Rubis Enjoy",
+"group": "Shop",
+"lat": -0.568376,
+"lon": 37.321033
+},
+{
+"id": "ovt-233",
+"name": "Bonjour",
+"group": "Shop",
+"lat": -0.5021,
+"lon": 37.2795
+},
+{
+"id": "ovt-234",
+"name": "Club Oxygen and Restaurant, Kagumo",
+"group": "Food & drink",
+"lat": -0.551368,
+"lon": 37.228889
+},
+{
+"id": "ovt-235",
+"name": "Gaichanjiru High School",
+"group": "School",
+"lat": -0.891118,
+"lon": 37.059366
+},
+{
+"id": "ovt-236",
+"name": "Alpha Tavern",
+"group": "Food & drink",
+"lat": -0.59967,
+"lon": 36.958944
+},
+{
+"id": "ovt-237",
+"name": "SIXTYNINE Lounge",
+"group": "Food & drink",
+"lat": -0.481778,
+"lon": 37.122995
+},
+{
+"id": "ovt-238",
+"name": "Jokimwa Studio",
+"group": "Business & services",
+"lat": -0.939555,
+"lon": 37.123576
+},
+{
+"id": "ovt-239",
+"name": "Kikapu by paladin",
+"group": "Food & drink",
+"lat": -0.554435,
+"lon": 37.186901
+},
+{
+"id": "ovt-240",
+"name": "Green Ficus Accommodation Facility",
+"group": "Hotel & lodging",
+"lat": -0.681962,
+"lon": 37.354742
+},
+{
+"id": "ovt-241",
+"name": "Swaminarayan Kerugoya",
+"group": "Church & worship",
+"lat": -0.493336,
+"lon": 37.269295
+},
+{
+"id": "ovt-242",
+"name": "St Johns Girls High & Primary School Gatanga",
+"group": "School",
+"lat": -0.533333,
+"lon": 37.0333
+},
+{
+"id": "ovt-243",
+"name": "Rock Church Kabati",
+"group": "Church & worship",
+"lat": -0.88486,
+"lon": 36.97896
+},
+{
+"id": "ovt-244",
+"name": "Catholic Diocese of Murang'a",
+"group": "Church & worship",
+"lat": -0.721093,
+"lon": 37.15071
+},
+{
+"id": "ovt-245",
+"name": "Benykyms Printers",
+"group": "Business & services",
+"lat": -0.720702,
+"lon": 37.158931
+},
+{
+"id": "ovt-246",
+"name": "Myco Electricals",
+"group": "Business & services",
+"lat": -0.480561,
+"lon": 37.123555
+},
+{
+"id": "ovt-247",
+"name": "Baraka Rice Millers- Almanis Pishori",
+"group": "Estate & farm",
+"lat": -0.72565,
+"lon": 37.32225
+},
+{
+"id": "ovt-248",
+"name": "Ruaka Healthcare Hospital",
+"group": "Health",
+"lat": -0.616667,
+"lon": 36.9167
+},
+{
+"id": "ovt-249",
+"name": "Merica Petrol Station",
+"group": "Fuel",
+"lat": -0.677908,
+"lon": 37.35588
+},
+{
+"id": "ovt-250",
+"name": "Karatina New Life Medical Centre",
+"group": "Health",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-251",
+"name": "Kirinyaga Central Ng-Cdf",
+"group": "Government & police",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-252",
+"name": "The Pearl Lounge Kachibora",
+"group": "Food & drink",
+"lat": -0.677061,
+"lon": 37.27633
+},
+{
+"id": "ovt-253",
+"name": "Eden retreat centre",
+"group": "Hotel & lodging",
+"lat": -0.766667,
+"lon": 37.1667
+},
+{
+"id": "ovt-254",
+"name": "Gitugi mixed secondary School",
+"group": "School",
+"lat": -0.64978,
+"lon": 37.01467
+},
+{
+"id": "ovt-255",
+"name": "Tickers Lounge",
+"group": "Food & drink",
+"lat": -0.721283,
+"lon": 37.159972
+},
+{
+"id": "ovt-256",
+"name": "Kiangima Farm",
+"group": "Hotel & lodging",
+"lat": -0.567197,
+"lon": 36.94844
+},
+{
+"id": "ovt-257",
+"name": "Fanaka Properties",
+"group": "Food & drink",
+"lat": -0.695962,
+"lon": 37.338704
+},
+{
+"id": "ovt-258",
+"name": "Kijani Camp",
+"group": "Hotel & lodging",
+"lat": -0.715466,
+"lon": 37.262878
+},
+{
+"id": "ovt-259",
+"name": "Kagio",
+"group": "Community",
+"lat": -0.62,
+"lon": 37.25
+},
+{
+"id": "ovt-260",
+"name": "Double Kei Hardware & General Suppliers",
+"group": "Shop",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-261",
+"name": "Lilly Hostels",
+"group": "Hotel & lodging",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-262",
+"name": "Double Dee & Sons Pishori And Cereals Distributors, Mwea",
+"group": "Food & drink",
+"lat": -0.672519,
+"lon": 37.357917
+},
+{
+"id": "ovt-263",
+"name": "Baraka Rice Millers- Almanis Pishori",
+"group": "Estate & farm",
+"lat": -0.756009,
+"lon": 37.278296
+},
+{
+"id": "ovt-264",
+"name": "Iconz Spa",
+"group": "Health",
+"lat": -0.82089,
+"lon": 37.0413
+},
+{
+"id": "ovt-265",
+"name": "Kirinyaga purple tea co-operative society ltd",
+"group": "Other",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-266",
+"name": "Kiriti Girls Secondary School - Mathioya.",
+"group": "School",
+"lat": -0.602745,
+"lon": 36.952512
+},
+{
+"id": "ovt-267",
+"name": "Bethsaida Healing Water Ministries-Kianyaga",
+"group": "Church & worship",
+"lat": -0.54196,
+"lon": 37.2083
+},
+{
+"id": "ovt-268",
+"name": "Othaya Teachers Training College",
+"group": "School",
+"lat": -0.553571,
+"lon": 36.943533
+},
+{
+"id": "ovt-269",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.667611,
+"lon": 37.208626
+},
+{
+"id": "ovt-270",
+"name": "Tueni Secondary School",
+"group": "School",
+"lat": -0.93658,
+"lon": 37.12284
+},
+{
+"id": "ovt-271",
+"name": "Kerugoya Law Courts Page",
+"group": "Government & police",
+"lat": -0.49823,
+"lon": 37.279824
+},
+{
+"id": "ovt-272",
+"name": "Word of Faith Church Kimunye",
+"group": "Church & worship",
+"lat": -0.493124,
+"lon": 37.265491
+},
+{
+"id": "ovt-273",
+"name": "Kenneth Matiba Eye & Dental Hospital",
+"group": "Health",
+"lat": -0.93803,
+"lon": 37.12457
+},
+{
+"id": "ovt-274",
+"name": "Think Real Estate Kenya",
+"group": "Bank & money",
+"lat": -0.940642,
+"lon": 37.12457
+},
+{
+"id": "ovt-275",
+"name": "Steenbok safaris and Car hire",
+"group": "Business & services",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-276",
+"name": "Christian Foundation Fellowship Mithini Church",
+"group": "Church & worship",
+"lat": -0.89839,
+"lon": 37.18763
+},
+{
+"id": "ovt-277",
+"name": "WaKarĩ Farm-Fresh Grocery - Kagumo",
+"group": "Food & drink",
+"lat": -0.466667,
+"lon": 37.2333
+},
+{
+"id": "ovt-278",
+"name": "Kirinyaga COMM Centre",
+"group": "Other",
+"lat": -0.55,
+"lon": 37.25
+},
+{
+"id": "ovt-279",
+"name": "Kerugoya Town",
+"group": "Leisure & nature",
+"lat": -0.50267,
+"lon": 37.278748
+},
+{
+"id": "ovt-280",
+"name": "Murang'a  cabro  and  concrete  centre",
+"group": "Business & services",
+"lat": -0.744303,
+"lon": 37.172241
+},
+{
+"id": "ovt-281",
+"name": "Equity Bank Mwea",
+"group": "Bank & money",
+"lat": -0.682448,
+"lon": 37.354822
+},
+{
+"id": "ovt-282",
+"name": "Kerugoya Law Courts Page",
+"group": "Government & police",
+"lat": -0.499056,
+"lon": 37.274932
+},
+{
+"id": "ovt-283",
+"name": "St. Francis of Assisi Ruiru Catholic Fund",
+"group": "Bank & money",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-284",
+"name": "Christ Community Church- Muranga",
+"group": "Church & worship",
+"lat": -0.718926,
+"lon": 37.148953
+},
+{
+"id": "ovt-285",
+"name": "Maguna-andu wholesalers",
+"group": "Shop",
+"lat": -0.716667,
+"lon": 37.15
+},
+{
+"id": "ovt-286",
+"name": "Fezz Dealers Kenya",
+"group": "Business & services",
+"lat": -0.723528,
+"lon": 37.16057
+},
+{
+"id": "ovt-287",
+"name": "Family smartphones LTD/",
+"group": "Shop",
+"lat": -0.755992,
+"lon": 37.302055
+},
+{
+"id": "ovt-288",
+"name": "The Nyama Market",
+"group": "Food & drink",
+"lat": -0.466667,
+"lon": 37.2333
+},
+{
+"id": "ovt-289",
+"name": "Hope Missions Church",
+"group": "Church & worship",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-290",
+"name": "Kabati Police Station",
+"group": "Government & police",
+"lat": -0.955992,
+"lon": 37.108851
+},
+{
+"id": "ovt-291",
+"name": "Kangocho high school",
+"group": "School",
+"lat": -0.486641,
+"lon": 37.139733
+},
+{
+"id": "ovt-292",
+"name": "Pasture Feeds Limited",
+"group": "Business & services",
+"lat": -0.93677,
+"lon": 37.1228
+},
+{
+"id": "ovt-293",
+"name": "Karira Hospital",
+"group": "Health",
+"lat": -0.75157,
+"lon": 37.296604
+},
+{
+"id": "ovt-294",
+"name": "Xolounge",
+"group": "Food & drink",
+"lat": -0.546815,
+"lon": 37.343392
+},
+{
+"id": "ovt-295",
+"name": "Kerugoya Catholic Church",
+"group": "Church & worship",
+"lat": -0.488108,
+"lon": 37.267733
+},
+{
+"id": "ovt-296",
+"name": "Hosannah Junior Academy",
+"group": "School",
+"lat": -0.494995,
+"lon": 37.263465
+},
+{
+"id": "ovt-297",
+"name": "Silverspoon Kerugoya",
+"group": "Food & drink",
+"lat": -0.499207,
+"lon": 37.277626
+},
+{
+"id": "ovt-298",
+"name": "Naima Safaris",
+"group": "Business & services",
+"lat": -0.731905,
+"lon": 37.050539
+},
+{
+"id": "ovt-299",
+"name": "Mount Kenya Property Consultants",
+"group": "Bank & money",
+"lat": -0.624642,
+"lon": 37.256118
+},
+{
+"id": "ovt-300",
+"name": "Silent Lodge",
+"group": "Hotel & lodging",
+"lat": -0.548038,
+"lon": 36.94683
+},
+{
+"id": "ovt-301",
+"name": "Gathinga",
+"group": "Community",
+"lat": -0.5,
+"lon": 37.02
+},
+{
+"id": "ovt-302",
+"name": "Kimbimbi Sub-County Hospital",
+"group": "Health",
+"lat": -0.619655,
+"lon": 37.365772
+},
+{
+"id": "ovt-303",
+"name": "Mwiki School Ruiru",
+"group": "School",
+"lat": -0.731369,
+"lon": 37.171696
+},
+{
+"id": "ovt-304",
+"name": "Spicetech Greens",
+"group": "Food & drink",
+"lat": -0.687974,
+"lon": 37.364392
+},
+{
+"id": "ovt-305",
+"name": "Sagana Technical Training Institute-electrical and electronics department",
+"group": "School",
+"lat": -0.665916,
+"lon": 37.211496
+},
+{
+"id": "ovt-306",
+"name": "Bethany House Consolata",
+"group": "Church & worship",
+"lat": -0.671745,
+"lon": 37.2082
+},
+{
+"id": "ovt-307",
+"name": "Kigumo Law Courts",
+"group": "Government & police",
+"lat": -0.802139,
+"lon": 36.960507
+},
+{
+"id": "ovt-308",
+"name": "PCEA Theta Parish",
+"group": "Church & worship",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-309",
+"name": "Jufred Day&boarding - Mixed Primary School",
+"group": "School",
+"lat": -0.470521,
+"lon": 37.241627
+},
+{
+"id": "ovt-310",
+"name": "Kerugoya Catholic Church",
+"group": "Church & worship",
+"lat": -0.501314,
+"lon": 37.278005
+},
+{
+"id": "ovt-311",
+"name": "Catholic Diocese of Murang'a",
+"group": "Church & worship",
+"lat": -0.72207,
+"lon": 37.1599
+},
+{
+"id": "ovt-312",
+"name": "Wanjau Technical and Vocational Training  Institute  Embu",
+"group": "School",
+"lat": -0.501567,
+"lon": 37.279766
+},
+{
+"id": "ovt-313",
+"name": "kings Bistro",
+"group": "Food & drink",
+"lat": -0.939088,
+"lon": 37.125249
+},
+{
+"id": "ovt-314",
+"name": "Karatina city",
+"group": "Church & worship",
+"lat": -0.482348,
+"lon": 37.125034
+},
+{
+"id": "ovt-315",
+"name": "Pigeon Park",
+"group": "Leisure & nature",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-316",
+"name": "The Nazarene Preparatory Kawaida Campus",
+"group": "School",
+"lat": -0.713099,
+"lon": 37.0352
+},
+{
+"id": "ovt-317",
+"name": "Githumu Hospital",
+"group": "Health",
+"lat": -0.827263,
+"lon": 36.913614
+},
+{
+"id": "ovt-318",
+"name": "Wiklund Properties",
+"group": "Business & services",
+"lat": -0.9354,
+"lon": 37.123358
+},
+{
+"id": "ovt-319",
+"name": "Full Gospel church Njumbi LCA Murang'a",
+"group": "Church & worship",
+"lat": -0.64206,
+"lon": 36.95902
+},
+{
+"id": "ovt-320",
+"name": "Newwell",
+"group": "Business & services",
+"lat": -0.479681,
+"lon": 37.11163
+},
+{
+"id": "ovt-321",
+"name": "Wang'uru Law Courts",
+"group": "Government & police",
+"lat": -0.692794,
+"lon": 37.375405
+},
+{
+"id": "ovt-322",
+"name": "Jubilee Christian Church",
+"group": "Church & worship",
+"lat": -0.721646,
+"lon": 37.16465
+},
+{
+"id": "ovt-323",
+"name": "State Palace Hotel & Lounge",
+"group": "Food & drink",
+"lat": -0.616483,
+"lon": 37.203462
+},
+{
+"id": "ovt-324",
+"name": "Othaya Catholic Parish",
+"group": "Church & worship",
+"lat": -0.548604,
+"lon": 36.944845
+},
+{
+"id": "ovt-325",
+"name": "Trinity Gospel Chapel - Baricho",
+"group": "Church & worship",
+"lat": -0.52768,
+"lon": 37.238803
+},
+{
+"id": "ovt-326",
+"name": "Napoleons Rafting CAMP Sagana",
+"group": "Business & services",
+"lat": -0.665531,
+"lon": 37.209968
+},
+{
+"id": "ovt-327",
+"name": "Springcrest Medical Center",
+"group": "Health",
+"lat": -0.54975,
+"lon": 36.945644
+},
+{
+"id": "ovt-328",
+"name": "Kerugoya Town Centre",
+"group": "Shop",
+"lat": -0.50362,
+"lon": 37.283473
+},
+{
+"id": "ovt-329",
+"name": "Red Java Lounge -Kerugoya",
+"group": "Food & drink",
+"lat": -0.499332,
+"lon": 37.277622
+},
+{
+"id": "ovt-330",
+"name": "Ministry of Healt Sagana Hospital",
+"group": "Health",
+"lat": -0.666651,
+"lon": 37.208896
+},
+{
+"id": "ovt-331",
+"name": "Githumu Secondary School",
+"group": "School",
+"lat": -0.828531,
+"lon": 36.913523
+},
+{
+"id": "ovt-332",
+"name": "Murang's Sawa Lodge",
+"group": "Hotel & lodging",
+"lat": -0.722207,
+"lon": 37.159013
+},
+{
+"id": "ovt-333",
+"name": "Moonshine Paints",
+"group": "Shop",
+"lat": -0.496181,
+"lon": 37.278457
+},
+{
+"id": "ovt-334",
+"name": "Kathukeni",
+"group": "Community",
+"lat": -0.63,
+"lon": 37.05
+},
+{
+"id": "ovt-335",
+"name": "Kerugoya Teachers' College",
+"group": "School",
+"lat": -0.5,
+"lon": 37.2833
+},
+{
+"id": "ovt-336",
+"name": "Christian Church International -Kabati. Murang'a",
+"group": "Church & worship",
+"lat": -0.88486,
+"lon": 36.97896
+},
+{
+"id": "ovt-337",
+"name": "Happy town carwash kerugoya",
+"group": "Other",
+"lat": -0.50076,
+"lon": 37.278866
+},
+{
+"id": "ovt-338",
+"name": "Wang'uru catholic church",
+"group": "Church & worship",
+"lat": -0.686269,
+"lon": 37.361957
+},
+{
+"id": "ovt-339",
+"name": "St. Joan's Academy",
+"group": "School",
+"lat": -0.716667,
+"lon": 37.15
+},
+{
+"id": "ovt-340",
+"name": "Pelings Limited",
+"group": "Business & services",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-341",
+"name": "Kairi-ini secondary school",
+"group": "School",
+"lat": -0.52474,
+"lon": 37.17857
+},
+{
+"id": "ovt-342",
+"name": "DisneyLand Resort",
+"group": "Hotel & lodging",
+"lat": -0.708783,
+"lon": 37.256876
+},
+{
+"id": "ovt-343",
+"name": "Karatina Central SDA Church Choir",
+"group": "Church & worship",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-344",
+"name": "Christian Church Family, Rehoboth-Naiberi",
+"group": "Church & worship",
+"lat": -0.656024,
+"lon": 37.394213
+},
+{
+"id": "ovt-345",
+"name": "Kariua Secondary School",
+"group": "School",
+"lat": -0.817513,
+"lon": 36.974695
+},
+{
+"id": "ovt-346",
+"name": "Victors Chapel International",
+"group": "Church & worship",
+"lat": -0.476229,
+"lon": 37.125153
+},
+{
+"id": "ovt-347",
+"name": "Kianderi Girls School",
+"group": "School",
+"lat": -0.721254,
+"lon": 36.969948
+},
+{
+"id": "ovt-348",
+"name": "Mangoto Cattle Ranch",
+"group": "Estate & farm",
+"lat": -0.88485,
+"lon": 36.97895
+},
+{
+"id": "ovt-349",
+"name": "Bishop Gatimu Ngandu Girls High  School, Karatina.",
+"group": "School",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-350",
+"name": "Riverside Park Kutus",
+"group": "Leisure & nature",
+"lat": -0.574501,
+"lon": 37.314224
+},
+{
+"id": "ovt-351",
+"name": "Applied Institute of Agriculture and Technology",
+"group": "School",
+"lat": -0.666667,
+"lon": 37.2
+},
+{
+"id": "ovt-352",
+"name": "CnB COSMOfragrances.",
+"group": "Business & services",
+"lat": -0.721488,
+"lon": 37.160485
+},
+{
+"id": "ovt-353",
+"name": "Fountain School Mwea",
+"group": "School",
+"lat": -0.68862,
+"lon": 37.362217
+},
+{
+"id": "ovt-354",
+"name": "Maanet Gardens Hotel",
+"group": "Hotel & lodging",
+"lat": -0.567741,
+"lon": 37.331007
+},
+{
+"id": "ovt-355",
+"name": "M-Series Lounge",
+"group": "Food & drink",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-356",
+"name": "Ruiru Astra Turf Stadium",
+"group": "Other",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-357",
+"name": "Karatina General Hospital",
+"group": "Health",
+"lat": -0.483157,
+"lon": 37.125932
+},
+{
+"id": "ovt-358",
+"name": "Mathioya Booksellers & Stationers",
+"group": "Shop",
+"lat": -0.73197,
+"lon": 37.14934
+},
+{
+"id": "ovt-359",
+"name": "Olumara Farm",
+"group": "Estate & farm",
+"lat": -0.533333,
+"lon": 37.2
+},
+{
+"id": "ovt-360",
+"name": "Shatel Communication",
+"group": "Shop",
+"lat": -0.466667,
+"lon": 37.2333
+},
+{
+"id": "ovt-361",
+"name": "ACK St Luke's Wang'uru Parish",
+"group": "Church & worship",
+"lat": -0.660381,
+"lon": 37.359446
+},
+{
+"id": "ovt-362",
+"name": "Harken College",
+"group": "School",
+"lat": -0.732625,
+"lon": 37.13543
+},
+{
+"id": "ovt-363",
+"name": "Gospel Outreach Church Witima",
+"group": "Church & worship",
+"lat": -0.550729,
+"lon": 36.9432
+},
+{
+"id": "ovt-364",
+"name": "Rurii Secondary School",
+"group": "School",
+"lat": -0.72476,
+"lon": 37.16596
+},
+{
+"id": "ovt-365",
+"name": "PCEA Kerugoya Town Church",
+"group": "Church & worship",
+"lat": -0.506383,
+"lon": 37.281857
+},
+{
+"id": "ovt-366",
+"name": "Olumara Farm",
+"group": "Estate & farm",
+"lat": -0.544278,
+"lon": 37.220503
+},
+{
+"id": "ovt-367",
+"name": "Kamahuha vocational training institute",
+"group": "School",
+"lat": -0.876682,
+"lon": 37.143711
+},
+{
+"id": "ovt-368",
+"name": "Nyangati Secondary School",
+"group": "School",
+"lat": -0.620416,
+"lon": 37.364125
+},
+{
+"id": "ovt-369",
+"name": "Vidhu Ramji Academy-Murang'a",
+"group": "School",
+"lat": -0.721338,
+"lon": 37.157953
+},
+{
+"id": "ovt-370",
+"name": "Khizer Tech Solutions",
+"group": "Shop",
+"lat": -0.720467,
+"lon": 37.159406
+},
+{
+"id": "ovt-371",
+"name": "Christ the King,kiangai Parish",
+"group": "Church & worship",
+"lat": -0.478052,
+"lon": 37.178604
+},
+{
+"id": "ovt-372",
+"name": "St Paul Thomas Academy",
+"group": "School",
+"lat": -0.79588,
+"lon": 37.13452
+},
+{
+"id": "ovt-373",
+"name": "Stop and Shop Kobil Makutano",
+"group": "Shop",
+"lat": -0.938518,
+"lon": 37.124431
+},
+{
+"id": "ovt-374",
+"name": "Careprime Imaging and Diagnostic Center",
+"group": "Health",
+"lat": -0.721456,
+"lon": 37.158049
+},
+{
+"id": "ovt-375",
+"name": "Murang'a Courtyard Hotel",
+"group": "Hotel & lodging",
+"lat": -0.718723,
+"lon": 37.15568
+},
+{
+"id": "ovt-376",
+"name": "Kaweru",
+"group": "Other",
+"lat": -0.650001,
+"lon": 37.100003
+},
+{
+"id": "ovt-377",
+"name": "Kenya Police Kerugoya Police Station",
+"group": "Government & police",
+"lat": -0.497455,
+"lon": 37.282174
+},
+{
+"id": "ovt-378",
+"name": "Antioch Ind. Baptist Church",
+"group": "Church & worship",
+"lat": -0.477432,
+"lon": 37.131343
+},
+{
+"id": "ovt-379",
+"name": "The Paradise Curtains & Interiors",
+"group": "Business & services",
+"lat": -0.72095,
+"lon": 37.15747
+},
+{
+"id": "ovt-380",
+"name": "Naima Safaris",
+"group": "Business & services",
+"lat": -0.7,
+"lon": 37.1167
+},
+{
+"id": "ovt-381",
+"name": "Gathaithi primary school",
+"group": "Other",
+"lat": -0.482544,
+"lon": 37.122568
+},
+{
+"id": "ovt-382",
+"name": "Othaya St Thomas Academy",
+"group": "School",
+"lat": -0.547297,
+"lon": 36.945771
+},
+{
+"id": "ovt-383",
+"name": "Kmtc Muranga Campus",
+"group": "Other",
+"lat": -0.719145,
+"lon": 37.16225
+},
+{
+"id": "ovt-384",
+"name": "Cornerstone Christian church murang'a mwirua",
+"group": "Church & worship",
+"lat": -0.91487,
+"lon": 37.20172
+},
+{
+"id": "ovt-385",
+"name": "Kenya Assemblies of God Sagana",
+"group": "Church & worship",
+"lat": -0.666273,
+"lon": 37.208506
+},
+{
+"id": "ovt-386",
+"name": "Mitubiri Ranch",
+"group": "Community",
+"lat": -0.98,
+"lon": 37.15
+},
+{
+"id": "ovt-387",
+"name": "Ole Sidai Riverine Gardens",
+"group": "Other",
+"lat": -0.481537,
+"lon": 37.139819
+},
+{
+"id": "ovt-388",
+"name": "Eliper hotel",
+"group": "Hotel & lodging",
+"lat": -0.72207,
+"lon": 37.15992
+},
+{
+"id": "ovt-389",
+"name": "Mayor's Lounge",
+"group": "Food & drink",
+"lat": -0.504357,
+"lon": 37.278947
+},
+{
+"id": "ovt-390",
+"name": "Hosannah Junior Academy - Kerugoya",
+"group": "School",
+"lat": -0.49558,
+"lon": 37.27541
+},
+{
+"id": "ovt-391",
+"name": "The Durace Farm",
+"group": "Estate & farm",
+"lat": -0.553428,
+"lon": 37.320909
+},
+{
+"id": "ovt-392",
+"name": "Kimorori Vocational Training Centre",
+"group": "School",
+"lat": -0.93658,
+"lon": 37.12284
+},
+{
+"id": "ovt-393",
+"name": "Silver Winds Resort, Karatina, Nyeri County",
+"group": "Hotel & lodging",
+"lat": -0.468088,
+"lon": 37.138457
+},
+{
+"id": "ovt-394",
+"name": "The castle hotel karatina",
+"group": "Food & drink",
+"lat": -0.48011,
+"lon": 37.12389
+},
+{
+"id": "ovt-395",
+"name": "Mukurweini District Hospital",
+"group": "Health",
+"lat": -0.561989,
+"lon": 37.020264
+},
+{
+"id": "ovt-396",
+"name": "Kiria-Ini Catholic Church",
+"group": "Church & worship",
+"lat": -0.601157,
+"lon": 36.950798
+},
+{
+"id": "ovt-397",
+"name": "Trotters Hotel- KENOL",
+"group": "Hotel & lodging",
+"lat": -0.93658,
+"lon": 37.12284
+},
+{
+"id": "ovt-398",
+"name": "Blue Hill Resort Sagana",
+"group": "Leisure & nature",
+"lat": -0.671745,
+"lon": 37.208153
+},
+{
+"id": "ovt-399",
+"name": "Kenya veterinary professionals",
+"group": "Business & services",
+"lat": -0.567012,
+"lon": 37.332691
+},
+{
+"id": "ovt-400",
+"name": "Makutano (Mwea)",
+"group": "Business & services",
+"lat": -0.757925,
+"lon": 37.276108
+},
+{
+"id": "ovt-401",
+"name": "Branix Drycleaners and Laundry Ltd",
+"group": "Business & services",
+"lat": -0.656024,
+"lon": 37.394213
+}
+]
+}

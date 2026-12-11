@@ -2,8 +2,8 @@
     <string name="auth_phone_title">Enter your phone number</string>
     <string name="auth_phone_subtitle">We\'ll send you a 6-digit code by SMS.</string>
     <string name="auth_phone_label">Phone number</string>
-    <string name="auth_phone_prefix">+254</string>
-    <string name="auth_phone_placeholder">712 345 678</string>
+    <string name="auth_phone_prefix" translatable="false">+254</string>
+    <string name="auth_phone_placeholder" translatable="false">712 345 678</string>
     <string name="auth_phone_invalid">Enter a valid Kenyan mobile number, like 0712 345 678.</string>
     <string name="auth_continue">Continue</string>
     <string name="auth_network_error">Couldn\'t reach Dash. Check your connection and try again.</string>

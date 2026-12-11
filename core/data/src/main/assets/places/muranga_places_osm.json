@@ -1,0 +1,5837 @@
+{
+"source": "OpenStreetMap",
+"license": "ODbL 1.0",
+"attribution": "© OpenStreetMap contributors",
+"extract": "2026-12-08",
+"centre": [
+-0.7196,
+37.1526
+],
+"radius_km": 30,
+"places": [
+{
+"id": "osm-0",
+"name": "Wamumu",
+"group": "Village & town",
+"lat": -0.75,
+"lon": 37.3166
+},
+{
+"id": "osm-1",
+"name": "Thanju",
+"group": "Village & town",
+"lat": -0.6833,
+"lon": 37.2333
+},
+{
+"id": "osm-2",
+"name": "Thiba",
+"group": "Village & town",
+"lat": -0.6833,
+"lon": 37.35
+},
+{
+"id": "osm-3",
+"name": "Sagana",
+"group": "Village & town",
+"lat": -0.666531,
+"lon": 37.208151
+},
+{
+"id": "osm-4",
+"name": "Njega",
+"group": "Village & town",
+"lat": -0.6166,
+"lon": 37.3166
+},
+{
+"id": "osm-5",
+"name": "Nguka",
+"group": "Village & town",
+"lat": -0.666407,
+"lon": 37.316748
+},
+{
+"id": "osm-6",
+"name": "Nyamindi",
+"group": "Village & town",
+"lat": -0.6666,
+"lon": 37.4166
+},
+{
+"id": "osm-7",
+"name": "Mwathaini",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.3666
+},
+{
+"id": "osm-8",
+"name": "Murubara",
+"group": "Village & town",
+"lat": -0.666601,
+"lon": 37.3666
+},
+{
+"id": "osm-9",
+"name": "Mugumoini",
+"group": "Village & town",
+"lat": -0.633402,
+"lon": 37.366552
+},
+{
+"id": "osm-10",
+"name": "Mathigaine",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.3833
+},
+{
+"id": "osm-11",
+"name": "Mathangauta",
+"group": "Village & town",
+"lat": -0.641008,
+"lon": 37.372984
+},
+{
+"id": "osm-12",
+"name": "Matandara",
+"group": "Village & town",
+"lat": -0.639185,
+"lon": 37.375971
+},
+{
+"id": "osm-13",
+"name": "Mahigaini",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.3833
+},
+{
+"id": "osm-14",
+"name": "Kirigi",
+"group": "Village & town",
+"lat": -0.666591,
+"lon": 37.366601
+},
+{
+"id": "osm-15",
+"name": "Kirigo",
+"group": "Village & town",
+"lat": -0.6666,
+"lon": 37.3833
+},
+{
+"id": "osm-16",
+"name": "Kiriko",
+"group": "Village & town",
+"lat": -0.6666,
+"lon": 37.4
+},
+{
+"id": "osm-17",
+"name": "Kirimaine",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.4
+},
+{
+"id": "osm-18",
+"name": "Kiuu",
+"group": "Village & town",
+"lat": -0.596481,
+"lon": 37.149018
+},
+{
+"id": "osm-19",
+"name": "Kiuria",
+"group": "Village & town",
+"lat": -0.666616,
+"lon": 37.316608
+},
+{
+"id": "osm-20",
+"name": "Kirogo",
+"group": "Village & town",
+"lat": -0.6666,
+"lon": 37.3833
+},
+{
+"id": "osm-21",
+"name": "Kirimiri",
+"group": "Village & town",
+"lat": -0.9166,
+"lon": 37.25
+},
+{
+"id": "osm-22",
+"name": "Kimbimbi",
+"group": "Village & town",
+"lat": -0.6166,
+"lon": 37.3666
+},
+{
+"id": "osm-23",
+"name": "Kilimaini",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.4
+},
+{
+"id": "osm-24",
+"name": "Kiaga",
+"group": "Village & town",
+"lat": -0.6,
+"lon": 37.2666
+},
+{
+"id": "osm-25",
+"name": "Kiamuchege",
+"group": "Village & town",
+"lat": -0.6666,
+"lon": 37.3833
+},
+{
+"id": "osm-26",
+"name": "Kiarakongo",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.35
+},
+{
+"id": "osm-27",
+"name": "Karaba",
+"group": "Village & town",
+"lat": -0.7666,
+"lon": 37.3666
+},
+{
+"id": "osm-28",
+"name": "Karima",
+"group": "Village & town",
+"lat": -0.683315,
+"lon": 37.33371
+},
+{
+"id": "osm-29",
+"name": "Karima",
+"group": "Village & town",
+"lat": -0.6333,
+"lon": 37.1833
+},
+{
+"id": "osm-30",
+"name": "Kameichiri",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.3
+},
+{
+"id": "osm-31",
+"name": "Kamuchege",
+"group": "Village & town",
+"lat": -0.6666,
+"lon": 37.3833
+},
+{
+"id": "osm-32",
+"name": "Kangaru",
+"group": "Village & town",
+"lat": -0.6333,
+"lon": 37.2333
+},
+{
+"id": "osm-33",
+"name": "Kandongo",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.2833
+},
+{
+"id": "osm-34",
+"name": "Kangai",
+"group": "Village & town",
+"lat": -0.6166,
+"lon": 37.3
+},
+{
+"id": "osm-35",
+"name": "Kagio",
+"group": "Village & town",
+"lat": -0.6166,
+"lon": 37.25
+},
+{
+"id": "osm-36",
+"name": "Gikuu",
+"group": "Village & town",
+"lat": -0.7166,
+"lon": 37.25
+},
+{
+"id": "osm-37",
+"name": "Gathigiriri",
+"group": "Village & town",
+"lat": -0.6833,
+"lon": 37.4
+},
+{
+"id": "osm-38",
+"name": "Githagoya",
+"group": "Village & town",
+"lat": -0.65,
+"lon": 37.2166
+},
+{
+"id": "osm-39",
+"name": "Chiba",
+"group": "Village & town",
+"lat": -0.6833,
+"lon": 37.3333
+},
+{
+"id": "osm-40",
+"name": "Gacogu",
+"group": "Village & town",
+"lat": -0.7166,
+"lon": 37.4166
+},
+{
+"id": "osm-41",
+"name": "Gacharu",
+"group": "Village & town",
+"lat": -0.6333,
+"lon": 37.2166
+},
+{
+"id": "osm-42",
+"name": "Gacharu",
+"group": "Village & town",
+"lat": -0.6166,
+"lon": 37.2
+},
+{
+"id": "osm-43",
+"name": "Skyline Petrol Station",
+"group": "Fuel",
+"lat": -0.666123,
+"lon": 37.211095
+},
+{
+"id": "osm-44",
+"name": "Mathaithi Girls' School",
+"group": "School",
+"lat": -0.480197,
+"lon": 37.113277
+},
+{
+"id": "osm-45",
+"name": "Mukurwe-Ini Road Junction",
+"group": "Leisure & nature",
+"lat": -0.482049,
+"lon": 37.108287
+},
+{
+"id": "osm-46",
+"name": "Gatimu Ngandu",
+"group": "School",
+"lat": -0.480417,
+"lon": 37.087054
+},
+{
+"id": "osm-47",
+"name": "Huhi",
+"group": "Fuel",
+"lat": -0.91485,
+"lon": 37.201611
+},
+{
+"id": "osm-48",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.666193,
+"lon": 37.212729
+},
+{
+"id": "osm-49",
+"name": "Kakuzi Limited",
+"group": "Other",
+"lat": -0.930455,
+"lon": 37.168427
+},
+{
+"id": "osm-50",
+"name": "Sagana",
+"group": "Other",
+"lat": -0.907022,
+"lon": 37.208115
+},
+{
+"id": "osm-51",
+"name": "Murang'a Teachers College",
+"group": "School",
+"lat": -0.901781,
+"lon": 37.212055
+},
+{
+"id": "osm-52",
+"name": "Kambiti Town",
+"group": "Village & town",
+"lat": -0.830483,
+"lon": 37.231188
+},
+{
+"id": "osm-53",
+"name": "Makutano Junction",
+"group": "Road",
+"lat": -0.787522,
+"lon": 37.2688
+},
+{
+"id": "osm-54",
+"name": "Horticultural Development Association",
+"group": "Other",
+"lat": -0.75588,
+"lon": 37.277543
+},
+{
+"id": "osm-55",
+"name": "CMI - Christ Primary School",
+"group": "School",
+"lat": -0.744453,
+"lon": 37.277588
+},
+{
+"id": "osm-56",
+"name": "Kangocho Primary School",
+"group": "School",
+"lat": -0.664514,
+"lon": 37.208673
+},
+{
+"id": "osm-57",
+"name": "Africana Curio Shop",
+"group": "Shop",
+"lat": -0.553926,
+"lon": 37.186207
+},
+{
+"id": "osm-58",
+"name": "Kibingoti Town",
+"group": "Village & town",
+"lat": -0.563415,
+"lon": 37.187604
+},
+{
+"id": "osm-59",
+"name": "Kibirigwi Girls Secondary School",
+"group": "School",
+"lat": -0.528898,
+"lon": 37.181186
+},
+{
+"id": "osm-60",
+"name": "Abadares Curio Shop",
+"group": "Leisure & nature",
+"lat": -0.505379,
+"lon": 37.162528
+},
+{
+"id": "osm-61",
+"name": "Kenya Libray Services - Karatina",
+"group": "Building",
+"lat": -0.483652,
+"lon": 37.130978
+},
+{
+"id": "osm-62",
+"name": "Mathira Farmers Sacco",
+"group": "Food & drink",
+"lat": -0.483905,
+"lon": 37.131912
+},
+{
+"id": "osm-63",
+"name": "Hotel Starbucks",
+"group": "Leisure & nature",
+"lat": -0.48272,
+"lon": 37.125062
+},
+{
+"id": "osm-64",
+"name": "Total",
+"group": "Fuel",
+"lat": -0.483293,
+"lon": 37.12567
+},
+{
+"id": "osm-65",
+"name": "Karatina",
+"group": "Village & town",
+"lat": -0.482246,
+"lon": 37.125224
+},
+{
+"id": "osm-66",
+"name": "Wanguru (Thiba) Airport",
+"group": "Other",
+"lat": -0.694895,
+"lon": 37.376668
+},
+{
+"id": "osm-67",
+"name": "Othaya",
+"group": "Village & town",
+"lat": -0.549206,
+"lon": 36.945527
+},
+{
+"id": "osm-68",
+"name": "Kandara",
+"group": "Village & town",
+"lat": -0.895352,
+"lon": 37.000741
+},
+{
+"id": "osm-69",
+"name": "Maragua",
+"group": "Village & town",
+"lat": -0.795212,
+"lon": 37.13228
+},
+{
+"id": "osm-70",
+"name": "Murang'a",
+"group": "Village & town",
+"lat": -0.723656,
+"lon": 37.157586
+},
+{
+"id": "osm-71",
+"name": "Karuri",
+"group": "Village & town",
+"lat": -0.713371,
+"lon": 37.035691
+},
+{
+"id": "osm-72",
+"name": "Kerugoya",
+"group": "Village & town",
+"lat": -0.49633,
+"lon": 37.278584
+},
+{
+"id": "osm-73",
+"name": "Kutus",
+"group": "Village & town",
+"lat": -0.573099,
+"lon": 37.32785
+},
+{
+"id": "osm-74",
+"name": "Kangema",
+"group": "Village & town",
+"lat": -0.684786,
+"lon": 36.964248
+},
+{
+"id": "osm-75",
+"name": "Kahuti",
+"group": "Village & town",
+"lat": -0.712422,
+"lon": 36.969381
+},
+{
+"id": "osm-76",
+"name": "Kahuro",
+"group": "Village & town",
+"lat": -0.748545,
+"lon": 37.007226
+},
+{
+"id": "osm-77",
+"name": "Mission Falls",
+"group": "Leisure & nature",
+"lat": -0.695846,
+"lon": 37.242507
+},
+{
+"id": "osm-78",
+"name": "Savage Wilderness",
+"group": "Leisure & nature",
+"lat": -0.707485,
+"lon": 37.245075
+},
+{
+"id": "osm-79",
+"name": "Rapids Camp",
+"group": "Leisure & nature",
+"lat": -0.696333,
+"lon": 37.242481
+},
+{
+"id": "osm-80",
+"name": "Mt. Kanbicho",
+"group": "Leisure & nature",
+"lat": -0.693797,
+"lon": 37.221678
+},
+{
+"id": "osm-81",
+"name": "Total",
+"group": "Fuel",
+"lat": -0.482278,
+"lon": 37.122429
+},
+{
+"id": "osm-82",
+"name": "Kigumo",
+"group": "Village & town",
+"lat": -0.801968,
+"lon": 36.962066
+},
+{
+"id": "osm-83",
+"name": "Gachocho",
+"group": "Village & town",
+"lat": -0.785871,
+"lon": 36.987418
+},
+{
+"id": "osm-84",
+"name": "Kanyenyaini",
+"group": "Village & town",
+"lat": -0.685065,
+"lon": 36.891853
+},
+{
+"id": "osm-85",
+"name": "Kiriaini",
+"group": "Village & town",
+"lat": -0.601287,
+"lon": 36.951754
+},
+{
+"id": "osm-86",
+"name": "Barclays",
+"group": "Bank & money",
+"lat": -0.482261,
+"lon": 37.126519
+},
+{
+"id": "osm-87",
+"name": "Calabash Inn",
+"group": "Leisure & nature",
+"lat": -0.482263,
+"lon": 37.12604
+},
+{
+"id": "osm-88",
+"name": "Karatina",
+"group": "Stage & transport",
+"lat": -0.477101,
+"lon": 37.127297
+},
+{
+"id": "osm-89",
+"name": "Petro Gas Station Muranga",
+"group": "Fuel",
+"lat": -0.732866,
+"lon": 37.148947
+},
+{
+"id": "osm-90",
+"name": "Kenol Kobil",
+"group": "Fuel",
+"lat": -0.728993,
+"lon": 37.151994
+},
+{
+"id": "osm-91",
+"name": "Huhi Petrol Station",
+"group": "Fuel",
+"lat": -0.725284,
+"lon": 37.1623
+},
+{
+"id": "osm-92",
+"name": "Maragua",
+"group": "Stage & transport",
+"lat": -0.800242,
+"lon": 37.129907
+},
+{
+"id": "osm-93",
+"name": "Tũmũtũmũ Hill",
+"group": "Leisure & nature",
+"lat": -0.496515,
+"lon": 37.079199
+},
+{
+"id": "osm-94",
+"name": "Makuyu",
+"group": "Village & town",
+"lat": -0.900584,
+"lon": 37.186523
+},
+{
+"id": "osm-95",
+"name": "Saba Saba",
+"group": "Village & town",
+"lat": -0.87698,
+"lon": 37.140289
+},
+{
+"id": "osm-96",
+"name": "Sagana",
+"group": "Stage & transport",
+"lat": -0.667505,
+"lon": 37.204233
+},
+{
+"id": "osm-97",
+"name": "Wanguru",
+"group": "Village & town",
+"lat": -0.684226,
+"lon": 37.358149
+},
+{
+"id": "osm-98",
+"name": "Kiria",
+"group": "Village & town",
+"lat": -0.757641,
+"lon": 37.070522
+},
+{
+"id": "osm-99",
+"name": "Total Muranga Service Station",
+"group": "Fuel",
+"lat": -0.72339,
+"lon": 37.155031
+},
+{
+"id": "osm-100",
+"name": "Mukurweini",
+"group": "Village & town",
+"lat": -0.56064,
+"lon": 37.050441
+},
+{
+"id": "osm-101",
+"name": "Baricho",
+"group": "Village & town",
+"lat": -0.555569,
+"lon": 37.240468
+},
+{
+"id": "osm-102",
+"name": "Kabati",
+"group": "Village & town",
+"lat": -0.953009,
+"lon": 37.107665
+},
+{
+"id": "osm-103",
+"name": "Acess Health Pharmacy",
+"group": "Health",
+"lat": -0.719892,
+"lon": 37.156257
+},
+{
+"id": "osm-104",
+"name": "Afya Chemists",
+"group": "Health",
+"lat": -0.722408,
+"lon": 37.159278
+},
+{
+"id": "osm-105",
+"name": "Chemist",
+"group": "Health",
+"lat": -0.721711,
+"lon": 37.16064
+},
+{
+"id": "osm-106",
+"name": "Counselling Services",
+"group": "Health",
+"lat": -0.722498,
+"lon": 37.159939
+},
+{
+"id": "osm-107",
+"name": "County Agrovet",
+"group": "Health",
+"lat": -0.721458,
+"lon": 37.161179
+},
+{
+"id": "osm-108",
+"name": "Daesak Chemist",
+"group": "Health",
+"lat": -0.721835,
+"lon": 37.154684
+},
+{
+"id": "osm-109",
+"name": "Drug Youth Rehabilitation Centre",
+"group": "Health",
+"lat": -0.717514,
+"lon": 37.160783
+},
+{
+"id": "osm-110",
+"name": "DynaPharm International Company",
+"group": "Health",
+"lat": -0.719937,
+"lon": 37.1564
+},
+{
+"id": "osm-111",
+"name": "Farmcare Agrovet",
+"group": "Health",
+"lat": -0.722344,
+"lon": 37.160522
+},
+{
+"id": "osm-112",
+"name": "Farmers guide Agrovet",
+"group": "Health",
+"lat": -0.731952,
+"lon": 37.149281
+},
+{
+"id": "osm-113",
+"name": "Flovins Chemist",
+"group": "Health",
+"lat": -0.720706,
+"lon": 37.157074
+},
+{
+"id": "osm-114",
+"name": "Focus Diagnostics Services",
+"group": "Health",
+"lat": -0.721357,
+"lon": 37.161006
+},
+{
+"id": "osm-115",
+"name": "Hadassa Health Care Centre;Muthonis Shop",
+"group": "Health",
+"lat": -0.721898,
+"lon": 37.154729
+},
+{
+"id": "osm-116",
+"name": "Home",
+"group": "Building",
+"lat": -0.733914,
+"lon": 37.151077
+},
+{
+"id": "osm-117",
+"name": "Huruma Medical Services",
+"group": "Health",
+"lat": -0.731807,
+"lon": 37.149919
+},
+{
+"id": "osm-118",
+"name": "Jibamani Chemist",
+"group": "Health",
+"lat": -0.720346,
+"lon": 37.159894
+},
+{
+"id": "osm-119",
+"name": "Jomol chemists",
+"group": "Health",
+"lat": -0.731129,
+"lon": 37.150737
+},
+{
+"id": "osm-120",
+"name": "Kahuro Chemist",
+"group": "Health",
+"lat": -0.721566,
+"lon": 37.15984
+},
+{
+"id": "osm-121",
+"name": "Kiriani Mission hospital",
+"group": "Health",
+"lat": -0.720574,
+"lon": 37.159165
+},
+{
+"id": "osm-122",
+"name": "Maathai Supermarket",
+"group": "Health",
+"lat": -0.720644,
+"lon": 37.16029
+},
+{
+"id": "osm-123",
+"name": "Maragi Store Agrovet",
+"group": "Health",
+"lat": -0.732033,
+"lon": 37.149263
+},
+{
+"id": "osm-124",
+"name": "Mathioya dispensing Chemists",
+"group": "Health",
+"lat": -0.721438,
+"lon": 37.159463
+},
+{
+"id": "osm-125",
+"name": "Mayo Clinic",
+"group": "Health",
+"lat": -0.720353,
+"lon": 37.156804
+},
+{
+"id": "osm-126",
+"name": "Mbiri chemist",
+"group": "Health",
+"lat": -0.731608,
+"lon": 37.15053
+},
+{
+"id": "osm-127",
+"name": "Medicare Pharmaceuticals",
+"group": "Health",
+"lat": -0.722362,
+"lon": 37.160116
+},
+{
+"id": "osm-128",
+"name": "Medrite Surgical Clinic",
+"group": "Health",
+"lat": -0.719765,
+"lon": 37.156203
+},
+{
+"id": "osm-129",
+"name": "Mukuyu Chemist",
+"group": "Health",
+"lat": -0.731934,
+"lon": 37.149586
+},
+{
+"id": "osm-130",
+"name": "Murang'a Veterinary Centre",
+"group": "Health",
+"lat": -0.720633,
+"lon": 37.157101
+},
+{
+"id": "osm-131",
+"name": "Muranga County Pharmacy",
+"group": "Health",
+"lat": -0.721277,
+"lon": 37.159893
+},
+{
+"id": "osm-132",
+"name": "Mukuyu Public Toilet",
+"group": "Community",
+"lat": -0.73301,
+"lon": 37.149351
+},
+{
+"id": "osm-133",
+"name": "Muranga Pharmacy",
+"group": "Health",
+"lat": -0.72077,
+"lon": 37.159876
+},
+{
+"id": "osm-134",
+"name": "Muyesu Medical centres",
+"group": "Health",
+"lat": -0.723266,
+"lon": 37.160648
+},
+{
+"id": "osm-135",
+"name": "Mwanjo Pharmacy",
+"group": "Health",
+"lat": -0.720463,
+"lon": 37.160164
+},
+{
+"id": "osm-136",
+"name": "Mwanjo Pharmacy",
+"group": "Health",
+"lat": -0.720607,
+"lon": 37.16029
+},
+{
+"id": "osm-137",
+"name": "Neno Opticians",
+"group": "Health",
+"lat": -0.722643,
+"lon": 37.160999
+},
+{
+"id": "osm-138",
+"name": "Njiri Agrovet",
+"group": "Health",
+"lat": -0.722939,
+"lon": 37.160494
+},
+{
+"id": "osm-139",
+"name": "Phymm Care Chemist",
+"group": "Health",
+"lat": -0.731382,
+"lon": 37.14955
+},
+{
+"id": "osm-140",
+"name": "Rahisi Agrovet",
+"group": "Health",
+"lat": -0.722903,
+"lon": 37.160477
+},
+{
+"id": "osm-141",
+"name": "Riara Chemist",
+"group": "Health",
+"lat": -0.731662,
+"lon": 37.14919
+},
+{
+"id": "osm-142",
+"name": "Smiles Dental Lab",
+"group": "Health",
+"lat": -0.722016,
+"lon": 37.160844
+},
+{
+"id": "osm-143",
+"name": "Thambiri Chemists",
+"group": "Health",
+"lat": -0.73291,
+"lon": 37.149254
+},
+{
+"id": "osm-144",
+"name": "Waiganjos ENT Clinic",
+"group": "Health",
+"lat": -0.720624,
+"lon": 37.157092
+},
+{
+"id": "osm-145",
+"name": "Kenya National Library Service - Karatina Library",
+"group": "Community",
+"lat": -0.481091,
+"lon": 37.12747
+},
+{
+"id": "osm-146",
+"name": "Pioneer School Maragua",
+"group": "School",
+"lat": -0.825288,
+"lon": 37.161754
+},
+{
+"id": "osm-147",
+"name": "Oldoiyo Lengai Hotel",
+"group": "Leisure & nature",
+"lat": -0.485732,
+"lon": 37.144394
+},
+{
+"id": "osm-148",
+"name": "GITITU PRIMARY SCHOOL",
+"group": "School",
+"lat": -0.504855,
+"lon": 37.027975
+},
+{
+"id": "osm-149",
+"name": "Gathinga Primary School",
+"group": "School",
+"lat": -0.509226,
+"lon": 37.007991
+},
+{
+"id": "osm-150",
+"name": "thageini pri",
+"group": "School",
+"lat": -0.510167,
+"lon": 37.046972
+},
+{
+"id": "osm-151",
+"name": "Kangubiri Girls High School",
+"group": "School",
+"lat": -0.490096,
+"lon": 37.028647
+},
+{
+"id": "osm-152",
+"name": "Kiaigi Primary School",
+"group": "School",
+"lat": -0.511908,
+"lon": 37.015561
+},
+{
+"id": "osm-153",
+"name": "Nyaithee Primary School",
+"group": "School",
+"lat": -0.499094,
+"lon": 37.044385
+},
+{
+"id": "osm-154",
+"name": "FT Nyammo Secondary School",
+"group": "School",
+"lat": -0.508659,
+"lon": 37.016498
+},
+{
+"id": "osm-155",
+"name": "Karo Primary School",
+"group": "School",
+"lat": -0.497099,
+"lon": 37.054718
+},
+{
+"id": "osm-156",
+"name": "Kiaraho Primary School",
+"group": "School",
+"lat": -0.512719,
+"lon": 37.061761
+},
+{
+"id": "osm-157",
+"name": "Gathungo Primary School",
+"group": "School",
+"lat": -0.515085,
+"lon": 37.036929
+},
+{
+"id": "osm-158",
+"name": "Gondo Primary School",
+"group": "School",
+"lat": -0.507521,
+"lon": 36.989983
+},
+{
+"id": "osm-159",
+"name": "Aguthi Secondary School",
+"group": "School",
+"lat": -0.501125,
+"lon": 37.025828
+},
+{
+"id": "osm-160",
+"name": "Kariti Secondary School",
+"group": "School",
+"lat": -0.869882,
+"lon": 37.022439
+},
+{
+"id": "osm-161",
+"name": "Mairungi Primary School",
+"group": "School",
+"lat": -0.86749,
+"lon": 37.021259
+},
+{
+"id": "osm-162",
+"name": "Frapa Leisure Gardens",
+"group": "Food & drink",
+"lat": -0.607452,
+"lon": 37.201245
+},
+{
+"id": "osm-163",
+"name": "Express Restaurant",
+"group": "Food & drink",
+"lat": -0.483335,
+"lon": 37.126746
+},
+{
+"id": "osm-164",
+"name": "Kiangwachi Catholic Church",
+"group": "Church & worship",
+"lat": -0.608574,
+"lon": 37.2013
+},
+{
+"id": "osm-165",
+"name": "AS Energy",
+"group": "Fuel",
+"lat": -0.699264,
+"lon": 37.251569
+},
+{
+"id": "osm-166",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.712758,
+"lon": 37.259125
+},
+{
+"id": "osm-167",
+"name": "Lake Energies",
+"group": "Fuel",
+"lat": -0.486455,
+"lon": 37.139518
+},
+{
+"id": "osm-168",
+"name": "Roots Resort & Spa",
+"group": "Food & drink",
+"lat": -0.666209,
+"lon": 37.211316
+},
+{
+"id": "osm-169",
+"name": "National Oil",
+"group": "Fuel",
+"lat": -0.76097,
+"lon": 37.274558
+},
+{
+"id": "osm-170",
+"name": "Bombay Inn",
+"group": "Food & drink",
+"lat": -0.936916,
+"lon": 37.133895
+},
+{
+"id": "osm-171",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.977475,
+"lon": 37.095977
+},
+{
+"id": "osm-172",
+"name": "Makuyu Boys High School",
+"group": "School",
+"lat": -0.912404,
+"lon": 37.204503
+},
+{
+"id": "osm-173",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.929697,
+"lon": 37.160111
+},
+{
+"id": "osm-174",
+"name": "Gulf Energy",
+"group": "Fuel",
+"lat": -0.93389,
+"lon": 37.14344
+},
+{
+"id": "osm-175",
+"name": "Kibirigwi",
+"group": "Village & town",
+"lat": -0.525177,
+"lon": 37.178402
+},
+{
+"id": "osm-176",
+"name": "Karua Hill",
+"group": "Leisure & nature",
+"lat": -0.80901,
+"lon": 37.184366
+},
+{
+"id": "osm-177",
+"name": "Kamigungu Hill",
+"group": "Leisure & nature",
+"lat": -0.58052,
+"lon": 37.204274
+},
+{
+"id": "osm-178",
+"name": "Kairungu Hill",
+"group": "Leisure & nature",
+"lat": -0.521668,
+"lon": 37.19737
+},
+{
+"id": "osm-179",
+"name": "Karĩma Hill",
+"group": "Leisure & nature",
+"lat": -0.536779,
+"lon": 36.969775
+},
+{
+"id": "osm-180",
+"name": "Karaba Police Station",
+"group": "Government & police",
+"lat": -0.770585,
+"lon": 37.365216
+},
+{
+"id": "osm-181",
+"name": "Little Flowers Primary School",
+"group": "School",
+"lat": -0.763115,
+"lon": 37.377866
+},
+{
+"id": "osm-182",
+"name": "Petrol Station",
+"group": "Fuel",
+"lat": -0.770711,
+"lon": 37.36291
+},
+{
+"id": "osm-183",
+"name": "Karaba Boys Secondary School",
+"group": "School",
+"lat": -0.763339,
+"lon": 37.378456
+},
+{
+"id": "osm-184",
+"name": "One Stop Cafe",
+"group": "Food & drink",
+"lat": -0.757073,
+"lon": 37.2785
+},
+{
+"id": "osm-185",
+"name": "East African Plateau",
+"group": "Leisure & nature",
+"lat": -0.5,
+"lon": 37.0
+},
+{
+"id": "osm-186",
+"name": "Barichu Coffee House",
+"group": "Food & drink",
+"lat": -0.484,
+"lon": 37.131814
+},
+{
+"id": "osm-187",
+"name": "Murtown Supermarkets",
+"group": "Market",
+"lat": -0.723574,
+"lon": 37.160742
+},
+{
+"id": "osm-188",
+"name": "Blessed Heritage Hotel",
+"group": "Food & drink",
+"lat": -0.929122,
+"lon": 36.989181
+},
+{
+"id": "osm-189",
+"name": "Kihumbu-ini Petrol Station",
+"group": "Fuel",
+"lat": -0.929449,
+"lon": 36.989497
+},
+{
+"id": "osm-190",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.929519,
+"lon": 37.159777
+},
+{
+"id": "osm-191",
+"name": "Thika Greens Golf Estate",
+"group": "Leisure & nature",
+"lat": -0.979748,
+"lon": 37.086869
+},
+{
+"id": "osm-192",
+"name": "IVAS GARDENS KABATI",
+"group": "Food & drink",
+"lat": -0.959732,
+"lon": 37.110071
+},
+{
+"id": "osm-193",
+"name": "National Oil Corporation-Kabati",
+"group": "Fuel",
+"lat": -0.957358,
+"lon": 37.110275
+},
+{
+"id": "osm-194",
+"name": "Kabati Centre",
+"group": "Shop",
+"lat": -0.952637,
+"lon": 37.107492
+},
+{
+"id": "osm-195",
+"name": "Kabati Centre",
+"group": "Fuel",
+"lat": -0.950801,
+"lon": 37.105783
+},
+{
+"id": "osm-196",
+"name": "Kabati Central Play Ground",
+"group": "Leisure & nature",
+"lat": -0.955026,
+"lon": 37.109355
+},
+{
+"id": "osm-197",
+"name": "Delmonte",
+"group": "Food & drink",
+"lat": -0.947657,
+"lon": 37.118482
+},
+{
+"id": "osm-198",
+"name": "Chawaru Plaza",
+"group": "Shop",
+"lat": -0.944323,
+"lon": 37.12182
+},
+{
+"id": "osm-199",
+"name": "Fort Hall Hotel",
+"group": "Leisure & nature",
+"lat": -0.941025,
+"lon": 37.126434
+},
+{
+"id": "osm-200",
+"name": "Boncare",
+"group": "Market",
+"lat": -0.93926,
+"lon": 37.123538
+},
+{
+"id": "osm-201",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.938809,
+"lon": 37.124127
+},
+{
+"id": "osm-202",
+"name": "Kenol",
+"group": "Church & worship",
+"lat": -0.939239,
+"lon": 37.124696
+},
+{
+"id": "osm-203",
+"name": "Glory Filling Station",
+"group": "Fuel",
+"lat": -0.938344,
+"lon": 37.122948
+},
+{
+"id": "osm-204",
+"name": "Gulf Energy Muranga Junction",
+"group": "Fuel",
+"lat": -0.937027,
+"lon": 37.122858
+},
+{
+"id": "osm-205",
+"name": "Magomano Restaurant Kenol",
+"group": "Food & drink",
+"lat": -0.936909,
+"lon": 37.123219
+},
+{
+"id": "osm-206",
+"name": "St Charles Lwanga Kenol Catholic Parish",
+"group": "Church & worship",
+"lat": -0.935536,
+"lon": 37.121501
+},
+{
+"id": "osm-207",
+"name": "Golden Palm Breeze",
+"group": "Leisure & nature",
+"lat": -0.93255,
+"lon": 37.123268
+},
+{
+"id": "osm-208",
+"name": "Santa More Gardens Hotel",
+"group": "Food & drink",
+"lat": -0.930566,
+"lon": 37.125182
+},
+{
+"id": "osm-209",
+"name": "Kariguini Secondary School",
+"group": "School",
+"lat": -0.923724,
+"lon": 37.114258
+},
+{
+"id": "osm-210",
+"name": "Green Park Mutoho",
+"group": "Food & drink",
+"lat": -0.903205,
+"lon": 37.1203
+},
+{
+"id": "osm-211",
+"name": "Gulf Energy",
+"group": "Fuel",
+"lat": -0.899325,
+"lon": 37.119055
+},
+{
+"id": "osm-212",
+"name": "Karugia Primary School",
+"group": "School",
+"lat": -0.892776,
+"lon": 37.1227
+},
+{
+"id": "osm-213",
+"name": "Karugia Shopping Center",
+"group": "Shop",
+"lat": -0.893157,
+"lon": 37.121242
+},
+{
+"id": "osm-214",
+"name": "Friends Filling Station",
+"group": "Fuel",
+"lat": -0.877063,
+"lon": 37.135826
+},
+{
+"id": "osm-215",
+"name": "Overflow Gas Station",
+"group": "Fuel",
+"lat": -0.877597,
+"lon": 37.138004
+},
+{
+"id": "osm-216",
+"name": "Casablanca Resort",
+"group": "Food & drink",
+"lat": -0.844448,
+"lon": 37.138964
+},
+{
+"id": "osm-217",
+"name": "Kaharati",
+"group": "Business & services",
+"lat": -0.843325,
+"lon": 37.137726
+},
+{
+"id": "osm-218",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.841126,
+"lon": 37.137857
+},
+{
+"id": "osm-219",
+"name": "Casablanca Resort Kaharati",
+"group": "Leisure & nature",
+"lat": -0.8366,
+"lon": 37.137987
+},
+{
+"id": "osm-220",
+"name": "Midway Bar $ Restaurant (Kwa Wa Maria)",
+"group": "Food & drink",
+"lat": -0.81623,
+"lon": 37.140292
+},
+{
+"id": "osm-221",
+"name": "The Trinity Primary School",
+"group": "School",
+"lat": -0.801957,
+"lon": 37.13652
+},
+{
+"id": "osm-222",
+"name": "Gathaithi Shopping Centre",
+"group": "Shop",
+"lat": -0.795925,
+"lon": 37.132405
+},
+{
+"id": "osm-223",
+"name": "Rubis Rurago Service station",
+"group": "Fuel",
+"lat": -0.794312,
+"lon": 37.129573
+},
+{
+"id": "osm-224",
+"name": "EQUITY BANK",
+"group": "Bank & money",
+"lat": -0.79482,
+"lon": 37.129446
+},
+{
+"id": "osm-225",
+"name": "Casids service station",
+"group": "Fuel",
+"lat": -0.792547,
+"lon": 37.130285
+},
+{
+"id": "osm-226",
+"name": "Maragwa Roadside Market",
+"group": "Market",
+"lat": -0.761398,
+"lon": 37.154719
+},
+{
+"id": "osm-227",
+"name": "Mbombo Reli Market",
+"group": "Market",
+"lat": -0.756031,
+"lon": 37.154702
+},
+{
+"id": "osm-228",
+"name": "JAMBO VILLAGE PARK HOTEL",
+"group": "Food & drink",
+"lat": -0.737202,
+"lon": 37.15059
+},
+{
+"id": "osm-229",
+"name": "Gulf Energy - Muranga",
+"group": "Fuel",
+"lat": -0.735647,
+"lon": 37.148808
+},
+{
+"id": "osm-230",
+"name": "Mufill Petrol Station",
+"group": "Fuel",
+"lat": -0.733785,
+"lon": 37.148798
+},
+{
+"id": "osm-231",
+"name": "Mukuyu Bus Station",
+"group": "Stage & transport",
+"lat": -0.732309,
+"lon": 37.149541
+},
+{
+"id": "osm-232",
+"name": "magunandu Supermarket",
+"group": "Market",
+"lat": -0.729546,
+"lon": 37.151373
+},
+{
+"id": "osm-233",
+"name": "Nokras Hotel saw rooms",
+"group": "Leisure & nature",
+"lat": -0.729496,
+"lon": 37.151819
+},
+{
+"id": "osm-234",
+"name": "NEW COUNTY KIMAMO BAR",
+"group": "Food & drink",
+"lat": -0.727179,
+"lon": 37.151205
+},
+{
+"id": "osm-235",
+"name": "Kimamo Bar",
+"group": "Food & drink",
+"lat": -0.726684,
+"lon": 37.149758
+},
+{
+"id": "osm-236",
+"name": "Kenol Mitiini",
+"group": "Fuel",
+"lat": -0.72708,
+"lon": 37.143865
+},
+{
+"id": "osm-237",
+"name": "The Tighties",
+"group": "Leisure & nature",
+"lat": -0.722534,
+"lon": 37.13713
+},
+{
+"id": "osm-238",
+"name": "Murang'a High School Playground",
+"group": "Leisure & nature",
+"lat": -0.717671,
+"lon": 37.146123
+},
+{
+"id": "osm-239",
+"name": "Fortune Green Hotel",
+"group": "Leisure & nature",
+"lat": -0.719295,
+"lon": 37.154612
+},
+{
+"id": "osm-240",
+"name": "Muranga Sports Club",
+"group": "Leisure & nature",
+"lat": -0.714521,
+"lon": 37.153701
+},
+{
+"id": "osm-241",
+"name": "Murang’A Law Courts",
+"group": "Business & services",
+"lat": -0.718176,
+"lon": 37.155682
+},
+{
+"id": "osm-242",
+"name": "COUNTY ASSEMBLY OF MURANG'A",
+"group": "Business & services",
+"lat": -0.719889,
+"lon": 37.158089
+},
+{
+"id": "osm-243",
+"name": "Murang'a County Education Offices",
+"group": "Business & services",
+"lat": -0.717492,
+"lon": 37.157821
+},
+{
+"id": "osm-244",
+"name": "Posta Muranga",
+"group": "Government & police",
+"lat": -0.717651,
+"lon": 37.15898
+},
+{
+"id": "osm-245",
+"name": "County Pride Grills & Restaurant",
+"group": "Food & drink",
+"lat": -0.719394,
+"lon": 37.160743
+},
+{
+"id": "osm-246",
+"name": "Faith Leather General Shop",
+"group": "Shop",
+"lat": -0.725634,
+"lon": 37.152284
+},
+{
+"id": "osm-247",
+"name": "Makavilla Resort Club",
+"group": "Leisure & nature",
+"lat": -0.722464,
+"lon": 37.156999
+},
+{
+"id": "osm-248",
+"name": "Total Mwihoti Service Station",
+"group": "Fuel",
+"lat": -0.721969,
+"lon": 37.155335
+},
+{
+"id": "osm-249",
+"name": "National Oil",
+"group": "Fuel",
+"lat": -0.720929,
+"lon": 37.158069
+},
+{
+"id": "osm-250",
+"name": "Marmu Restaurant",
+"group": "Food & drink",
+"lat": -0.72081,
+"lon": 37.158346
+},
+{
+"id": "osm-251",
+"name": "KCB Muranga Branch",
+"group": "Bank & money",
+"lat": -0.720979,
+"lon": 37.15896
+},
+{
+"id": "osm-252",
+"name": "SAGANA MATATU STAGE",
+"group": "Stage & transport",
+"lat": -0.723673,
+"lon": 37.161773
+},
+{
+"id": "osm-253",
+"name": "Mumbi Grounds",
+"group": "Leisure & nature",
+"lat": -0.725683,
+"lon": 37.160941
+},
+{
+"id": "osm-254",
+"name": "Mumbi Police Post",
+"group": "Government & police",
+"lat": -0.726386,
+"lon": 37.160644
+},
+{
+"id": "osm-255",
+"name": "ACK ST PETERS CHURCH MUKURIA HUNGU",
+"group": "Church & worship",
+"lat": -0.725663,
+"lon": 37.162991
+},
+{
+"id": "osm-256",
+"name": "Sun Citi Resort Sagana",
+"group": "Leisure & nature",
+"lat": -0.667054,
+"lon": 37.216131
+},
+{
+"id": "osm-257",
+"name": "SAGANA TECHNICAL TRAINING INSTITUTE",
+"group": "School",
+"lat": -0.664203,
+"lon": 37.216996
+},
+{
+"id": "osm-258",
+"name": "Sagana Police Station",
+"group": "Government & police",
+"lat": -0.661778,
+"lon": 37.218387
+},
+{
+"id": "osm-259",
+"name": "Maya Gardens Sagana",
+"group": "Leisure & nature",
+"lat": -0.659453,
+"lon": 37.215744
+},
+{
+"id": "osm-260",
+"name": "Sagana Catholic Parish",
+"group": "Church & worship",
+"lat": -0.660804,
+"lon": 37.218464
+},
+{
+"id": "osm-261",
+"name": "Savannah Motel",
+"group": "Food & drink",
+"lat": -0.703558,
+"lon": 37.182601
+},
+{
+"id": "osm-262",
+"name": "Kabuta Shopping Centre",
+"group": "Shop",
+"lat": -0.70432,
+"lon": 37.182141
+},
+{
+"id": "osm-263",
+"name": "Gakonya-Mukurweini Junction Bus Stop",
+"group": "Stage & transport",
+"lat": -0.676106,
+"lon": 37.192398
+},
+{
+"id": "osm-264",
+"name": "Jangwani Camp Sagana",
+"group": "Leisure & nature",
+"lat": -0.667996,
+"lon": 37.191765
+},
+{
+"id": "osm-265",
+"name": "Nokras Riverine",
+"group": "Leisure & nature",
+"lat": -0.66896,
+"lon": 37.19431
+},
+{
+"id": "osm-266",
+"name": "Sagana Town Council Offices",
+"group": "Business & services",
+"lat": -0.669603,
+"lon": 37.206211
+},
+{
+"id": "osm-267",
+"name": "Hotel Chakaka",
+"group": "Food & drink",
+"lat": -0.669411,
+"lon": 37.205764
+},
+{
+"id": "osm-268",
+"name": "National Oil Corporation-Sagana",
+"group": "Fuel",
+"lat": -0.669294,
+"lon": 37.20666
+},
+{
+"id": "osm-269",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.667649,
+"lon": 37.208413
+},
+{
+"id": "osm-270",
+"name": "Skyline Bar and Bistro",
+"group": "Food & drink",
+"lat": -0.666119,
+"lon": 37.210661
+},
+{
+"id": "osm-271",
+"name": "Sagana Shopping Mall",
+"group": "Shop",
+"lat": -0.664914,
+"lon": 37.210082
+},
+{
+"id": "osm-272",
+"name": "Total",
+"group": "Fuel",
+"lat": -0.664551,
+"lon": 37.209139
+},
+{
+"id": "osm-273",
+"name": "Sagana Fish Ponds",
+"group": "Leisure & nature",
+"lat": -0.661299,
+"lon": 37.200162
+},
+{
+"id": "osm-274",
+"name": "Shamrock Hotel",
+"group": "Leisure & nature",
+"lat": -0.611082,
+"lon": 37.202172
+},
+{
+"id": "osm-275",
+"name": "Kiangwaci Shopping Centre",
+"group": "Market",
+"lat": -0.609508,
+"lon": 37.202503
+},
+{
+"id": "osm-276",
+"name": "Kiangwachi Resort Camp",
+"group": "Leisure & nature",
+"lat": -0.597048,
+"lon": 37.197935
+},
+{
+"id": "osm-277",
+"name": "Goodluck Filling Station",
+"group": "Fuel",
+"lat": -0.565779,
+"lon": 37.187238
+},
+{
+"id": "osm-278",
+"name": "Star Energy",
+"group": "Fuel",
+"lat": -0.565569,
+"lon": 37.188139
+},
+{
+"id": "osm-279",
+"name": "Kibingoti Shopping Centre",
+"group": "Market",
+"lat": -0.564346,
+"lon": 37.188121
+},
+{
+"id": "osm-280",
+"name": "Oryx Energies",
+"group": "Fuel",
+"lat": -0.563032,
+"lon": 37.187386
+},
+{
+"id": "osm-281",
+"name": "Aspam Gas Station Sagana",
+"group": "Fuel",
+"lat": -0.561939,
+"lon": 37.187766
+},
+{
+"id": "osm-282",
+"name": "Hawks Energy Kibingoti",
+"group": "Fuel",
+"lat": -0.561393,
+"lon": 37.187265
+},
+{
+"id": "osm-283",
+"name": "Kangocho Secondary School",
+"group": "School",
+"lat": -0.508156,
+"lon": 37.163567
+},
+{
+"id": "osm-284",
+"name": "The Wild Olive Inn Karatina",
+"group": "Food & drink",
+"lat": -0.496869,
+"lon": 37.147467
+},
+{
+"id": "osm-285",
+"name": "Thailand Resort",
+"group": "Leisure & nature",
+"lat": -0.491459,
+"lon": 37.142971
+},
+{
+"id": "osm-286",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.485965,
+"lon": 37.138349
+},
+{
+"id": "osm-287",
+"name": "Omega Gardens Hotel",
+"group": "Leisure & nature",
+"lat": -0.48495,
+"lon": 37.133768
+},
+{
+"id": "osm-288",
+"name": "Omega Supermarkets",
+"group": "Market",
+"lat": -0.484697,
+"lon": 37.13397
+},
+{
+"id": "osm-289",
+"name": "Brookfield Academy",
+"group": "School",
+"lat": -0.483494,
+"lon": 37.133852
+},
+{
+"id": "osm-290",
+"name": "Brookfield Boys' High School",
+"group": "School",
+"lat": -0.483733,
+"lon": 37.133368
+},
+{
+"id": "osm-291",
+"name": "Karatina Girls Secondary School",
+"group": "School",
+"lat": -0.484579,
+"lon": 37.129849
+},
+{
+"id": "osm-292",
+"name": "Highway Breeze Bar & Restaurant",
+"group": "Food & drink",
+"lat": -0.483639,
+"lon": 37.128265
+},
+{
+"id": "osm-293",
+"name": "Karatina Law Courts",
+"group": "Government & police",
+"lat": -0.481116,
+"lon": 37.128237
+},
+{
+"id": "osm-294",
+"name": "Karatina Police Station",
+"group": "Government & police",
+"lat": -0.479844,
+"lon": 37.129053
+},
+{
+"id": "osm-295",
+"name": "Postbank Karatina Branch",
+"group": "Bank & money",
+"lat": -0.482841,
+"lon": 37.126798
+},
+{
+"id": "osm-296",
+"name": "National Bank Karatina",
+"group": "Bank & money",
+"lat": -0.482172,
+"lon": 37.125442
+},
+{
+"id": "osm-297",
+"name": "Co-operative Bank",
+"group": "Bank & money",
+"lat": -0.482377,
+"lon": 37.124544
+},
+{
+"id": "osm-298",
+"name": "Mathai Supermarket (Karatina)",
+"group": "Market",
+"lat": -0.483238,
+"lon": 37.124532
+},
+{
+"id": "osm-299",
+"name": "Karatina Town Hall",
+"group": "Business & services",
+"lat": -0.483943,
+"lon": 37.123797
+},
+{
+"id": "osm-300",
+"name": "Posta Karatina",
+"group": "Government & police",
+"lat": -0.483281,
+"lon": 37.124098
+},
+{
+"id": "osm-301",
+"name": "National Oil Corporation-Karatina",
+"group": "Fuel",
+"lat": -0.480021,
+"lon": 37.123785
+},
+{
+"id": "osm-302",
+"name": "OLA Energy",
+"group": "Fuel",
+"lat": -0.481961,
+"lon": 37.121706
+},
+{
+"id": "osm-303",
+"name": "Karatina Catholic Parish",
+"group": "Church & worship",
+"lat": -0.481672,
+"lon": 37.121568
+},
+{
+"id": "osm-304",
+"name": "Deliverance Church Karatina",
+"group": "Church & worship",
+"lat": -0.482081,
+"lon": 37.118796
+},
+{
+"id": "osm-305",
+"name": "Mathaithi PCEA Church",
+"group": "Church & worship",
+"lat": -0.47981,
+"lon": 37.113066
+},
+{
+"id": "osm-306",
+"name": "Mathaithi Primary School",
+"group": "School",
+"lat": -0.480521,
+"lon": 37.109517
+},
+{
+"id": "osm-307",
+"name": "Martime Resort Villa",
+"group": "Leisure & nature",
+"lat": -0.479677,
+"lon": 37.087782
+},
+{
+"id": "osm-308",
+"name": "Kianjogu Primary School",
+"group": "School",
+"lat": -0.46999,
+"lon": 37.066348
+},
+{
+"id": "osm-309",
+"name": "Kenol",
+"group": "Village & town",
+"lat": -0.939298,
+"lon": 37.122771
+},
+{
+"id": "osm-310",
+"name": "Kiine Girls Secondary",
+"group": "School",
+"lat": -0.576883,
+"lon": 37.192449
+},
+{
+"id": "osm-311",
+"name": "Havila",
+"group": "Leisure & nature",
+"lat": -0.694238,
+"lon": 37.244535
+},
+{
+"id": "osm-312",
+"name": "Tabs Inn",
+"group": "Food & drink",
+"lat": -0.712387,
+"lon": 37.259171
+},
+{
+"id": "osm-313",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.71496,
+"lon": 37.261577
+},
+{
+"id": "osm-314",
+"name": "Gatunguru",
+"group": "Village & town",
+"lat": -0.638342,
+"lon": 36.901102
+},
+{
+"id": "osm-315",
+"name": "Camp Thiba Dam",
+"group": "Business & services",
+"lat": -0.527959,
+"lon": 37.333834
+},
+{
+"id": "osm-316",
+"name": "JMB Highway Motel",
+"group": "Leisure & nature",
+"lat": -0.482951,
+"lon": 37.221079
+},
+{
+"id": "osm-317",
+"name": "Kagumo-Mununga Road",
+"group": "Fuel",
+"lat": -0.479655,
+"lon": 37.23388
+},
+{
+"id": "osm-318",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.475249,
+"lon": 37.23658
+},
+{
+"id": "osm-319",
+"name": "Genesis Supermarket",
+"group": "Market",
+"lat": -0.474699,
+"lon": 37.236434
+},
+{
+"id": "osm-320",
+"name": "County",
+"group": "Market",
+"lat": -0.474244,
+"lon": 37.23662
+},
+{
+"id": "osm-321",
+"name": "Roswam",
+"group": "Leisure & nature",
+"lat": -0.489163,
+"lon": 37.262854
+},
+{
+"id": "osm-322",
+"name": "Total",
+"group": "Fuel",
+"lat": -0.502175,
+"lon": 37.279389
+},
+{
+"id": "osm-323",
+"name": "Equity Bank",
+"group": "Bank & money",
+"lat": -0.501569,
+"lon": 37.279389
+},
+{
+"id": "osm-324",
+"name": "Sidian Bank Kerugoya",
+"group": "Bank & money",
+"lat": -0.502027,
+"lon": 37.27893
+},
+{
+"id": "osm-325",
+"name": "Co-operative Bank",
+"group": "Bank & money",
+"lat": -0.5027,
+"lon": 37.279078
+},
+{
+"id": "osm-326",
+"name": "ACK Church",
+"group": "Church & worship",
+"lat": -0.503616,
+"lon": 37.279522
+},
+{
+"id": "osm-327",
+"name": "Barclays",
+"group": "Bank & money",
+"lat": -0.504592,
+"lon": 37.280216
+},
+{
+"id": "osm-328",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.505626,
+"lon": 37.280911
+},
+{
+"id": "osm-329",
+"name": "Starwood Gardens",
+"group": "Leisure & nature",
+"lat": -0.514915,
+"lon": 37.27375
+},
+{
+"id": "osm-330",
+"name": "Mukinduri Catholic",
+"group": "Church & worship",
+"lat": -0.521773,
+"lon": 37.26582
+},
+{
+"id": "osm-331",
+"name": "Baricho Police station",
+"group": "Government & police",
+"lat": -0.552788,
+"lon": 37.240517
+},
+{
+"id": "osm-332",
+"name": "Riziki Resort",
+"group": "Leisure & nature",
+"lat": -0.622186,
+"lon": 37.253135
+},
+{
+"id": "osm-333",
+"name": "National Oil",
+"group": "Fuel",
+"lat": -0.624384,
+"lon": 37.256091
+},
+{
+"id": "osm-334",
+"name": "Equity Bank",
+"group": "Bank & money",
+"lat": -0.624792,
+"lon": 37.256422
+},
+{
+"id": "osm-335",
+"name": "Kagio Post Office",
+"group": "Government & police",
+"lat": -0.627378,
+"lon": 37.25412
+},
+{
+"id": "osm-336",
+"name": "Club O'Touch",
+"group": "Food & drink",
+"lat": -0.628714,
+"lon": 37.253419
+},
+{
+"id": "osm-337",
+"name": "Buffalo Bay",
+"group": "Leisure & nature",
+"lat": -0.629832,
+"lon": 37.25177
+},
+{
+"id": "osm-338",
+"name": "Maya Gardens",
+"group": "Leisure & nature",
+"lat": -0.663036,
+"lon": 37.214545
+},
+{
+"id": "osm-339",
+"name": "Aberdare Gardens",
+"group": "Food & drink",
+"lat": -0.491726,
+"lon": 37.146199
+},
+{
+"id": "osm-340",
+"name": "Kiangwaci Police Post",
+"group": "Government & police",
+"lat": -0.616331,
+"lon": 37.202395
+},
+{
+"id": "osm-341",
+"name": "Savage Wilderness Whitewater",
+"group": "Community",
+"lat": -0.708388,
+"lon": 37.245619
+},
+{
+"id": "osm-342",
+"name": "Destination Resort Centre",
+"group": "Leisure & nature",
+"lat": -0.74245,
+"lon": 37.278433
+},
+{
+"id": "osm-343",
+"name": "Mak5 Resort",
+"group": "Food & drink",
+"lat": -0.745261,
+"lon": 37.278414
+},
+{
+"id": "osm-344",
+"name": "Journey Rest",
+"group": "Leisure & nature",
+"lat": -0.74824,
+"lon": 37.276128
+},
+{
+"id": "osm-345",
+"name": "Makutano Police Station",
+"group": "Government & police",
+"lat": -0.759329,
+"lon": 37.281099
+},
+{
+"id": "osm-346",
+"name": "Tana Bridge Gardens",
+"group": "Food & drink",
+"lat": -0.768555,
+"lon": 37.272602
+},
+{
+"id": "osm-347",
+"name": "Countryside",
+"group": "Food & drink",
+"lat": -0.919021,
+"lon": 37.194689
+},
+{
+"id": "osm-348",
+"name": "Oriental Palace",
+"group": "Food & drink",
+"lat": -0.933774,
+"lon": 37.149159
+},
+{
+"id": "osm-349",
+"name": "Trotters",
+"group": "Leisure & nature",
+"lat": -0.933905,
+"lon": 37.148467
+},
+{
+"id": "osm-350",
+"name": "Total",
+"group": "Fuel",
+"lat": -0.934801,
+"lon": 37.139666
+},
+{
+"id": "osm-351",
+"name": "Total",
+"group": "Fuel",
+"lat": -0.934975,
+"lon": 37.139001
+},
+{
+"id": "osm-352",
+"name": "Small Villa Gardens",
+"group": "Food & drink",
+"lat": -0.936171,
+"lon": 37.13759
+},
+{
+"id": "osm-353",
+"name": "Be Energy Petrol Station",
+"group": "Fuel",
+"lat": -0.936027,
+"lon": 37.134011
+},
+{
+"id": "osm-354",
+"name": "Meating Place",
+"group": "Food & drink",
+"lat": -0.935946,
+"lon": 37.134425
+},
+{
+"id": "osm-355",
+"name": "Dananne",
+"group": "Leisure & nature",
+"lat": -0.936737,
+"lon": 37.131449
+},
+{
+"id": "osm-356",
+"name": "Kenol Post Office",
+"group": "Government & police",
+"lat": -0.937879,
+"lon": 37.125218
+},
+{
+"id": "osm-357",
+"name": "Equity Bank",
+"group": "Bank & money",
+"lat": -0.939381,
+"lon": 37.124111
+},
+{
+"id": "osm-358",
+"name": "Barclays",
+"group": "Bank & money",
+"lat": -0.940025,
+"lon": 37.12502
+},
+{
+"id": "osm-359",
+"name": "Chicken Inn/ Pizza Inn",
+"group": "Food & drink",
+"lat": -0.938451,
+"lon": 37.124472
+},
+{
+"id": "osm-360",
+"name": "Kenya Commercial Bank",
+"group": "Bank & money",
+"lat": -0.935668,
+"lon": 37.122717
+},
+{
+"id": "osm-361",
+"name": "Home away from home",
+"group": "Leisure & nature",
+"lat": -0.648354,
+"lon": 37.189507
+},
+{
+"id": "osm-362",
+"name": "Karima",
+"group": "Community",
+"lat": -0.639805,
+"lon": 37.190231
+},
+{
+"id": "osm-363",
+"name": "Shell",
+"group": "Fuel",
+"lat": -0.973363,
+"lon": 37.095865
+},
+{
+"id": "osm-364",
+"name": "County Supermarket",
+"group": "Market",
+"lat": -0.936211,
+"lon": 37.123673
+},
+{
+"id": "osm-365",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.757314,
+"lon": 37.286172
+},
+{
+"id": "osm-366",
+"name": "Karatina Nyeri Highway",
+"group": "Government & police",
+"lat": -0.475973,
+"lon": 37.083248
+},
+{
+"id": "osm-367",
+"name": "Highlight Traders",
+"group": "Shop",
+"lat": -0.502224,
+"lon": 37.27741
+},
+{
+"id": "osm-368",
+"name": "PCEA Rukira Chruch",
+"group": "Church & worship",
+"lat": -0.945932,
+"lon": 37.073393
+},
+{
+"id": "osm-369",
+"name": "Bethel Church, Muruka",
+"group": "Church & worship",
+"lat": -0.940969,
+"lon": 37.069867
+},
+{
+"id": "osm-370",
+"name": "ACK Rukira Church",
+"group": "Church & worship",
+"lat": -0.950522,
+"lon": 37.070838
+},
+{
+"id": "osm-371",
+"name": "AIPCA Rukira Church",
+"group": "Church & worship",
+"lat": -0.947703,
+"lon": 37.06726
+},
+{
+"id": "osm-372",
+"name": "Kakuzi horticulture packhouse",
+"group": "Shop",
+"lat": -0.920333,
+"lon": 37.194907
+},
+{
+"id": "osm-373",
+"name": "Kiaragana Shopping Center",
+"group": "Village & town",
+"lat": -0.496046,
+"lon": 37.196979
+},
+{
+"id": "osm-374",
+"name": "Kiaragana Girls High School",
+"group": "School",
+"lat": -0.493451,
+"lon": 37.196855
+},
+{
+"id": "osm-375",
+"name": "wide range leisure resort",
+"group": "Food & drink",
+"lat": -0.562471,
+"lon": 37.042292
+},
+{
+"id": "osm-376",
+"name": "Gakungu Shopping Centre",
+"group": "Market",
+"lat": -0.913705,
+"lon": 37.203134
+},
+{
+"id": "osm-377",
+"name": "Kwa Matunda",
+"group": "Market",
+"lat": -0.878603,
+"lon": 37.232313
+},
+{
+"id": "osm-378",
+"name": "Mango vendors",
+"group": "Market",
+"lat": -0.844179,
+"lon": 37.232648
+},
+{
+"id": "osm-379",
+"name": "Kambiti Market",
+"group": "Market",
+"lat": -0.830498,
+"lon": 37.231519
+},
+{
+"id": "osm-380",
+"name": "Mango Vendors",
+"group": "Market",
+"lat": -0.825985,
+"lon": 37.233764
+},
+{
+"id": "osm-381",
+"name": "Hay Market",
+"group": "Market",
+"lat": -0.660164,
+"lon": 37.20195
+},
+{
+"id": "osm-382",
+"name": "Banana Stop",
+"group": "Market",
+"lat": -0.619169,
+"lon": 37.20198
+},
+{
+"id": "osm-383",
+"name": "Karatina Clothes Market",
+"group": "Market",
+"lat": -0.482994,
+"lon": 37.126011
+},
+{
+"id": "osm-384",
+"name": "Wakaria Market",
+"group": "Market",
+"lat": -0.783807,
+"lon": 37.332655
+},
+{
+"id": "osm-385",
+"name": "Mugoiri girls secondary school",
+"group": "School",
+"lat": -0.748047,
+"lon": 37.02478
+},
+{
+"id": "osm-386",
+"name": "Murrihs pharmacy",
+"group": "Health",
+"lat": -0.621432,
+"lon": 37.258345
+},
+{
+"id": "osm-387",
+"name": "jawa hardware",
+"group": "Market",
+"lat": -0.502476,
+"lon": 37.025081
+},
+{
+"id": "osm-388",
+"name": "cattle deep",
+"group": "Other",
+"lat": -0.502042,
+"lon": 37.027382
+},
+{
+"id": "osm-389",
+"name": "kiariua dispenary",
+"group": "Health",
+"lat": -0.501682,
+"lon": 37.024024
+},
+{
+"id": "osm-390",
+"name": "adventist academy",
+"group": "School",
+"lat": -0.510071,
+"lon": 37.049481
+},
+{
+"id": "osm-391",
+"name": "gititu mixed sec",
+"group": "School",
+"lat": -0.50364,
+"lon": 37.026411
+},
+{
+"id": "osm-392",
+"name": "nyaithee road",
+"group": "Stage & transport",
+"lat": -0.50375,
+"lon": 37.028619
+},
+{
+"id": "osm-393",
+"name": "maina-road shop",
+"group": "Shop",
+"lat": -0.509596,
+"lon": 37.039385
+},
+{
+"id": "osm-394",
+"name": "ithekahuno market",
+"group": "Market",
+"lat": -0.508821,
+"lon": 37.044427
+},
+{
+"id": "osm-395",
+"name": "coffee factory",
+"group": "Other",
+"lat": -0.511168,
+"lon": 37.050105
+},
+{
+"id": "osm-396",
+"name": "adventist",
+"group": "Church & worship",
+"lat": -0.509821,
+"lon": 37.049751
+},
+{
+"id": "osm-397",
+"name": "Gititu",
+"group": "Market",
+"lat": -0.502429,
+"lon": 37.024858
+},
+{
+"id": "osm-398",
+"name": "ithekahuno sec",
+"group": "School",
+"lat": -0.510706,
+"lon": 37.047826
+},
+{
+"id": "osm-399",
+"name": "independent",
+"group": "Church & worship",
+"lat": -0.509357,
+"lon": 37.044154
+},
+{
+"id": "osm-400",
+"name": "sunrise academy",
+"group": "School",
+"lat": -0.50825,
+"lon": 37.045889
+},
+{
+"id": "osm-401",
+"name": "thageini dispensary",
+"group": "Health",
+"lat": -0.509065,
+"lon": 37.046442
+},
+{
+"id": "osm-402",
+"name": "PCEA",
+"group": "Church & worship",
+"lat": -0.509837,
+"lon": 37.045133
+},
+{
+"id": "osm-403",
+"name": "chief office",
+"group": "Business & services",
+"lat": -0.499924,
+"lon": 37.027191
+},
+{
+"id": "osm-404",
+"name": "Aguthi junction",
+"group": "Stage & transport",
+"lat": -0.50218,
+"lon": 37.024351
+},
+{
+"id": "osm-405",
+"name": "wacuri coffee",
+"group": "Other",
+"lat": -0.500882,
+"lon": 37.042853
+},
+{
+"id": "osm-406",
+"name": "AIPC",
+"group": "Church & worship",
+"lat": -0.503103,
+"lon": 37.015079
+},
+{
+"id": "osm-407",
+"name": "SHOP",
+"group": "Shop",
+"lat": -0.503304,
+"lon": 37.013386
+},
+{
+"id": "osm-408",
+"name": "ST JUDE",
+"group": "Church & worship",
+"lat": -0.502604,
+"lon": 37.014014
+},
+{
+"id": "osm-409",
+"name": "tambaya",
+"group": "Market",
+"lat": -0.526919,
+"lon": 37.017372
+},
+{
+"id": "osm-410",
+"name": "catholic",
+"group": "Church & worship",
+"lat": -0.510771,
+"lon": 37.014475
+},
+{
+"id": "osm-411",
+"name": "muthinga market",
+"group": "Market",
+"lat": -0.503057,
+"lon": 37.012225
+},
+{
+"id": "osm-412",
+"name": "Muthinga junction",
+"group": "Stage & transport",
+"lat": -0.501622,
+"lon": 37.009481
+},
+{
+"id": "osm-413",
+"name": "kiaigi primary",
+"group": "School",
+"lat": -0.511878,
+"lon": 37.014743
+},
+{
+"id": "osm-414",
+"name": "kiaigi",
+"group": "Market",
+"lat": -0.511825,
+"lon": 37.014258
+},
+{
+"id": "osm-415",
+"name": "Upper Sagana primary school",
+"group": "School",
+"lat": -0.661042,
+"lon": 37.204134
+},
+{
+"id": "osm-416",
+"name": "TotalEnergies",
+"group": "Fuel",
+"lat": -0.934624,
+"lon": 37.145644
+},
+{
+"id": "osm-417",
+"name": "Mutithi",
+"group": "Village & town",
+"lat": -0.725064,
+"lon": 37.321699
+},
+{
+"id": "osm-418",
+"name": "Yimmys Hardware & Electricals Store",
+"group": "Shop",
+"lat": -0.68562,
+"lon": 37.359129
+},
+{
+"id": "osm-419",
+"name": "Yimmys Hardware & Electricals",
+"group": "Shop",
+"lat": -0.679413,
+"lon": 37.3582
+},
+{
+"id": "osm-420",
+"name": "Louize Simba Bar & Restaurant",
+"group": "Food & drink",
+"lat": -0.940317,
+"lon": 37.122551
+},
+{
+"id": "osm-421",
+"name": "Kamuiru Boys Primary School",
+"group": "School",
+"lat": -0.4853,
+"lon": 37.240726
+},
+{
+"id": "osm-422",
+"name": "Kamuiru Boys' High School",
+"group": "School",
+"lat": -0.487781,
+"lon": 37.241319
+},
+{
+"id": "osm-423",
+"name": "Ridgemount School Kirinyaga",
+"group": "Business & services",
+"lat": -0.469188,
+"lon": 37.202942
+},
+{
+"id": "osm-424",
+"name": "Kagundu-ini Market",
+"group": "Market",
+"lat": -0.890867,
+"lon": 37.041309
+},
+{
+"id": "osm-425",
+"name": "Ndiri-ini Shopping Center",
+"group": "Village & town",
+"lat": -0.878044,
+"lon": 37.04302
+},
+{
+"id": "osm-426",
+"name": "Kwa-Njeru Shop",
+"group": "Shop",
+"lat": -0.784347,
+"lon": 37.115658
+},
+{
+"id": "osm-427",
+"name": "Gakoigo police post",
+"group": "Government & police",
+"lat": -0.783776,
+"lon": 37.118428
+},
+{
+"id": "osm-428",
+"name": "Jamii Hospital",
+"group": "Health",
+"lat": -0.478425,
+"lon": 37.131134
+},
+{
+"id": "osm-429",
+"name": "Karatina Sub county Hospital",
+"group": "Health",
+"lat": -0.475695,
+"lon": 37.130377
+},
+{
+"id": "osm-430",
+"name": "ACK faith church kirimunge",
+"group": "Church & worship",
+"lat": -0.564359,
+"lon": 37.263411
+},
+{
+"id": "osm-431",
+"name": "kirimunge primary school",
+"group": "School",
+"lat": -0.566029,
+"lon": 37.26449
+},
+{
+"id": "osm-432",
+"name": "KIARITHAINI DISPENSARY",
+"group": "Health",
+"lat": -0.462,
+"lon": 37.141079
+},
+{
+"id": "osm-433",
+"name": "Sprout Cafe",
+"group": "Shop",
+"lat": -0.667866,
+"lon": 37.215826
+},
+{
+"id": "osm-434",
+"name": "Boran Barn",
+"group": "Food & drink",
+"lat": -0.930968,
+"lon": 37.167872
+},
+{
+"id": "osm-435",
+"name": "Kiuu Dispensery",
+"group": "Other",
+"lat": -0.605509,
+"lon": 37.15593
+},
+{
+"id": "osm-436",
+"name": "Makuyu",
+"group": "Stage & transport",
+"lat": -0.886224,
+"lon": 37.176637
+},
+{
+"id": "osm-437",
+"name": "Waves",
+"group": "Food & drink",
+"lat": -0.728743,
+"lon": 37.322702
+},
+{
+"id": "osm-438",
+"name": "Nice",
+"group": "Shop",
+"lat": -0.667128,
+"lon": 37.363655
+},
+{
+"id": "osm-439",
+"name": "Kagumo Baraka Academy",
+"group": "Business & services",
+"lat": -0.474215,
+"lon": 37.234377
+},
+{
+"id": "osm-440",
+"name": "Karatina childrens home",
+"group": "Business & services",
+"lat": -0.486862,
+"lon": 37.128605
+},
+{
+"id": "osm-441",
+"name": "Derby place lounge",
+"group": "Leisure & nature",
+"lat": -0.486903,
+"lon": 37.144857
+},
+{
+"id": "osm-442",
+"name": "Plantains place",
+"group": "Leisure & nature",
+"lat": -0.485065,
+"lon": 37.154812
+},
+{
+"id": "osm-443",
+"name": "Aberdare gardens and resort",
+"group": "Leisure & nature",
+"lat": -0.492688,
+"lon": 37.14517
+},
+{
+"id": "osm-444",
+"name": "MRM",
+"group": "Other",
+"lat": -0.685221,
+"lon": 37.3624
+},
+{
+"id": "osm-445",
+"name": "Tana River",
+"group": "Leisure & nature",
+"lat": -0.601643,
+"lon": 37.178142
+},
+{
+"id": "osm-446",
+"name": "Murang'a- Nairobi Road",
+"group": "Road",
+"lat": -0.739851,
+"lon": 37.159511
+},
+{
+"id": "osm-447",
+"name": "Tana River",
+"group": "Leisure & nature",
+"lat": -0.528304,
+"lon": 37.087786
+},
+{
+"id": "osm-448",
+"name": "Maragua river",
+"group": "Leisure & nature",
+"lat": -0.777654,
+"lon": 37.094347
+},
+{
+"id": "osm-449",
+"name": "River Thaba",
+"group": "Leisure & nature",
+"lat": -0.869457,
+"lon": 37.177323
+},
+{
+"id": "osm-450",
+"name": "Kirigu Primary School Road",
+"group": "Road",
+"lat": -0.482016,
+"lon": 37.12219
+},
+{
+"id": "osm-451",
+"name": "Muranga Kiriaini Roads",
+"group": "Road",
+"lat": -0.631567,
+"lon": 37.033155
+},
+{
+"id": "osm-452",
+"name": "Mesco Power Station",
+"group": "Building",
+"lat": -0.754776,
+"lon": 37.148651
+},
+{
+"id": "osm-453",
+"name": "Sagana Falls Power Station",
+"group": "Building",
+"lat": -0.47556,
+"lon": 37.05226
+},
+{
+"id": "osm-454",
+"name": "Tana power station",
+"group": "Building",
+"lat": -0.785625,
+"lon": 37.265348
+},
+{
+"id": "osm-455",
+"name": "Wanjii power station",
+"group": "Building",
+"lat": -0.749216,
+"lon": 37.17469
+},
+{
+"id": "osm-456",
+"name": "Meru-Nairobi Highway",
+"group": "Road",
+"lat": -0.978066,
+"lon": 37.095435
+},
+{
+"id": "osm-457",
+"name": "Tana",
+"group": "Leisure & nature",
+"lat": -0.681946,
+"lon": 37.240079
+},
+{
+"id": "osm-458",
+"name": "Tana",
+"group": "Leisure & nature",
+"lat": -0.698059,
+"lon": 37.244487
+},
+{
+"id": "osm-459",
+"name": "Tana",
+"group": "Leisure & nature",
+"lat": -0.695468,
+"lon": 37.24235
+},
+{
+"id": "osm-460",
+"name": "Tana",
+"group": "Leisure & nature",
+"lat": -0.698267,
+"lon": 37.244695
+},
+{
+"id": "osm-461",
+"name": "River Mathioya",
+"group": "Leisure & nature",
+"lat": -0.722212,
+"lon": 37.212001
+},
+{
+"id": "osm-462",
+"name": "Biashara Street",
+"group": "Road",
+"lat": -0.48205,
+"lon": 37.125121
+},
+{
+"id": "osm-463",
+"name": "Total",
+"group": "Fuel",
+"lat": -0.482366,
+"lon": 37.122471
+},
+{
+"id": "osm-464",
+"name": "Karatina Main Bus Station",
+"group": "Stage & transport",
+"lat": -0.482142,
+"lon": 37.122762
+},
+{
+"id": "osm-465",
+"name": "Rubis",
+"group": "Fuel",
+"lat": -0.482464,
+"lon": 37.123842
+},
+{
+"id": "osm-466",
+"name": "Public Pay Toilets",
+"group": "Community",
+"lat": -0.482524,
+"lon": 37.123699
+},
+{
+"id": "osm-467",
+"name": "Bus Station Shops",
+"group": "Market",
+"lat": -0.482561,
+"lon": 37.123621
+},
+{
+"id": "osm-468",
+"name": "Cooperative Bank",
+"group": "Bank & money",
+"lat": -0.482544,
+"lon": 37.124157
+},
+{
+"id": "osm-469",
+"name": "Old Road",
+"group": "Road",
+"lat": -0.972973,
+"lon": 37.091198
+},
+{
+"id": "osm-470",
+"name": "Karatina Gaikuyu Gitunduti Road",
+"group": "Road",
+"lat": -0.473997,
+"lon": 37.125429
+},
+{
+"id": "osm-471",
+"name": "Kirigu Primary School Road",
+"group": "Road",
+"lat": -0.480335,
+"lon": 37.122272
+},
+{
+"id": "osm-472",
+"name": "Matatu stage",
+"group": "Stage & transport",
+"lat": -0.481784,
+"lon": 37.12546
+},
+{
+"id": "osm-473",
+"name": "Magunas 1",
+"group": "Market",
+"lat": -0.483495,
+"lon": 37.126173
+},
+{
+"id": "osm-474",
+"name": "Karatina Gaikuyu Gitunduti Road",
+"group": "Road",
+"lat": -0.478809,
+"lon": 37.1285
+},
+{
+"id": "osm-475",
+"name": "Kirigu Primary School Road",
+"group": "Road",
+"lat": -0.481137,
+"lon": 37.122269
+},
+{
+"id": "osm-476",
+"name": "Karatina Staduim",
+"group": "Leisure & nature",
+"lat": -0.484364,
+"lon": 37.129134
+},
+{
+"id": "osm-477",
+"name": "Tumutumu Road",
+"group": "Road",
+"lat": -0.49293,
+"lon": 37.08625
+},
+{
+"id": "osm-478",
+"name": "Ruthagati - Kabiruini Road",
+"group": "Road",
+"lat": -0.474228,
+"lon": 37.088607
+},
+{
+"id": "osm-479",
+"name": "Market Road",
+"group": "Road",
+"lat": -0.722229,
+"lon": 37.16184
+},
+{
+"id": "osm-480",
+"name": "Mukuyu-Kambirwa",
+"group": "Road",
+"lat": -0.744611,
+"lon": 37.177527
+},
+{
+"id": "osm-481",
+"name": "Gichohi Road",
+"group": "Road",
+"lat": -0.732948,
+"lon": 37.149304
+},
+{
+"id": "osm-482",
+"name": "Muranga",
+"group": "Road",
+"lat": -0.720594,
+"lon": 37.156963
+},
+{
+"id": "osm-483",
+"name": "Market Road",
+"group": "Road",
+"lat": -0.721797,
+"lon": 37.164189
+},
+{
+"id": "osm-484",
+"name": "Mortuary Road",
+"group": "Road",
+"lat": -0.7182,
+"lon": 37.162876
+},
+{
+"id": "osm-485",
+"name": "Manyeki Road",
+"group": "Road",
+"lat": -0.723521,
+"lon": 37.160459
+},
+{
+"id": "osm-486",
+"name": "Market Road",
+"group": "Road",
+"lat": -0.71947,
+"lon": 37.16872
+},
+{
+"id": "osm-487",
+"name": "Hospital Road",
+"group": "Road",
+"lat": -0.719127,
+"lon": 37.160603
+},
+{
+"id": "osm-488",
+"name": "Maragua river",
+"group": "Leisure & nature",
+"lat": -0.772077,
+"lon": 37.222156
+},
+{
+"id": "osm-489",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.932855,
+"lon": 37.15124
+},
+{
+"id": "osm-490",
+"name": "Kagumo - Mutitu Road",
+"group": "Road",
+"lat": -0.492917,
+"lon": 37.240852
+},
+{
+"id": "osm-491",
+"name": "Thiba River",
+"group": "Leisure & nature",
+"lat": -0.609717,
+"lon": 37.31973
+},
+{
+"id": "osm-492",
+"name": "Gikororo Ndima Road",
+"group": "Road",
+"lat": -0.484158,
+"lon": 37.156128
+},
+{
+"id": "osm-493",
+"name": "Gikororo Ndima Road",
+"group": "Road",
+"lat": -0.457419,
+"lon": 37.165471
+},
+{
+"id": "osm-494",
+"name": "Kiangai - Ndima Road",
+"group": "Road",
+"lat": -0.4645,
+"lon": 37.176333
+},
+{
+"id": "osm-495",
+"name": "Nguguini Route",
+"group": "Road",
+"lat": -0.49116,
+"lon": 37.17201
+},
+{
+"id": "osm-496",
+"name": "Ragati River",
+"group": "Leisure & nature",
+"lat": -0.594229,
+"lon": 37.196129
+},
+{
+"id": "osm-497",
+"name": "Tana River",
+"group": "Leisure & nature",
+"lat": -0.709281,
+"lon": 37.245431
+},
+{
+"id": "osm-498",
+"name": "Kayaba Scout Center",
+"group": "Leisure & nature",
+"lat": -0.47539,
+"lon": 37.087115
+},
+{
+"id": "osm-499",
+"name": "Pigion Park",
+"group": "Leisure & nature",
+"lat": -0.546905,
+"lon": 37.065645
+},
+{
+"id": "osm-500",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.749305,
+"lon": 37.320102
+},
+{
+"id": "osm-501",
+"name": "River Romothambi",
+"group": "Leisure & nature",
+"lat": -0.559878,
+"lon": 37.241134
+},
+{
+"id": "osm-502",
+"name": "Del Monte Kenya Pinneapple Farm",
+"group": "Estate & farm",
+"lat": -0.970102,
+"lon": 37.09807
+},
+{
+"id": "osm-503",
+"name": "Prison Road",
+"group": "Road",
+"lat": -0.719586,
+"lon": 37.15151
+},
+{
+"id": "osm-504",
+"name": "Muranga",
+"group": "Road",
+"lat": -0.713375,
+"lon": 37.149268
+},
+{
+"id": "osm-505",
+"name": "Tea Farm",
+"group": "Other",
+"lat": -0.732091,
+"lon": 37.128862
+},
+{
+"id": "osm-506",
+"name": "Gichinga Lane",
+"group": "Road",
+"lat": -0.720339,
+"lon": 37.160736
+},
+{
+"id": "osm-507",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.887377,
+"lon": 37.231052
+},
+{
+"id": "osm-508",
+"name": "Muranga Kiriaini Roads",
+"group": "Road",
+"lat": -0.709725,
+"lon": 37.145463
+},
+{
+"id": "osm-509",
+"name": "Muranga Kiriaini Roads",
+"group": "Road",
+"lat": -0.69789,
+"lon": 37.132506
+},
+{
+"id": "osm-510",
+"name": "Muruka - Kandara Road",
+"group": "Road",
+"lat": -0.940211,
+"lon": 37.069199
+},
+{
+"id": "osm-511",
+"name": "technology primary",
+"group": "Building",
+"lat": -0.715605,
+"lon": 37.154917
+},
+{
+"id": "osm-512",
+"name": "dining hall",
+"group": "Building",
+"lat": -0.716351,
+"lon": 37.155417
+},
+{
+"id": "osm-513",
+"name": "technology primary school",
+"group": "Building",
+"lat": -0.716113,
+"lon": 37.155034
+},
+{
+"id": "osm-514",
+"name": "technology primary",
+"group": "Building",
+"lat": -0.716079,
+"lon": 37.155106
+},
+{
+"id": "osm-515",
+"name": "Helina Nyakairu Road",
+"group": "Road",
+"lat": -0.742961,
+"lon": 37.163449
+},
+{
+"id": "osm-516",
+"name": "Mary Waigumo Road",
+"group": "Road",
+"lat": -0.743831,
+"lon": 37.168036
+},
+{
+"id": "osm-517",
+"name": "River Mathingeta",
+"group": "Leisure & nature",
+"lat": -0.798102,
+"lon": 37.246788
+},
+{
+"id": "osm-518",
+"name": "Saba Saba",
+"group": "Leisure & nature",
+"lat": -0.829161,
+"lon": 37.169365
+},
+{
+"id": "osm-519",
+"name": "Maragua",
+"group": "Village & town",
+"lat": -0.803349,
+"lon": 37.130249
+},
+{
+"id": "osm-520",
+"name": "Maragua District Rural Hospital",
+"group": "Health",
+"lat": -0.789663,
+"lon": 37.128755
+},
+{
+"id": "osm-521",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.881859,
+"lon": 37.244167
+},
+{
+"id": "osm-522",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.776421,
+"lon": 37.26871
+},
+{
+"id": "osm-523",
+"name": "Mathingeta",
+"group": "Leisure & nature",
+"lat": -0.80855,
+"lon": 37.299317
+},
+{
+"id": "osm-524",
+"name": "Meru-Nairobi Highway",
+"group": "Road",
+"lat": -0.976207,
+"lon": 37.095959
+},
+{
+"id": "osm-525",
+"name": "Murang'a High School",
+"group": "School",
+"lat": -0.718181,
+"lon": 37.146066
+},
+{
+"id": "osm-526",
+"name": "Murang'a University of Technology",
+"group": "School",
+"lat": -0.715259,
+"lon": 37.152585
+},
+{
+"id": "osm-527",
+"name": "Magunas Shopping Mall",
+"group": "Shop",
+"lat": -0.665424,
+"lon": 37.208401
+},
+{
+"id": "osm-528",
+"name": "SAGANA OPEN MARKET",
+"group": "Market",
+"lat": -0.663044,
+"lon": 37.209336
+},
+{
+"id": "osm-529",
+"name": "Murang'a",
+"group": "Village & town",
+"lat": -0.73572,
+"lon": 37.151341
+},
+{
+"id": "osm-530",
+"name": "Kangema Subcounty Hospital",
+"group": "Health",
+"lat": -0.69013,
+"lon": 36.971623
+},
+{
+"id": "osm-531",
+"name": "Kangema Town",
+"group": "Estate & farm",
+"lat": -0.69195,
+"lon": 36.972513
+},
+{
+"id": "osm-532",
+"name": "Kiahiti Route",
+"group": "Road",
+"lat": -0.482388,
+"lon": 37.187102
+},
+{
+"id": "osm-533",
+"name": "Kĩahiti Route",
+"group": "Road",
+"lat": -0.493677,
+"lon": 37.191092
+},
+{
+"id": "osm-534",
+"name": "Kagumo-Mutira Road",
+"group": "Road",
+"lat": -0.491546,
+"lon": 37.226044
+},
+{
+"id": "osm-535",
+"name": "gathaithi road",
+"group": "Road",
+"lat": -0.504214,
+"lon": 37.016067
+},
+{
+"id": "osm-536",
+"name": "Path",
+"group": "Road",
+"lat": -0.720696,
+"lon": 36.91081
+},
+{
+"id": "osm-537",
+"name": "kiangungi",
+"group": "Road",
+"lat": -0.508233,
+"lon": 37.027383
+},
+{
+"id": "osm-538",
+"name": "wangzee road",
+"group": "Road",
+"lat": -0.723212,
+"lon": 36.916578
+},
+{
+"id": "osm-539",
+"name": "KARO road",
+"group": "Road",
+"lat": -0.501617,
+"lon": 37.060069
+},
+{
+"id": "osm-540",
+"name": "Kerugoya - Baricho Road",
+"group": "Road",
+"lat": -0.521476,
+"lon": 37.265861
+},
+{
+"id": "osm-541",
+"name": "Ntathiru Stadium",
+"group": "Leisure & nature",
+"lat": -0.681598,
+"lon": 37.005285
+},
+{
+"id": "osm-542",
+"name": "Baricho Rd",
+"group": "Road",
+"lat": -0.476946,
+"lon": 37.236024
+},
+{
+"id": "osm-543",
+"name": "Central Kenya Coffee Mill Entrance Road",
+"group": "Road",
+"lat": -0.491173,
+"lon": 37.104411
+},
+{
+"id": "osm-544",
+"name": "Karatina Gaikuyu Gitunduti Road",
+"group": "Road",
+"lat": -0.480394,
+"lon": 37.123752
+},
+{
+"id": "osm-545",
+"name": "Kenol",
+"group": "Village & town",
+"lat": -0.94408,
+"lon": 37.123124
+},
+{
+"id": "osm-546",
+"name": "Sagana",
+"group": "Village & town",
+"lat": -0.672307,
+"lon": 37.21829
+},
+{
+"id": "osm-547",
+"name": "Muranga Kiriaini Roads",
+"group": "Road",
+"lat": -0.60259,
+"lon": 36.953027
+},
+{
+"id": "osm-548",
+"name": "Muranga Kiriaini Roads",
+"group": "Road",
+"lat": -0.602539,
+"lon": 36.953116
+},
+{
+"id": "osm-549",
+"name": "C71",
+"group": "Road",
+"lat": -0.896878,
+"lon": 37.119605
+},
+{
+"id": "osm-550",
+"name": "Gatunguru Tea Factory",
+"group": "Business & services",
+"lat": -0.638873,
+"lon": 36.900296
+},
+{
+"id": "osm-551",
+"name": "Mununga Tea factory",
+"group": "Estate & farm",
+"lat": -0.465396,
+"lon": 37.218539
+},
+{
+"id": "osm-552",
+"name": "Gatugi Girls Secondary",
+"group": "School",
+"lat": -0.536992,
+"lon": 36.963771
+},
+{
+"id": "osm-553",
+"name": "Kanyenyaini Tea Factory",
+"group": "Estate & farm",
+"lat": -0.680619,
+"lon": 36.915935
+},
+{
+"id": "osm-554",
+"name": "Manyota Hostels",
+"group": "Building",
+"lat": -0.716363,
+"lon": 37.151272
+},
+{
+"id": "osm-555",
+"name": "Twin Lab",
+"group": "Building",
+"lat": -0.715797,
+"lon": 37.149033
+},
+{
+"id": "osm-556",
+"name": "Diploma Classes",
+"group": "Building",
+"lat": -0.716181,
+"lon": 37.148218
+},
+{
+"id": "osm-557",
+"name": "Tution Block",
+"group": "Building",
+"lat": -0.715012,
+"lon": 37.14828
+},
+{
+"id": "osm-558",
+"name": "MIIRI - THUNGURI ROUTE",
+"group": "Road",
+"lat": -0.488558,
+"lon": 37.163363
+},
+{
+"id": "osm-559",
+"name": "Kerugoya Stadium",
+"group": "Leisure & nature",
+"lat": -0.496233,
+"lon": 37.276156
+},
+{
+"id": "osm-560",
+"name": "Kerugoya Level V County Referral Hospital",
+"group": "Health",
+"lat": -0.503734,
+"lon": 37.282847
+},
+{
+"id": "osm-561",
+"name": "Kerugoya - Baricho Road",
+"group": "Road",
+"lat": -0.555635,
+"lon": 37.242182
+},
+{
+"id": "osm-562",
+"name": "Baricho Boys High School",
+"group": "School",
+"lat": -0.554221,
+"lon": 37.230518
+},
+{
+"id": "osm-563",
+"name": "School of Business and Economics",
+"group": "Building",
+"lat": -0.715307,
+"lon": 37.147664
+},
+{
+"id": "osm-564",
+"name": "School of Humanities and Social Sciences",
+"group": "Building",
+"lat": -0.715395,
+"lon": 37.147832
+},
+{
+"id": "osm-565",
+"name": "Basketball Court",
+"group": "Leisure & nature",
+"lat": -0.716518,
+"lon": 37.147998
+},
+{
+"id": "osm-566",
+"name": "Assembly Hall",
+"group": "Building",
+"lat": -0.715984,
+"lon": 37.147271
+},
+{
+"id": "osm-567",
+"name": "Graduation square",
+"group": "Leisure & nature",
+"lat": -0.715752,
+"lon": 37.148136
+},
+{
+"id": "osm-568",
+"name": "Directorate Building",
+"group": "Building",
+"lat": -0.715635,
+"lon": 37.147346
+},
+{
+"id": "osm-569",
+"name": "Library and Offices",
+"group": "Building",
+"lat": -0.715876,
+"lon": 37.147574
+},
+{
+"id": "osm-570",
+"name": "Ellnele Hostels",
+"group": "Building",
+"lat": -0.718701,
+"lon": 37.150653
+},
+{
+"id": "osm-571",
+"name": "Machu Hostels",
+"group": "Building",
+"lat": -0.718876,
+"lon": 37.150484
+},
+{
+"id": "osm-572",
+"name": "Ellnenel hotel",
+"group": "Building",
+"lat": -0.71891,
+"lon": 37.150719
+},
+{
+"id": "osm-573",
+"name": "Muranga District Hospital",
+"group": "Health",
+"lat": -0.719386,
+"lon": 37.16105
+},
+{
+"id": "osm-574",
+"name": "KimKan Health Services",
+"group": "Health",
+"lat": -0.722733,
+"lon": 37.154812
+},
+{
+"id": "osm-575",
+"name": "Murang'a Redcross Tuck Shop",
+"group": "Health",
+"lat": -0.720427,
+"lon": 37.159277
+},
+{
+"id": "osm-576",
+"name": "Muranga District Hospital",
+"group": "Health",
+"lat": -0.721836,
+"lon": 37.154871
+},
+{
+"id": "osm-577",
+"name": "Kenol Hospital",
+"group": "Health",
+"lat": -0.937083,
+"lon": 37.126753
+},
+{
+"id": "osm-578",
+"name": "Kiriaini Mission Hospital",
+"group": "Health",
+"lat": -0.602229,
+"lon": 36.95219
+},
+{
+"id": "osm-579",
+"name": "Karatina University (Town Campus)",
+"group": "School",
+"lat": -0.481313,
+"lon": 37.127931
+},
+{
+"id": "osm-580",
+"name": "Sunny Processing",
+"group": "Other",
+"lat": -0.81855,
+"lon": 37.242507
+},
+{
+"id": "osm-581",
+"name": "Karatina Market",
+"group": "Market",
+"lat": -0.484196,
+"lon": 37.125721
+},
+{
+"id": "osm-582",
+"name": "Karuri Tea Farm",
+"group": "Estate & farm",
+"lat": -0.794853,
+"lon": 37.131277
+},
+{
+"id": "osm-583",
+"name": "Muranga Kiriaini Roads",
+"group": "Road",
+"lat": -0.712624,
+"lon": 37.155593
+},
+{
+"id": "osm-584",
+"name": "Metumi",
+"group": "Building",
+"lat": -0.631498,
+"lon": 36.901367
+},
+{
+"id": "osm-585",
+"name": "Mango Sellers",
+"group": "Market",
+"lat": -0.862715,
+"lon": 37.238414
+},
+{
+"id": "osm-586",
+"name": "Grain Market",
+"group": "Market",
+"lat": -0.663219,
+"lon": 37.206402
+},
+{
+"id": "osm-587",
+"name": "Fruit Market",
+"group": "Market",
+"lat": -0.595656,
+"lon": 37.198438
+},
+{
+"id": "osm-588",
+"name": "Karatina Open Air Market",
+"group": "Market",
+"lat": -0.482218,
+"lon": 37.124142
+},
+{
+"id": "osm-589",
+"name": "Kiaguthu Secondary School",
+"group": "School",
+"lat": -0.592192,
+"lon": 36.949009
+},
+{
+"id": "osm-590",
+"name": "Kibutio Secondary School",
+"group": "School",
+"lat": -0.61544,
+"lon": 37.082647
+},
+{
+"id": "osm-591",
+"name": "Ngamwa Secondary",
+"group": "School",
+"lat": -0.621424,
+"lon": 37.128454
+},
+{
+"id": "osm-592",
+"name": "Chinga Girls",
+"group": "School",
+"lat": -0.593793,
+"lon": 36.916442
+},
+{
+"id": "osm-593",
+"name": "Rutune Secondary",
+"group": "School",
+"lat": -0.61018,
+"lon": 37.142919
+},
+{
+"id": "osm-594",
+"name": "Thangathi Secondary",
+"group": "School",
+"lat": -0.579087,
+"lon": 37.131131
+},
+{
+"id": "osm-595",
+"name": "Gakuyu Secondary School",
+"group": "School",
+"lat": -0.548801,
+"lon": 37.144287
+},
+{
+"id": "osm-596",
+"name": "Acic Kiuu Secondary",
+"group": "School",
+"lat": -0.601962,
+"lon": 37.150813
+},
+{
+"id": "osm-597",
+"name": "Kaigode Secondary School",
+"group": "School",
+"lat": -0.487459,
+"lon": 37.036736
+},
+{
+"id": "osm-598",
+"name": "Mweru Secondary",
+"group": "School",
+"lat": -0.594005,
+"lon": 37.097475
+},
+{
+"id": "osm-599",
+"name": "Giathugu Secondary",
+"group": "School",
+"lat": -0.583011,
+"lon": 37.089672
+},
+{
+"id": "osm-600",
+"name": "Kaharo Secondary",
+"group": "School",
+"lat": -0.592932,
+"lon": 37.074523
+},
+{
+"id": "osm-601",
+"name": "Kihuti Secondary",
+"group": "School",
+"lat": -0.556078,
+"lon": 37.114378
+},
+{
+"id": "osm-602",
+"name": "South Tetu Girls' Secondary",
+"group": "School",
+"lat": -0.564092,
+"lon": 37.073327
+},
+{
+"id": "osm-603",
+"name": "Mihuti High School",
+"group": "School",
+"lat": -0.560675,
+"lon": 37.07728
+},
+{
+"id": "osm-604",
+"name": "Kiangoma Secondary School",
+"group": "School",
+"lat": -0.569818,
+"lon": 37.065723
+},
+{
+"id": "osm-605",
+"name": "Kimondo Secondary School",
+"group": "School",
+"lat": -0.549279,
+"lon": 37.103563
+},
+{
+"id": "osm-606",
+"name": "Mt. Camel Girls' Secondary",
+"group": "School",
+"lat": -0.529316,
+"lon": 37.106809
+},
+{
+"id": "osm-607",
+"name": "Kiamabara Secondary School",
+"group": "School",
+"lat": -0.517968,
+"lon": 37.113367
+},
+{
+"id": "osm-608",
+"name": "Ngunguru Secondary School",
+"group": "School",
+"lat": -0.503986,
+"lon": 37.098258
+},
+{
+"id": "osm-609",
+"name": "Tumutumu Girls' Secondary",
+"group": "School",
+"lat": -0.491145,
+"lon": 37.080466
+},
+{
+"id": "osm-610",
+"name": "Kiangoma Secondary School",
+"group": "School",
+"lat": -0.489629,
+"lon": 37.069494
+},
+{
+"id": "osm-611",
+"name": "Miiri Secondary School",
+"group": "School",
+"lat": -0.480459,
+"lon": 37.162829
+},
+{
+"id": "osm-612",
+"name": "Kirimara High School",
+"group": "School",
+"lat": -0.501728,
+"lon": 37.13421
+},
+{
+"id": "osm-613",
+"name": "Bishop Gatimũ Ngandu Girls Secondary School",
+"group": "School",
+"lat": -0.460066,
+"lon": 37.094095
+},
+{
+"id": "osm-614",
+"name": "Kiaritha-Ini High School",
+"group": "School",
+"lat": -0.457111,
+"lon": 37.142321
+},
+{
+"id": "osm-615",
+"name": "Pcea Mathaithi Secondary School",
+"group": "School",
+"lat": -0.476068,
+"lon": 37.115555
+},
+{
+"id": "osm-616",
+"name": "Panafrica Secondary School",
+"group": "School",
+"lat": -0.480582,
+"lon": 37.131751
+},
+{
+"id": "osm-617",
+"name": "Kiamwangi Secondary School",
+"group": "School",
+"lat": -0.481478,
+"lon": 37.139363
+},
+{
+"id": "osm-618",
+"name": "Gikondi Secondary School",
+"group": "School",
+"lat": -0.582394,
+"lon": 37.037305
+},
+{
+"id": "osm-619",
+"name": "Karuthi Secondary School",
+"group": "School",
+"lat": -0.577638,
+"lon": 36.981367
+},
+{
+"id": "osm-620",
+"name": "Karindi Secondary School",
+"group": "School",
+"lat": -0.574562,
+"lon": 37.008626
+},
+{
+"id": "osm-621",
+"name": "Kiamuya Secondary School",
+"group": "School",
+"lat": -0.572685,
+"lon": 36.959303
+},
+{
+"id": "osm-622",
+"name": "Othaya Girls Secondary School",
+"group": "School",
+"lat": -0.559513,
+"lon": 36.941708
+},
+{
+"id": "osm-623",
+"name": "Ndiani Secondary School",
+"group": "School",
+"lat": -0.56654,
+"lon": 36.993525
+},
+{
+"id": "osm-624",
+"name": "Witima Secondary School",
+"group": "School",
+"lat": -0.551315,
+"lon": 36.97878
+},
+{
+"id": "osm-625",
+"name": "Tambaya Secondary School",
+"group": "School",
+"lat": -0.527356,
+"lon": 37.021163
+},
+{
+"id": "osm-626",
+"name": "Gaikundo Secondary School",
+"group": "School",
+"lat": -0.542873,
+"lon": 37.002183
+},
+{
+"id": "osm-627",
+"name": "Gathungururu Girls' Secondary",
+"group": "School",
+"lat": -0.552516,
+"lon": 37.017829
+},
+{
+"id": "osm-628",
+"name": "Njiru-Ini Secondary School",
+"group": "School",
+"lat": -0.545469,
+"lon": 37.025088
+},
+{
+"id": "osm-629",
+"name": "Wamutitu Secondary",
+"group": "School",
+"lat": -0.555848,
+"lon": 37.034487
+},
+{
+"id": "osm-630",
+"name": "St. Thomas Gatura Secondary",
+"group": "School",
+"lat": -0.533497,
+"lon": 37.038989
+},
+{
+"id": "osm-631",
+"name": "Rev. Muhoro School For Deaf",
+"group": "School",
+"lat": -0.531514,
+"lon": 37.065165
+},
+{
+"id": "osm-632",
+"name": "Kaheti High School",
+"group": "School",
+"lat": -0.533404,
+"lon": 37.057542
+},
+{
+"id": "osm-633",
+"name": "PCEA Muhito Secondary",
+"group": "School",
+"lat": -0.555336,
+"lon": 37.056489
+},
+{
+"id": "osm-634",
+"name": "Ngoru Secondary School",
+"group": "School",
+"lat": -0.551222,
+"lon": 37.062486
+},
+{
+"id": "osm-635",
+"name": "Karima Boys Secondary School",
+"group": "School",
+"lat": -0.520841,
+"lon": 36.983386
+},
+{
+"id": "osm-636",
+"name": "Irindi Secondary School",
+"group": "Building",
+"lat": -0.568018,
+"lon": 36.971073
+},
+{
+"id": "osm-637",
+"name": "Muranga library",
+"group": "Building",
+"lat": -0.719564,
+"lon": 37.159413
+},
+{
+"id": "osm-638",
+"name": "ihura stadium",
+"group": "Leisure & nature",
+"lat": -0.719578,
+"lon": 37.16024
+},
+{
+"id": "osm-639",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.933808,
+"lon": 37.147315
+},
+{
+"id": "osm-640",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.929004,
+"lon": 37.175993
+},
+{
+"id": "osm-641",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.930531,
+"lon": 37.167742
+},
+{
+"id": "osm-642",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.929775,
+"lon": 37.172493
+},
+{
+"id": "osm-643",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.882981,
+"lon": 37.232915
+},
+{
+"id": "osm-644",
+"name": "Embu_nairobi Highway",
+"group": "Road",
+"lat": -0.814696,
+"lon": 37.253047
+},
+{
+"id": "osm-645",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.790363,
+"lon": 37.266078
+},
+{
+"id": "osm-646",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.787115,
+"lon": 37.268684
+},
+{
+"id": "osm-647",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.667182,
+"lon": 37.241442
+},
+{
+"id": "osm-648",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.773276,
+"lon": 37.269821
+},
+{
+"id": "osm-649",
+"name": "Ragati River",
+"group": "Leisure & nature",
+"lat": -0.492731,
+"lon": 37.160067
+},
+{
+"id": "osm-650",
+"name": "Ragati River",
+"group": "Leisure & nature",
+"lat": -0.529353,
+"lon": 37.182524
+},
+{
+"id": "osm-651",
+"name": "A2",
+"group": "Road",
+"lat": -0.516911,
+"lon": 37.170159
+},
+{
+"id": "osm-652",
+"name": "A2",
+"group": "Road",
+"lat": -0.468268,
+"lon": 37.06903
+},
+{
+"id": "osm-653",
+"name": "gititu catholic",
+"group": "Other",
+"lat": -0.500414,
+"lon": 37.02795
+},
+{
+"id": "osm-654",
+"name": "PCEA gititu",
+"group": "Estate & farm",
+"lat": -0.500237,
+"lon": 37.026438
+},
+{
+"id": "osm-655",
+"name": "jawa hardware",
+"group": "Building",
+"lat": -0.502457,
+"lon": 37.025134
+},
+{
+"id": "osm-656",
+"name": "AIPC",
+"group": "Church & worship",
+"lat": -0.502543,
+"lon": 37.02593
+},
+{
+"id": "osm-657",
+"name": "access road",
+"group": "Road",
+"lat": -0.508611,
+"lon": 37.045953
+},
+{
+"id": "osm-658",
+"name": "access road",
+"group": "Road",
+"lat": -0.502148,
+"lon": 37.025316
+},
+{
+"id": "osm-659",
+"name": "bafu dam",
+"group": "Leisure & nature",
+"lat": -0.494563,
+"lon": 37.024329
+},
+{
+"id": "osm-660",
+"name": "upper street",
+"group": "Road",
+"lat": -0.503234,
+"lon": 37.012123
+},
+{
+"id": "osm-661",
+"name": "lower street",
+"group": "Road",
+"lat": -0.502885,
+"lon": 37.012386
+},
+{
+"id": "osm-662",
+"name": "access road",
+"group": "Road",
+"lat": -0.527145,
+"lon": 37.018159
+},
+{
+"id": "osm-663",
+"name": "Ragati River",
+"group": "Leisure & nature",
+"lat": -0.479446,
+"lon": 37.144897
+},
+{
+"id": "osm-664",
+"name": "Ragati River",
+"group": "Leisure & nature",
+"lat": -0.482254,
+"lon": 37.138694
+},
+{
+"id": "osm-665",
+"name": "a",
+"group": "Building",
+"lat": -0.615872,
+"lon": 37.116685
+},
+{
+"id": "osm-666",
+"name": "Market Road",
+"group": "Road",
+"lat": -0.721202,
+"lon": 37.160492
+},
+{
+"id": "osm-667",
+"name": "road",
+"group": "Road",
+"lat": -0.485337,
+"lon": 37.060132
+},
+{
+"id": "osm-668",
+"name": "boundary",
+"group": "Other",
+"lat": -0.757657,
+"lon": 36.930731
+},
+{
+"id": "osm-669",
+"name": "Gathukimundu Primary School",
+"group": "School",
+"lat": -0.560361,
+"lon": 37.037409
+},
+{
+"id": "osm-670",
+"name": "anglican",
+"group": "Church & worship",
+"lat": -0.503154,
+"lon": 37.026576
+},
+{
+"id": "osm-671",
+"name": "Science Laboratories",
+"group": "Building",
+"lat": -0.715444,
+"lon": 37.148553
+},
+{
+"id": "osm-672",
+"name": "Building #205",
+"group": "Building",
+"lat": -0.540334,
+"lon": 37.34951
+},
+{
+"id": "osm-673",
+"name": "Africana Curio Shop",
+"group": "Food & drink",
+"lat": -0.560952,
+"lon": 37.188098
+},
+{
+"id": "osm-674",
+"name": "ACK St Peter's church Kamuiru",
+"group": "Building",
+"lat": -0.488694,
+"lon": 37.24084
+},
+{
+"id": "osm-675",
+"name": "Full Gospel Church Kamuiru",
+"group": "Building",
+"lat": -0.494016,
+"lon": 37.241631
+},
+{
+"id": "osm-676",
+"name": "Mutira South Location Chief's Office",
+"group": "Building",
+"lat": -0.489355,
+"lon": 37.240915
+},
+{
+"id": "osm-677",
+"name": "St Peter and Paul Kamuiru Catholic Church",
+"group": "Building",
+"lat": -0.489357,
+"lon": 37.241148
+},
+{
+"id": "osm-678",
+"name": "KAMUIRU DISPENSARY",
+"group": "Health",
+"lat": -0.493201,
+"lon": 37.240785
+},
+{
+"id": "osm-679",
+"name": "Kagumo-Mununga Road",
+"group": "Road",
+"lat": -0.478026,
+"lon": 37.232599
+},
+{
+"id": "osm-680",
+"name": "Mutira Coffee Farmers Complex",
+"group": "Building",
+"lat": -0.475643,
+"lon": 37.236742
+},
+{
+"id": "osm-681",
+"name": "Geoff Academy",
+"group": "Building",
+"lat": -0.474486,
+"lon": 37.237645
+},
+{
+"id": "osm-682",
+"name": "Kagumo Catholic Church",
+"group": "Building",
+"lat": -0.470855,
+"lon": 37.23821
+},
+{
+"id": "osm-683",
+"name": "Jufred Academy",
+"group": "Building",
+"lat": -0.47061,
+"lon": 37.238195
+},
+{
+"id": "osm-684",
+"name": "Rubis Service Station Kagumo",
+"group": "Building",
+"lat": -0.475109,
+"lon": 37.23662
+},
+{
+"id": "osm-685",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.814372,
+"lon": 37.25044
+},
+{
+"id": "osm-686",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.930124,
+"lon": 37.16147
+},
+{
+"id": "osm-687",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.929304,
+"lon": 37.173374
+},
+{
+"id": "osm-688",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.930684,
+"lon": 37.167791
+},
+{
+"id": "osm-689",
+"name": "Embu_nairobi Highway",
+"group": "Road",
+"lat": -0.800462,
+"lon": 37.263281
+},
+{
+"id": "osm-690",
+"name": "Embu_nairobi Highway",
+"group": "Road",
+"lat": -0.796298,
+"lon": 37.263585
+},
+{
+"id": "osm-691",
+"name": "Sagana River",
+"group": "Leisure & nature",
+"lat": -0.499879,
+"lon": 37.064259
+},
+{
+"id": "osm-692",
+"name": "Sagana River",
+"group": "Leisure & nature",
+"lat": -0.491614,
+"lon": 37.051006
+},
+{
+"id": "osm-693",
+"name": "administration block",
+"group": "Building",
+"lat": -0.731284,
+"lon": 37.325231
+},
+{
+"id": "osm-694",
+"name": "tuition block",
+"group": "Building",
+"lat": -0.731101,
+"lon": 37.32506
+},
+{
+"id": "osm-695",
+"name": "tuition block",
+"group": "Building",
+"lat": -0.73139,
+"lon": 37.325459
+},
+{
+"id": "osm-696",
+"name": "tuition block",
+"group": "Building",
+"lat": -0.73146,
+"lon": 37.325509
+},
+{
+"id": "osm-697",
+"name": "laboratory",
+"group": "Building",
+"lat": -0.730386,
+"lon": 37.325403
+},
+{
+"id": "osm-698",
+"name": "Residential road",
+"group": "Road",
+"lat": -0.583384,
+"lon": 36.997885
+},
+{
+"id": "osm-699",
+"name": "cafe",
+"group": "Building",
+"lat": -0.524901,
+"lon": 37.305739
+},
+{
+"id": "osm-700",
+"name": "house",
+"group": "Building",
+"lat": -0.525065,
+"lon": 37.303788
+},
+{
+"id": "osm-701",
+"name": "adventist church",
+"group": "Church & worship",
+"lat": -0.508143,
+"lon": 37.027513
+},
+{
+"id": "osm-702",
+"name": "Ecobank",
+"group": "Bank & money",
+"lat": -0.482343,
+"lon": 37.123829
+},
+{
+"id": "osm-703",
+"name": "Ibis 2000 Hotel Karatina",
+"group": "Leisure & nature",
+"lat": -0.480828,
+"lon": 37.123294
+},
+{
+"id": "osm-704",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.755071,
+"lon": 37.276473
+},
+{
+"id": "osm-705",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.754622,
+"lon": 37.276534
+},
+{
+"id": "osm-706",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.756257,
+"lon": 37.276477
+},
+{
+"id": "osm-707",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.755412,
+"lon": 37.275221
+},
+{
+"id": "osm-708",
+"name": "Kagumo Market",
+"group": "Market",
+"lat": -0.476562,
+"lon": 37.236446
+},
+{
+"id": "osm-709",
+"name": "Gakoigo show ground",
+"group": "Leisure & nature",
+"lat": -0.784374,
+"lon": 37.117608
+},
+{
+"id": "osm-710",
+"name": "St. Paul Boys' High School",
+"group": "School",
+"lat": -0.782232,
+"lon": 37.116356
+},
+{
+"id": "osm-711",
+"name": "ACK Christ The King Gakoigo Church",
+"group": "Church & worship",
+"lat": -0.784161,
+"lon": 37.114351
+},
+{
+"id": "osm-712",
+"name": "Kigumo Police Station",
+"group": "Government & police",
+"lat": -0.802633,
+"lon": 36.963281
+},
+{
+"id": "osm-713",
+"name": "Kigumo Sub-county Education Offices",
+"group": "Business & services",
+"lat": -0.80218,
+"lon": 36.964667
+},
+{
+"id": "osm-714",
+"name": "Kigumo Township Academy",
+"group": "School",
+"lat": -0.800931,
+"lon": 36.969039
+},
+{
+"id": "osm-715",
+"name": "Karega Secondary School",
+"group": "School",
+"lat": -0.796519,
+"lon": 36.980875
+},
+{
+"id": "osm-716",
+"name": "Mariira",
+"group": "Village & town",
+"lat": -0.798538,
+"lon": 36.938744
+},
+{
+"id": "osm-717",
+"name": "Gakira",
+"group": "Village & town",
+"lat": -0.795643,
+"lon": 36.928621
+},
+{
+"id": "osm-718",
+"name": "Wakibugi Tea buying centre",
+"group": "Building",
+"lat": -0.786466,
+"lon": 36.912701
+},
+{
+"id": "osm-719",
+"name": "ACC&S Wakibugi church",
+"group": "Church & worship",
+"lat": -0.786533,
+"lon": 36.912171
+},
+{
+"id": "osm-720",
+"name": "#AMM #Cork",
+"group": "Building",
+"lat": -0.630032,
+"lon": 37.149616
+},
+{
+"id": "osm-721",
+"name": "#AMM #Cork",
+"group": "Building",
+"lat": -0.629306,
+"lon": 37.149726
+},
+{
+"id": "osm-722",
+"name": "#AMM #Cork",
+"group": "Building",
+"lat": -0.630071,
+"lon": 37.147026
+},
+{
+"id": "osm-723",
+"name": "#AMM #Cork",
+"group": "Building",
+"lat": -0.630538,
+"lon": 37.147714
+},
+{
+"id": "osm-724",
+"name": "#AMM #Cork",
+"group": "Building",
+"lat": -0.526817,
+"lon": 37.050702
+},
+{
+"id": "osm-725",
+"name": "12",
+"group": "Building",
+"lat": -0.489133,
+"lon": 37.071705
+},
+{
+"id": "osm-726",
+"name": "B1",
+"group": "Building",
+"lat": -0.488426,
+"lon": 37.070987
+},
+{
+"id": "osm-727",
+"name": "Science Complex",
+"group": "Building",
+"lat": -0.715564,
+"lon": 37.148479
+},
+{
+"id": "osm-728",
+"name": "Ragati River",
+"group": "Leisure & nature",
+"lat": -0.472704,
+"lon": 37.130124
+},
+{
+"id": "osm-729",
+"name": "Ragati River",
+"group": "Leisure & nature",
+"lat": -0.4581,
+"lon": 37.136161
+},
+{
+"id": "osm-730",
+"name": "住居",
+"group": "Building",
+"lat": -0.556183,
+"lon": 37.006151
+},
+{
+"id": "osm-731",
+"name": "住居",
+"group": "Building",
+"lat": -0.556967,
+"lon": 37.007492
+},
+{
+"id": "osm-732",
+"name": "house",
+"group": "Building",
+"lat": -0.557182,
+"lon": 37.006816
+},
+{
+"id": "osm-733",
+"name": "建物",
+"group": "Building",
+"lat": -0.569183,
+"lon": 37.032086
+},
+{
+"id": "osm-734",
+"name": "建物",
+"group": "Building",
+"lat": -0.569228,
+"lon": 37.032071
+},
+{
+"id": "osm-735",
+"name": "建物",
+"group": "Building",
+"lat": -0.568981,
+"lon": 37.032069
+},
+{
+"id": "osm-736",
+"name": "建物",
+"group": "Building",
+"lat": -0.569265,
+"lon": 37.031896
+},
+{
+"id": "osm-737",
+"name": "建物",
+"group": "Building",
+"lat": -0.569219,
+"lon": 37.031875
+},
+{
+"id": "osm-738",
+"name": "建物",
+"group": "Building",
+"lat": -0.568986,
+"lon": 37.032145
+},
+{
+"id": "osm-739",
+"name": "建物",
+"group": "Building",
+"lat": -0.569663,
+"lon": 37.032401
+},
+{
+"id": "osm-740",
+"name": "建物",
+"group": "Building",
+"lat": -0.569726,
+"lon": 37.032448
+},
+{
+"id": "osm-741",
+"name": "Mzuzu University Surveyors Association",
+"group": "Building",
+"lat": -0.72614,
+"lon": 37.145976
+},
+{
+"id": "osm-742",
+"name": "classic",
+"group": "Food & drink",
+"lat": -0.739614,
+"lon": 37.213248
+},
+{
+"id": "osm-743",
+"name": "classic",
+"group": "Building",
+"lat": -0.73834,
+"lon": 37.074213
+},
+{
+"id": "osm-744",
+"name": "home",
+"group": "Building",
+"lat": -0.76316,
+"lon": 37.211463
+},
+{
+"id": "osm-745",
+"name": "farm1",
+"group": "Estate & farm",
+"lat": -0.770308,
+"lon": 36.983499
+},
+{
+"id": "osm-746",
+"name": "farm",
+"group": "Estate & farm",
+"lat": -0.770593,
+"lon": 36.983599
+},
+{
+"id": "osm-747",
+"name": "trevors house",
+"group": "Building",
+"lat": -0.735433,
+"lon": 37.149296
+},
+{
+"id": "osm-748",
+"name": "house 13",
+"group": "Building",
+"lat": -0.722283,
+"lon": 36.923537
+},
+{
+"id": "osm-749",
+"name": "HOUSE 2",
+"group": "Building",
+"lat": -0.723039,
+"lon": 36.923026
+},
+{
+"id": "osm-750",
+"name": "tammy",
+"group": "Building",
+"lat": -0.7351,
+"lon": 37.149826
+},
+{
+"id": "osm-751",
+"name": "mtambo",
+"group": "Building",
+"lat": -0.73493,
+"lon": 37.148103
+},
+{
+"id": "osm-752",
+"name": "HOD HOSPITAL",
+"group": "Health",
+"lat": -0.733268,
+"lon": 37.079053
+},
+{
+"id": "osm-753",
+"name": "natural forest",
+"group": "Leisure & nature",
+"lat": -0.734478,
+"lon": 37.150018
+},
+{
+"id": "osm-754",
+"name": "Rucos",
+"group": "Building",
+"lat": -0.724109,
+"lon": 36.912828
+},
+{
+"id": "osm-755",
+"name": "building1",
+"group": "Building",
+"lat": -0.642716,
+"lon": 37.169464
+},
+{
+"id": "osm-756",
+"name": "house 1",
+"group": "Building",
+"lat": -0.641744,
+"lon": 37.169491
+},
+{
+"id": "osm-757",
+"name": "builg",
+"group": "Building",
+"lat": -0.733922,
+"lon": 37.142302
+},
+{
+"id": "osm-758",
+"name": "House",
+"group": "Building",
+"lat": -0.722411,
+"lon": 36.910368
+},
+{
+"id": "osm-759",
+"name": "House",
+"group": "Building",
+"lat": -0.721524,
+"lon": 36.913383
+},
+{
+"id": "osm-760",
+"name": "Blue havana Hotel",
+"group": "Building",
+"lat": -0.482166,
+"lon": 37.123665
+},
+{
+"id": "osm-761",
+"name": "#ExperianUKI_DataOfficeFY26",
+"group": "Building",
+"lat": -0.568049,
+"lon": 37.043665
+},
+{
+"id": "osm-762",
+"name": "A2",
+"group": "Road",
+"lat": -0.503201,
+"lon": 37.15996
+},
+{
+"id": "osm-763",
+"name": "Murang'a Town bnb",
+"group": "Building",
+"lat": -0.72512,
+"lon": 37.167839
+},
+{
+"id": "osm-764",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.714466,
+"lon": 37.149202
+},
+{
+"id": "osm-765",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.71417,
+"lon": 37.149834
+},
+{
+"id": "osm-766",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.714704,
+"lon": 37.149407
+},
+{
+"id": "osm-767",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.714581,
+"lon": 37.149654
+},
+{
+"id": "osm-768",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.714441,
+"lon": 37.149966
+},
+{
+"id": "osm-769",
+"name": "Shades",
+"group": "Leisure & nature",
+"lat": -0.714763,
+"lon": 37.149824
+},
+{
+"id": "osm-770",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.714942,
+"lon": 37.149543
+},
+{
+"id": "osm-771",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.714542,
+"lon": 37.148925
+},
+{
+"id": "osm-772",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.714807,
+"lon": 37.149088
+},
+{
+"id": "osm-773",
+"name": "shades",
+"group": "Leisure & nature",
+"lat": -0.714312,
+"lon": 37.149515
+},
+{
+"id": "osm-774",
+"name": "Tuition Block 2",
+"group": "Building",
+"lat": -0.715073,
+"lon": 37.150833
+},
+{
+"id": "osm-775",
+"name": "Manyotta Gate",
+"group": "Building",
+"lat": -0.716825,
+"lon": 37.151312
+},
+{
+"id": "osm-776",
+"name": "Main Gate",
+"group": "Building",
+"lat": -0.715045,
+"lon": 37.147039
+},
+{
+"id": "osm-777",
+"name": "Small Gate",
+"group": "Building",
+"lat": -0.716746,
+"lon": 37.147445
+},
+{
+"id": "osm-778",
+"name": "Vice Chancellor’s Gate",
+"group": "Other",
+"lat": -0.71403,
+"lon": 37.147758
+},
+{
+"id": "osm-779",
+"name": "boundary",
+"group": "Other",
+"lat": -0.772918,
+"lon": 36.997828
+},
+{
+"id": "osm-780",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.894128,
+"lon": 37.227286
+},
+{
+"id": "osm-781",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.898154,
+"lon": 37.224466
+},
+{
+"id": "osm-782",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.89886,
+"lon": 37.216433
+},
+{
+"id": "osm-783",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.911708,
+"lon": 37.208218
+},
+{
+"id": "osm-784",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.926658,
+"lon": 37.189265
+},
+{
+"id": "osm-785",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.917197,
+"lon": 37.220697
+},
+{
+"id": "osm-786",
+"name": "Kakuzi Ranch",
+"group": "Estate & farm",
+"lat": -0.933334,
+"lon": 37.169878
+},
+{
+"id": "osm-787",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.913608,
+"lon": 37.22274
+},
+{
+"id": "osm-788",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.904904,
+"lon": 37.220797
+},
+{
+"id": "osm-789",
+"name": "Kakuzi Timber",
+"group": "Business & services",
+"lat": -0.93149,
+"lon": 37.167659
+},
+{
+"id": "osm-790",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.8946,
+"lon": 37.221134
+},
+{
+"id": "osm-791",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.914548,
+"lon": 37.20313
+},
+{
+"id": "osm-792",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.931414,
+"lon": 37.166
+},
+{
+"id": "osm-793",
+"name": "Kakuzi Plantation",
+"group": "Leisure & nature",
+"lat": -0.927561,
+"lon": 37.165088
+},
+{
+"id": "osm-794",
+"name": "Kakuzi Plantation",
+"group": "Estate & farm",
+"lat": -0.910416,
+"lon": 37.228568
+},
+{
+"id": "osm-795",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.930241,
+"lon": 37.16092
+},
+{
+"id": "osm-796",
+"name": "Embu-Nairobi Highway",
+"group": "Road",
+"lat": -0.930158,
+"lon": 37.160081
+},
+{
+"id": "osm-797",
+"name": "Kagumo-Gatwe Road",
+"group": "Road",
+"lat": -0.466592,
+"lon": 37.237487
+},
+{
+"id": "osm-798",
+"name": "Kirinyaga University",
+"group": "School",
+"lat": -0.565268,
+"lon": 37.320317
+},
+{
+"id": "osm-799",
+"name": "Kagumo - Mununga Road",
+"group": "Road",
+"lat": -0.473056,
+"lon": 37.226084
+},
+{
+"id": "osm-800",
+"name": "Kagumo Market \"road\"",
+"group": "Road",
+"lat": -0.476536,
+"lon": 37.235989
+},
+{
+"id": "osm-801",
+"name": "Kagumo People's Church",
+"group": "Building",
+"lat": -0.472374,
+"lon": 37.237736
+},
+{
+"id": "osm-802",
+"name": "Kagumo Health Centre",
+"group": "Other",
+"lat": -0.474511,
+"lon": 37.237475
+},
+{
+"id": "osm-803",
+"name": "farm land",
+"group": "Estate & farm",
+"lat": -0.56547,
+"lon": 37.04571
+},
+{
+"id": "osm-804",
+"name": "Ryan Rentals",
+"group": "Estate & farm",
+"lat": -0.719258,
+"lon": 37.131062
+},
+{
+"id": "osm-805",
+"name": "bwindi",
+"group": "Estate & farm",
+"lat": -0.661605,
+"lon": 37.080359
+},
+{
+"id": "osm-806",
+"name": "SAC A DOUM PADOUM DING",
+"group": "Building",
+"lat": -0.650477,
+"lon": 37.201912
+},
+{
+"id": "osm-807",
+"name": "batiment de louka le 3atay",
+"group": "Building",
+"lat": -0.646212,
+"lon": 37.220095
+},
+{
+"id": "osm-808",
+"name": "Small Building",
+"group": "Building",
+"lat": -0.58635,
+"lon": 37.152332
+},
+{
+"id": "osm-809",
+"name": "Small Building",
+"group": "Building",
+"lat": -0.582853,
+"lon": 37.154267
+},
+{
+"id": "osm-810",
+"name": "Mwea Irrigation Agricultural Development (MIAD) Centre",
+"group": "Building",
+"lat": -0.65678,
+"lon": 37.289394
+},
+{
+"id": "osm-811",
+"name": "Total Gas Station",
+"group": "Fuel",
+"lat": -0.602036,
+"lon": 36.95243
+},
+{
+"id": "osm-812",
+"name": "Karatina University College of Health Science",
+"group": "Building",
+"lat": -0.483252,
+"lon": 37.123615
+},
+{
+"id": "osm-813",
+"name": "Magunas 2",
+"group": "Market",
+"lat": -0.4813,
+"lon": 37.124891
+},
+{
+"id": "osm-814",
+"name": "Oldoiyo swimming pool",
+"group": "Leisure & nature",
+"lat": -0.48514,
+"lon": 37.14462
+},
+{
+"id": "osm-815",
+"name": "National Irrigation Board Guest House",
+"group": "Building",
+"lat": -0.685451,
+"lon": 37.367851
+},
+{
+"id": "osm-816",
+"name": "Eastmatt Supermarket",
+"group": "Building",
+"lat": -0.679994,
+"lon": 37.354612
+},
+{
+"id": "osm-817",
+"name": "Mwea Rice Mills",
+"group": "Building",
+"lat": -0.685854,
+"lon": 37.363592
+},
+{
+"id": "osm-818",
+"name": "MRM",
+"group": "Building",
+"lat": -0.685477,
+"lon": 37.364586
+},
+{
+"id": "osm-819",
+"name": "Kwa Maina Petrol Station",
+"group": "Other",
+"lat": -0.685182,
+"lon": 37.354268
+},
+{
+"id": "osm-820",
+"name": "Mwea Irrigation",
+"group": "Business & services",
+"lat": -0.687816,
+"lon": 37.368562
+},
+{
+"id": "osm-821",
+"name": "MIAD CONFERENCE",
+"group": "Building",
+"lat": -0.656762,
+"lon": 37.289087
+},
+{
+"id": "osm-822",
+"name": "Wanguru Stadium",
+"group": "Leisure & nature",
+"lat": -0.688072,
+"lon": 37.360937
+},
+{
+"id": "osm-823",
+"name": "Parcel",
+"group": "Estate & farm",
+"lat": -0.68439,
+"lon": 37.373126
+},
+{
+"id": "osm-824",
+"name": "Kiamanyeki B",
+"group": "Estate & farm",
+"lat": -0.713637,
+"lon": 37.393354
+},
+{
+"id": "osm-825",
+"name": "Kiamanyeki B",
+"group": "Estate & farm",
+"lat": -0.71377,
+"lon": 37.394234
+},
+{
+"id": "osm-826",
+"name": "Irrigated",
+"group": "Estate & farm",
+"lat": -0.654193,
+"lon": 37.289483
+},
+{
+"id": "osm-827",
+"name": "Holding Parcel",
+"group": "Estate & farm",
+"lat": -0.698975,
+"lon": 37.33844
+},
+{
+"id": "osm-828",
+"name": "Parcel",
+"group": "Estate & farm",
+"lat": -0.655353,
+"lon": 37.2918
+},
+{
+"id": "osm-829",
+"name": "farm house",
+"group": "Building",
+"lat": -0.650787,
+"lon": 37.282917
+},
+{
+"id": "osm-830",
+"name": "parcel",
+"group": "Estate & farm",
+"lat": -0.655715,
+"lon": 37.290892
+},
+{
+"id": "osm-831",
+"name": "kutus slaughter house",
+"group": "Building",
+"lat": -0.559294,
+"lon": 37.330533
+}
+]
+}

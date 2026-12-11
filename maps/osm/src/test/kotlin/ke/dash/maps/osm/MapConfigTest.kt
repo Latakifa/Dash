@@ -26,4 +26,14 @@ class MapConfigTest {
         "https://tiles.example.com/styles/liberty",
         MapConfig("https://tiles.example.com/styles/liberty", "").resolvedStyleUrl(),
     )
+
+    @Test fun darkStyleInDarkMode() {
+        val config = MapConfig("https://tiles.example.com/light", "", darkStyleUrl = "https://tiles.example.com/dark")
+        assertEquals("https://tiles.example.com/dark", config.resolvedStyleUrl(dark = true))
+        assertEquals("https://tiles.example.com/light", config.resolvedStyleUrl(dark = false))
+    }
+
+    @Test fun noDarkStyleFallsBackToLight() {
+        assertEquals("https://tiles.example.com/light", MapConfig("https://tiles.example.com/light", "").resolvedStyleUrl(dark = true))
+    }
 }

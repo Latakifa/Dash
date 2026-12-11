@@ -6,7 +6,6 @@ import android.net.Uri
 import android.view.Gravity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.calculateStartPadding
@@ -25,6 +24,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -57,8 +57,9 @@ class MapLibreDashMapRenderer @Inject constructor(private val config: MapConfig)
         val mapView = rememberMapViewWithLifecycle()
         var map by remember { mutableStateOf<MapLibreMap?>(null) }
         var style by remember { mutableStateOf<Style?>(null) }
-        val dark = isSystemInDarkTheme()
-        val styleUrl = remember(config) { config.resolvedStyleUrl() }
+        // Follows the app theme (Settings › Appearance), not only the phone.
+        val dark = MaterialTheme.colorScheme.surface.luminance() < 0.5f
+        val styleUrl = remember(config, dark) { config.resolvedStyleUrl(dark) }
 
         Box(modifier) {
             AndroidView(factory = { mapView }, modifier = Modifier.fillMaxSize())
@@ -108,8 +109,15 @@ class MapLibreDashMapRenderer @Inject constructor(private val config: MapConfig)
             map?.animateCamera(CameraUpdateFactory.newLatLngZoom(state.camera.toLatLng(), state.zoom), CAMERA_ANIMATION_MS)
         }
 
-        LaunchedEffect(style, state.userLocation, state.markers, state.route) {
-            style?.let { DashOverlays.update(it, state.userLocation, state.markers, state.route) }
+        LaunchedEffect(map) {
+            map?.addOnMapClickListener(MapLibreMap.OnMapClickListener { latLng ->
+                state.onMapClick?.invoke(GeoPoint(latLng.latitude, latLng.longitude))
+                true
+            })
+        }
+
+        LaunchedEffect(style, state.userLocation, state.markers, state.route, state.vehicle) {
+            style?.let { DashOverlays.update(it, state.userLocation, state.markers, state.route, state.vehicle) }
         }
     }
 

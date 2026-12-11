@@ -19,3 +19,6 @@ captures/
 
 # Claude local settings
 .claude/settings.local.json
+
+# Local test output (screenshots, device logs)
+livetest/

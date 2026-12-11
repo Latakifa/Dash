@@ -37,6 +37,9 @@ internal fun Project.configureLibrary(ext: LibraryExtension) = with(ext) {
         minSdk = libs.int("minSdk")
         consumerProguardFiles("consumer-rules.pro")
     }
+    buildFeatures {
+        buildConfig = true
+    }
     lint.targetSdk = libs.int("targetSdk")
     testOptions.targetSdk = libs.int("targetSdk")
     compileOptions {

@@ -23,6 +23,8 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("String", "MAPLIBRE_STYLE_URL", "\"${localProp("MAPLIBRE_STYLE_URL")}\"")
         buildConfigField("String", "MAPLIBRE_API_KEY", "\"${localProp("MAPLIBRE_API_KEY")}\"")
+        // Optional: a dark map for dark mode, e.g. https://tiles.openfreemap.org/styles/dark
+        buildConfigField("String", "MAPLIBRE_STYLE_URL_DARK", "\"${localProp("MAPLIBRE_STYLE_URL_DARK")}\"")
     }
 
     buildFeatures {

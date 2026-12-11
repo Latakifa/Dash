@@ -1,4 +1,4 @@
 <resources>
-    <string name="maps_osm_attribution">© OpenStreetMap contributors</string>
+    <string name="maps_osm_attribution" translatable="false">© OpenStreetMap contributors</string>
     <string name="maps_osm_style_missing">Map tiles are not configured. Set MAPLIBRE_STYLE_URL in local.properties.</string>
 </resources>

@@ -20,11 +20,14 @@ import org.maplibre.geojson.FeatureCollection
 import org.maplibre.geojson.LineString
 import org.maplibre.geojson.Point
 
-/** Dash's own layers (route, markers, "you are here") drawn on top of any style. */
+/** Dash's own layers (route, markers, "you are here", the rider's bike) drawn on top of any style. */
 internal object DashOverlays {
     private const val ROUTE = "dash-route"
     private const val MARKERS = "dash-markers"
     private const val USER = "dash-user"
+    private const val VEHICLE = "dash-vehicle"
+    private const val FOREST = "#0B2B1E"
+    private const val MINT = "#62E3A2"
     private const val BRAND = "#0E9F6E"
     private const val BRAND_DARK = "#067250"
 
@@ -32,6 +35,7 @@ internal object DashOverlays {
         style.addSource(GeoJsonSource(ROUTE))
         style.addSource(GeoJsonSource(MARKERS))
         style.addSource(GeoJsonSource(USER))
+        style.addSource(GeoJsonSource(VEHICLE))
         style.addLayer(
             LineLayer(ROUTE, ROUTE).withProperties(
                 lineColor(BRAND), lineWidth(5f),
@@ -51,9 +55,19 @@ internal object DashOverlays {
                 circleRadius(7f), circleColor(BRAND), circleStrokeColor("#FFFFFF"), circleStrokeWidth(3f),
             ),
         )
+        // The bike: a dark disc with a mint ring and centre, so it stands out from the pickup and stop markers.
+        style.addLayer(
+            CircleLayer(VEHICLE, VEHICLE).withProperties(
+                circleRadius(11f), circleColor(FOREST), circleStrokeColor(MINT), circleStrokeWidth(3f),
+            ),
+        )
+        style.addLayer(
+            CircleLayer("$VEHICLE-dot", VEHICLE).withProperties(circleRadius(3.5f), circleColor(MINT)),
+        )
     }
 
-    fun update(style: Style, user: GeoPoint?, markers: List<GeoPoint>, route: Route?) {
+    fun update(style: Style, user: GeoPoint?, markers: List<GeoPoint>, route: Route?, vehicle: GeoPoint?) {
+        style.getSourceAs<GeoJsonSource>(VEHICLE)?.setGeoJson(collection(listOfNotNull(vehicle?.let { Feature.fromGeometry(it.point()) })))
         style.getSourceAs<GeoJsonSource>(USER)?.setGeoJson(collection(listOfNotNull(user?.let { Feature.fromGeometry(it.point()) })))
         style.getSourceAs<GeoJsonSource>(MARKERS)?.setGeoJson(collection(markers.map { Feature.fromGeometry(it.point()) }))
         style.getSourceAs<GeoJsonSource>(ROUTE)?.setGeoJson(

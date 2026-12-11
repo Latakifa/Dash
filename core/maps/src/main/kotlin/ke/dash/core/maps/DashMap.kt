@@ -11,8 +11,9 @@ import ke.dash.core.model.Route
 /** Everything a feature may ask the map to show. Provider-agnostic. */
 @Immutable
 data class DashMapState(
-    val camera: GeoPoint = GeoPoint.NairobiCbd,
-    val zoom: Double = 13.0,
+    /** Every map opens on Murang'a Town, our service area. */
+    val camera: GeoPoint = GeoPoint.MurangaTown,
+    val zoom: Double = 14.0,
     /**
      * The map moves to [camera]/[zoom] when first shown and whenever this id changes,
      * so features can re-centre on the same point (e.g. a "my location" button).
@@ -21,7 +22,10 @@ data class DashMapState(
     /** Drawn as a "you are here" dot. Null hides it. */
     val userLocation: GeoPoint? = null,
     val markers: List<GeoPoint> = emptyList(),
+    /** The rider's bike during a trip. Null hides it. */
+    val vehicle: GeoPoint? = null,
     val route: Route? = null,
+    val onMapClick: ((GeoPoint) -> Unit)? = null,
 )
 
 /** Implemented by a map provider module (e.g. :maps:osm) and supplied by :app. */

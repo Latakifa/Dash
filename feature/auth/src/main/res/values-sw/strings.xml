@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kiswahili. Draft by Claude: have a native speaker in Murang'a check it before launch. -->
+<resources>
+    <string name="auth_phone_title">Weka nambari yako ya simu</string>
+    <string name="auth_phone_subtitle">Tutakutumia msimbo wa tarakimu 6 kwa SMS.</string>
+    <string name="auth_phone_label">Nambari ya simu</string>
+    <string name="auth_phone_invalid">Weka nambari sahihi ya simu ya Kenya, kama 0712 345 678.</string>
+    <string name="auth_continue">Endelea</string>
+    <string name="auth_network_error">Imeshindwa kufikia Dash. Angalia mtandao wako kisha ujaribu tena.</string>
+    <string name="auth_otp_title">Weka msimbo</string>
+    <string name="auth_otp_subtitle">Umetumwa kwa SMS kwa %1$s</string>
+    <string name="auth_otp_label">Msimbo wa tarakimu 6</string>
+    <string name="auth_otp_invalid">Msimbo huo si sahihi. Angalia SMS kisha ujaribu tena.</string>
+    <string name="auth_otp_resend">Tuma msimbo tena</string>
+    <string name="auth_otp_resend_in">Tuma msimbo tena baada ya sekunde %1$d</string>
+    <string name="auth_otp_change_number">Badilisha nambari</string>
+    <string name="auth_otp_verifying">Tunakagua msimbo…</string>
+    <string name="auth_otp_dev_hint">Hali ya majaribio: %1$s</string>
+</resources>
