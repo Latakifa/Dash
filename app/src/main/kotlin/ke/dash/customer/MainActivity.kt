@@ -64,8 +64,9 @@ class MainActivity : ComponentActivity() {
                 Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
                     CompositionLocalProvider(LocalDashMapRenderer provides mapRenderer) {
                         val session by viewModel.session.collectAsStateWithLifecycle()
+                        val needsProfile by viewModel.needsProfile.collectAsStateWithLifecycle()
                         if (session != SessionState.Loading) {
-                            DashNavHost(signedIn = session == SessionState.SignedIn)
+                            DashNavHost(signedIn = session == SessionState.SignedIn, needsProfile = needsProfile)
                         }
                     }
                 }

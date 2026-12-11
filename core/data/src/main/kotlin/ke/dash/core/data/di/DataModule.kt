@@ -32,6 +32,15 @@ import ke.dash.core.data.maps.places.DataStoreSavedPlaces
 import ke.dash.core.data.maps.places.SavedPlacesRepository
 import ke.dash.core.data.safety.DataStoreEmergencyContacts
 import ke.dash.core.data.safety.EmergencyContactsRepository
+import ke.dash.core.data.supabase.HttpSupabaseAuthApi
+import ke.dash.core.data.supabase.SupabaseAuthApi
+import ke.dash.core.data.supabase.SupabaseAuthRepository
+import ke.dash.core.data.supabase.SupabaseConfig
+import ke.dash.core.data.supabase.SessionProvider
+import ke.dash.core.data.supabase.SupabaseProfileRepository
+import ke.dash.core.data.supabase.SyncedProfilePhoto
+import ke.dash.core.data.profile.LocalProfileRepository
+import ke.dash.core.data.profile.ProfileRepository
 import ke.dash.core.data.profile.FileProfilePhoto
 import ke.dash.core.data.profile.ProfilePhotoRepository
 import ke.dash.core.data.trip.FakeTripRepository
@@ -52,9 +61,9 @@ annotation class IoDispatcher
 @Module
 @InstallIn(SingletonComponent::class)
 abstract class DataBindings {
-    // Swap for the real implementation once the backend exists.
-    @Binds @Singleton
-    abstract fun authRepository(impl: FakeAuthRepository): AuthRepository
+    @Binds abstract fun supabaseAuthApi(impl: HttpSupabaseAuthApi): SupabaseAuthApi
+    /** Only used by the Supabase classes, which exist only when Supabase is set up. */
+    @Binds abstract fun sessionProvider(impl: SupabaseAuthRepository): SessionProvider
 
     @Binds abstract fun tokenStore(impl: EncryptedTokenStore): TokenStore
     @Binds abstract fun tokenCipher(impl: TinkTokenCipher): TokenCipher
@@ -66,7 +75,6 @@ abstract class DataBindings {
     @Binds abstract fun recentPlaces(impl: DataStoreRecentPlaces): RecentPlacesRepository
     @Binds abstract fun savedPlaces(impl: DataStoreSavedPlaces): SavedPlacesRepository
     @Binds abstract fun emergencyContacts(impl: DataStoreEmergencyContacts): EmergencyContactsRepository
-    @Binds abstract fun profilePhoto(impl: FileProfilePhoto): ProfilePhotoRepository
 
     // Swap for the real implementation once the backend exists.
     @Binds abstract fun tripRepository(impl: FakeTripRepository): TripRepository
@@ -82,6 +90,21 @@ object DataProviders {
     @Provides @Singleton
     fun routeService(osrm: Provider<OsrmRouteService>, fake: Provider<FakeRouteService>): RouteService =
         if (BuildConfig.OSRM_BASE_URL.isBlank()) fake.get() else osrm.get()
+
+    /** Supabase phone sign-in when SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY are set; the fake otherwise. */
+    @Provides @Singleton
+    fun authRepository(supabase: Provider<SupabaseAuthRepository>, fake: Provider<FakeAuthRepository>): AuthRepository =
+        if (SupabaseConfig.fromBuildConfig == null) fake.get() else supabase.get()
+
+    /** Name and phone from the server when Supabase is set up; on the phone only otherwise. */
+    @Provides @Singleton
+    fun profileRepository(supabase: Provider<SupabaseProfileRepository>, local: Provider<LocalProfileRepository>): ProfileRepository =
+        if (SupabaseConfig.fromBuildConfig == null) local.get() else supabase.get()
+
+    /** The photo is kept on the phone either way; with Supabase it is also uploaded for riders to see. */
+    @Provides @Singleton
+    fun profilePhoto(synced: Provider<SyncedProfilePhoto>, local: Provider<FileProfilePhoto>): ProfilePhotoRepository =
+        if (SupabaseConfig.fromBuildConfig == null) local.get() else synced.get()
 
     @Provides @Singleton
     fun sessionDataStore(@ApplicationContext context: Context): DataStore<Preferences> =

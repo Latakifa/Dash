@@ -99,9 +99,15 @@
     <string name="settings_version">Toleo la programu</string>
     <string name="settings_profile">Wasifu</string>
     <string name="profile_photo">Picha ya wasifu</string>
-    <string name="profile_photo_body">Humsaidia mwendeshaji kukutambua mahali pa kuchukuliwa. Inahifadhiwa kwenye simu hii hadi Dash ianze rasmi.</string>
+    <string name="profile_photo_body">Humsaidia mwendeshaji kukutambua mahali pa kuchukuliwa.</string>
     <string name="profile_photo_add">Ongeza picha</string>
     <string name="profile_photo_change">Badilisha picha</string>
     <string name="profile_photo_remove">Ondoa</string>
     <string name="profile_photo_failed">Imeshindwa kutumia picha hiyo. Jaribu nyingine.</string>
+    <string name="settings_name">Jina</string>
+    <string name="settings_name_missing">Weka jina lako</string>
+    <string name="settings_name_title">Jina lako</string>
+    <string name="settings_name_invalid">Andika jina lako kwa herufi (2 hadi 60).</string>
+    <string name="settings_name_network">Imeshindikana kuhifadhi. Angalia mtandao kisha ujaribu tena.</string>
+    <string name="settings_save">Hifadhi</string>
 </resources>

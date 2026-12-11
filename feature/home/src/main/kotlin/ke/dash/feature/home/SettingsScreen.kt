@@ -57,10 +57,30 @@ import ke.dash.core.data.settings.AppLanguage
 import ke.dash.core.data.settings.AppTheme
 import ke.dash.core.data.settings.ThemeMode
 import kotlinx.coroutines.launch
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import ke.dash.core.data.profile.PersonName
+import ke.dash.core.data.profile.ProfileRepository
+import ke.dash.core.data.profile.SaveResult
+import ke.dash.core.data.profile.UserProfile
+import kotlinx.coroutines.flow.StateFlow
 import javax.inject.Inject
 
 @HiltViewModel
-class SettingsViewModel @Inject constructor(private val recentPlaces: RecentPlacesRepository) : ViewModel() {
+class SettingsViewModel @Inject constructor(
+    private val recentPlaces: RecentPlacesRepository,
+    private val profiles: ProfileRepository,
+) : ViewModel() {
+    val profile: StateFlow<UserProfile?> = profiles.profile
+
+    /** Saves the name to the account; [onResult] runs on the main thread. */
+    fun saveName(name: String, onResult: (SaveResult) -> Unit) {
+        viewModelScope.launch { onResult(runCatching { profiles.setName(name) }.getOrDefault(SaveResult.NetworkError)) }
+    }
+
     fun clearRecentPlaces(onDone: () -> Unit) {
         viewModelScope.launch {
             runCatching { recentPlaces.clear() }
@@ -80,6 +100,8 @@ internal fun SettingsRoute(
     val context = LocalContext.current
     val pickPhoto = rememberProfilePhotoPicker(photoViewModel)
     val photo by photoViewModel.photo.collectAsStateWithLifecycle()
+    val profile by viewModel.profile.collectAsStateWithLifecycle()
+    var editingName by rememberSaveable { mutableStateOf(false) }
     val themeMode by AppTheme.mode(context).collectAsStateWithLifecycle()
     var locationAllowed by remember { mutableStateOf(context.hasLocationPermission()) }
     // Back from the phone's settings: show the new permission.
@@ -98,6 +120,12 @@ internal fun SettingsRoute(
                 hasPhoto = photo != null,
                 onPick = pickPhoto,
                 onRemove = photoViewModel::remove,
+            )
+            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+            SettingRow(
+                stringResource(R.string.settings_name),
+                profile?.fullName?.takeIf { it.isNotBlank() } ?: stringResource(R.string.settings_name_missing),
+                onClick = { editingName = true },
             )
         },
         themeMode = themeMode,
@@ -132,6 +160,60 @@ internal fun SettingsRoute(
         )
     }
     if (showCredits) MapDataCredits(onDismiss = { showCredits = false })
+    if (editingName) {
+        NameDialog(
+            initial = profile?.fullName.orEmpty(),
+            onSave = { name, onResult -> viewModel.saveName(name, onResult) },
+            onDismiss = { editingName = false },
+        )
+    }
+}
+
+/** Edit the account name. Stays open with a message when it can't be saved. */
+@Composable
+private fun NameDialog(initial: String, onSave: (String, (SaveResult) -> Unit) -> Unit, onDismiss: () -> Unit) {
+    var text by rememberSaveable { mutableStateOf(initial) }
+    var saving by remember { mutableStateOf(false) }
+    var error by remember { mutableStateOf<SaveResult?>(null) }
+    val save = {
+        if (!saving) {
+            saving = true
+            onSave(text) { result ->
+                saving = false
+                if (result == SaveResult.Saved) onDismiss() else error = result
+            }
+        }
+    }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.settings_name_title)) },
+        text = {
+            OutlinedTextField(
+                value = text,
+                onValueChange = { text = it.take(PersonName.MAX_LENGTH); error = null },
+                singleLine = true,
+                enabled = !saving,
+                isError = error != null,
+                supportingText = error?.let {
+                    {
+                        Text(
+                            stringResource(
+                                if (it == SaveResult.Invalid) R.string.settings_name_invalid else R.string.settings_name_network,
+                            ),
+                        )
+                    }
+                },
+                keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done),
+                keyboardActions = KeyboardActions(onDone = { save() }),
+            )
+        },
+        confirmButton = {
+            TextButton(onClick = { save() }, enabled = !saving && PersonName.normalize(text) != null) {
+                Text(stringResource(R.string.settings_save), fontWeight = FontWeight.Bold)
+            }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.settings_cancel)) } },
+    )
 }
 
 @Composable

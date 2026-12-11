@@ -11,6 +11,8 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.rememberNavController
 import ke.dash.feature.auth.navigation.AuthGraph
 import ke.dash.feature.auth.navigation.authGraph
+import ke.dash.feature.auth.navigation.ProfileSetupDestination
+import ke.dash.feature.auth.navigation.profileSetupScreen
 import ke.dash.feature.booking.BookingDestination
 import ke.dash.feature.booking.EmergencyContactsDestination
 import ke.dash.feature.booking.SafetyDestination
@@ -29,14 +31,17 @@ import ke.dash.feature.home.languageScreen
 import ke.dash.feature.home.homeScreen
 
 /**
- * [signedIn] picks the start destination. Sign-in navigates from the auth graph itself;
- * a later sign-out (from anywhere) sends the user back to auth with a cleared back stack.
+ * [signedIn] picks the start destination. Sign-in goes to profile setup, which moves on to Home
+ * at once if the account already has a name. A later sign-out (from anywhere) sends the user back
+ * to auth with a cleared back stack; [needsProfile] (signed in, account without a name) sends
+ * them to profile setup.
  */
 @Composable
-fun DashNavHost(signedIn: Boolean, navController: NavHostController = rememberNavController()) {
+fun DashNavHost(signedIn: Boolean, needsProfile: Boolean, navController: NavHostController = rememberNavController()) {
     val startSignedIn = remember { mutableStateOf(signedIn) }
     NavHost(navController, startDestination = if (startSignedIn.value) HomeDestination else AuthGraph) {
-        authGraph(navController, onSignedIn = { navController.navigateClearingBackStack(HomeDestination) })
+        authGraph(navController, onSignedIn = { navController.navigateClearingBackStack(ProfileSetupDestination) })
+        profileSetupScreen(onDone = { navController.navigateClearingBackStack(HomeDestination) })
         homeScreen(
             onWhereTo = { navController.navigate(BookingDestination) },
             onOpenTrip = { navController.navigate(TripDestination) { launchSingleTop = true } },
@@ -75,6 +80,12 @@ fun DashNavHost(signedIn: Boolean, navController: NavHostController = rememberNa
     LaunchedEffect(signedIn) {
         val inAuth = navController.currentDestination?.hierarchy?.any { it.hasRoute<AuthGraph>() } == true
         if (!signedIn && !inAuth) navController.navigateClearingBackStack(AuthGraph)
+    }
+    LaunchedEffect(signedIn, needsProfile) {
+        val destination = navController.currentDestination
+        val inAuth = destination?.hierarchy?.any { it.hasRoute<AuthGraph>() } == true
+        val inSetup = destination?.hasRoute<ProfileSetupDestination>() == true
+        if (signedIn && needsProfile && !inAuth && !inSetup) navController.navigateClearingBackStack(ProfileSetupDestination)
     }
 }
 

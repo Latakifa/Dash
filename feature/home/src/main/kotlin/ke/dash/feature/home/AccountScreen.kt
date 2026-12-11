@@ -1,5 +1,6 @@
 package ke.dash.feature.home
 
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -54,6 +55,7 @@ internal fun AccountRoute(
     photoViewModel: ProfilePhotoViewModel = hiltViewModel(),
 ) {
     val pickPhoto = rememberProfilePhotoPicker(photoViewModel)
+    val profile by viewModel.profile.collectAsStateWithLifecycle()
     val languageName = when (AppLanguage.current(LocalContext.current)) {
         "sw" -> "Kiswahili"
         "en" -> "English"
@@ -68,6 +70,7 @@ internal fun AccountRoute(
         onSafety = onSafety,
         onSettings = onSettings,
         avatar = { ProfileAvatar(photoViewModel, size = 64.dp, onClick = pickPhoto) },
+        name = profile?.fullName,
         onSignOut = viewModel::signOut,
         contentPadding = contentPadding,
     )
@@ -84,6 +87,7 @@ internal fun AccountScreen(
     onSafety: () -> Unit,
     onSettings: () -> Unit,
     avatar: @Composable () -> Unit,
+    name: String?,
     onSignOut: () -> Unit,
     contentPadding: PaddingValues,
 ) {
@@ -99,7 +103,12 @@ internal fun AccountScreen(
         verticalArrangement = Arrangement.spacedBy(20.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            TabTitle(stringResource(R.string.tab_account), Modifier.weight(1f))
+            Column(Modifier.weight(1f)) {
+                TabTitle(stringResource(R.string.tab_account))
+                if (!name.isNullOrBlank()) {
+                    Text(name, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
             avatar()
         }
 

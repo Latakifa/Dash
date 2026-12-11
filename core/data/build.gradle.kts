@@ -18,6 +18,9 @@ android {
     defaultConfig {
         // Routing server, e.g. http://localhost:5000 (debug, via adb reverse) or https://routing.example.com.
         buildConfigField("String", "OSRM_BASE_URL", "\"${localProp("OSRM_BASE_URL")}\"")
+        // Supabase project (https://<ref>.supabase.co) and its publishable key. Blank: fake sign-in.
+        buildConfigField("String", "SUPABASE_URL", "\"${localProp("SUPABASE_URL")}\"")
+        buildConfigField("String", "SUPABASE_PUBLISHABLE_KEY", "\"${localProp("SUPABASE_PUBLISHABLE_KEY")}\"")
     }
 }
 

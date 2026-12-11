@@ -23,7 +23,7 @@ import kotlin.math.min
 
 /**
  * The customer's profile photo. Kept as a small square JPEG in the app's private storage (not backed up),
- * removed on sign-out. Riders will see it once the backend can upload it.
+ * removed on sign-out. With Supabase set up, SyncedProfilePhoto also sends it to the server for riders to see.
  */
 interface ProfilePhotoRepository {
     /** Null when there is no photo. Load with [load] first. */
@@ -32,7 +32,10 @@ interface ProfilePhotoRepository {
     suspend fun load()
     /** Copies, crops and shrinks the picked image. False if it can't be read as an image. */
     suspend fun set(uri: Uri): Boolean
+    /** The person removes their photo. */
     suspend fun remove()
+    /** Forgets the photo on this phone only (sign-out); the server keeps it. */
+    suspend fun clearLocal()
 }
 
 @Singleton
@@ -71,6 +74,25 @@ class FileProfilePhoto @Inject constructor(
         withContext(io) { runCatching { file.delete() } }
         _photo.value = null
         loaded = true
+    }
+
+    override suspend fun clearLocal() = remove()
+
+    /** The stored JPEG, for upload. Null when there is no photo. */
+    suspend fun jpegBytes(): ByteArray? = withContext(io) {
+        runCatching { file.takeIf { it.exists() }?.readBytes() }.getOrNull()
+    }
+
+    /** Stores a JPEG fetched from the server (already square and small). False if it isn't a picture. */
+    suspend fun setJpeg(bytes: ByteArray): Boolean = mutex.withLock {
+        val bitmap = withContext(io) {
+            runCatching {
+                BitmapFactory.decodeByteArray(bytes, 0, bytes.size)?.also { file.writeBytes(bytes) }
+            }.getOrNull()
+        } ?: return@withLock false
+        _photo.value = bitmap
+        loaded = true
+        true
     }
 
     /** Reads the image at a reasonable size. Android 9+ also turns it the right way up. */

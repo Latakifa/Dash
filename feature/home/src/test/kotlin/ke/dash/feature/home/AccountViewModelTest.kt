@@ -8,6 +8,9 @@ import ke.dash.core.data.auth.VerifyOtpResult
 import ke.dash.core.data.maps.places.RecentPlacesRepository
 import ke.dash.core.data.maps.places.SavedPlacesRepository
 import ke.dash.core.data.profile.ProfilePhotoRepository
+import ke.dash.core.data.profile.ProfileRepository
+import ke.dash.core.data.profile.SaveResult
+import ke.dash.core.data.profile.UserProfile
 import ke.dash.core.data.safety.EmergencyContactsRepository
 import ke.dash.core.model.EmergencyContact
 import ke.dash.core.model.SavedKind
@@ -23,6 +26,7 @@ import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
 import org.junit.After
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -66,10 +70,21 @@ class AccountViewModelTest {
     private class FakePhoto : ProfilePhotoRepository {
         override val photo = MutableStateFlow<android.graphics.Bitmap?>(null)
         var removed = false
+        var clearedLocally = false
         override suspend fun load() = Unit
         override suspend fun set(uri: android.net.Uri) = true
         override suspend fun remove() { removed = true }
+        override suspend fun clearLocal() { clearedLocally = true }
     }
+
+    private class FakeProfiles : ProfileRepository {
+        override val profile = MutableStateFlow<UserProfile?>(UserProfile(fullName = "Wanjiku Kamau"))
+        override suspend fun refresh() = true
+        override suspend fun setName(name: String) = SaveResult.Saved
+        override suspend fun clearLocal() { profile.value = null }
+    }
+
+    private val profiles = FakeProfiles()
 
     private val photo = FakePhoto()
     private val recent = FakeRecent()
@@ -78,12 +93,15 @@ class AccountViewModelTest {
     @After fun tearDown() = Dispatchers.resetMain()
 
     @Test fun signOutDelegates() = runTest(dispatcher) {
-        AccountViewModel(auth, recent, savedPlaces, contacts, photo).signOut()
+        AccountViewModel(auth, recent, savedPlaces, contacts, photo, profiles).signOut()
         advanceUntilIdle()
         assertFalse(auth.isSignedIn.value)
         assertTrue(recent.recent.value.isEmpty())
         assertTrue(savedPlaces.saved.value.isEmpty())
         assertTrue(contacts.contacts.value.isEmpty())
-        assertTrue(photo.removed)
+        // Sign-out forgets the photo and name on this phone only; the account keeps them.
+        assertTrue(photo.clearedLocally)
+        assertFalse(photo.removed)
+        assertEquals(null, profiles.profile.value)
     }
 }

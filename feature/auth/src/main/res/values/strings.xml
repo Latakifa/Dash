@@ -17,4 +17,17 @@
     <string name="auth_otp_change_number">Change number</string>
     <string name="auth_otp_verifying">Checking code…</string>
     <string name="auth_otp_dev_hint">Test mode: %1$s</string>
+    <!-- Profile setup, after the first sign-in -->
+    <string name="profile_setup_title">What should riders call you?</string>
+    <string name="profile_setup_body">Your rider sees your first name and photo when they come to pick you up.</string>
+    <string name="profile_setup_add_photo">Add a photo</string>
+    <string name="profile_setup_change_photo">Change photo</string>
+    <string name="profile_setup_optional">Optional</string>
+    <string name="profile_setup_photo_desc">Your profile photo</string>
+    <string name="profile_setup_name_label">Your name</string>
+    <string name="profile_setup_name_placeholder">e.g. Wanjiku Kamau</string>
+    <string name="profile_setup_name_hint">First and last name, as people know you.</string>
+    <string name="profile_setup_error_name">Enter your name in letters (2 to 60).</string>
+    <string name="profile_setup_error_photo">That picture couldn\'t be opened. Try another.</string>
+    <string name="profile_setup_later">You can change these later in Account › Settings.</string>
 </resources>

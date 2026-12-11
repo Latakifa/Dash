@@ -113,9 +113,15 @@
     <string name="settings_version">App version</string>
     <string name="settings_profile">Profile</string>
     <string name="profile_photo">Profile photo</string>
-    <string name="profile_photo_body">Helps your rider spot you at pickup. Kept on this phone until Dash is live.</string>
+    <string name="profile_photo_body">Helps your rider spot you at pickup.</string>
     <string name="profile_photo_add">Add photo</string>
     <string name="profile_photo_change">Change photo</string>
     <string name="profile_photo_remove">Remove</string>
     <string name="profile_photo_failed">Couldn\'t use that picture. Try another one.</string>
+    <string name="settings_name">Name</string>
+    <string name="settings_name_missing">Add your name</string>
+    <string name="settings_name_title">Your name</string>
+    <string name="settings_name_invalid">Enter your name in letters (2 to 60).</string>
+    <string name="settings_name_network">Couldn\'t save. Check your connection and try again.</string>
+    <string name="settings_save">Save</string>
 </resources>

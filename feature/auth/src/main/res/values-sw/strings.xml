@@ -16,4 +16,17 @@
     <string name="auth_otp_change_number">Badilisha nambari</string>
     <string name="auth_otp_verifying">Tunakagua msimbo…</string>
     <string name="auth_otp_dev_hint">Hali ya majaribio: %1$s</string>
+    <!-- Kuweka wasifu, baada ya kuingia mara ya kwanza -->
+    <string name="profile_setup_title">Mwendeshaji akuite nani?</string>
+    <string name="profile_setup_body">Mwendeshaji wako ataona jina lako la kwanza na picha yako akija kukuchukua.</string>
+    <string name="profile_setup_add_photo">Weka picha</string>
+    <string name="profile_setup_change_photo">Badilisha picha</string>
+    <string name="profile_setup_optional">Si lazima</string>
+    <string name="profile_setup_photo_desc">Picha yako ya wasifu</string>
+    <string name="profile_setup_name_label">Jina lako</string>
+    <string name="profile_setup_name_placeholder">mf. Wanjiku Kamau</string>
+    <string name="profile_setup_name_hint">Jina la kwanza na la mwisho, jinsi watu wanavyokujua.</string>
+    <string name="profile_setup_error_name">Andika jina lako kwa herufi (2 hadi 60).</string>
+    <string name="profile_setup_error_photo">Picha hiyo haikufunguka. Jaribu nyingine.</string>
+    <string name="profile_setup_later">Unaweza kubadilisha haya baadaye kwenye Akaunti › Mipangilio.</string>
 </resources>
