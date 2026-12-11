@@ -75,6 +75,7 @@ import androidx.compose.ui.unit.sp
 import androidx.core.net.toUri
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import ke.dash.core.data.trip.BodaFare
 import ke.dash.core.designsystem.icon.DashIcons
 import ke.dash.core.designsystem.theme.DashBrand
 import ke.dash.core.designsystem.theme.brandPanel
@@ -341,13 +342,15 @@ private fun RiderCard(rider: Rider) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(rider.name, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.width(6.dp))
-                Icon(Icons.Filled.Star, contentDescription = null, tint = StarGold, modifier = Modifier.size(16.dp))
-                Text(
-                    "%.1f".format(rider.rating),
-                    style = MaterialTheme.typography.labelLarge,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.semantics { contentDescription = "Rated %.1f".format(rider.rating) },
-                )
+                rider.rating?.let { rating ->
+                    Icon(Icons.Filled.Star, contentDescription = null, tint = StarGold, modifier = Modifier.size(16.dp))
+                    Text(
+                        "%.1f".format(rating),
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.semantics { contentDescription = "Rated %.1f".format(rating) },
+                    )
+                }
             }
             Text(rider.bike, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }

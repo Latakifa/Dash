@@ -6,7 +6,11 @@ import dagger.hilt.android.lifecycle.HiltViewModel
 import ke.dash.core.data.location.LocationRepository
 import ke.dash.core.data.maps.places.RecentPlacesRepository
 import ke.dash.core.data.maps.places.SavedPlacesRepository
+import ke.dash.core.data.trip.BodaFare
+import ke.dash.core.data.trip.FareQuote
+import ke.dash.core.data.trip.FareQuotes
 import ke.dash.core.data.trip.TripRepository
+import ke.dash.core.maps.DashMapState
 import ke.dash.core.maps.Geocoder
 import ke.dash.core.maps.PlaceSearch
 import ke.dash.core.maps.RouteService
@@ -41,6 +45,8 @@ class BookingViewModel @Inject constructor(
     private val recentPlaces: RecentPlacesRepository,
     private val tripRepository: TripRepository,
     private val savedPlaces: SavedPlacesRepository,
+    /** The server's price with the Dash backend; BodaFare on the phone without it. */
+    private val fareQuotes: FareQuotes,
 ) : ViewModel() {
 
     private val _state = MutableStateFlow(BookingUiState())
@@ -321,7 +327,7 @@ class BookingViewModel @Inject constructor(
                 ),
             )
         }
-        loadRoute(origin, place.location)
+        loadRoute(pickup, place)
     }
 
     /** "Try again" after a failed route. */
@@ -330,39 +336,55 @@ class BookingViewModel @Inject constructor(
         selectDestination(destination)
     }
 
-    private fun loadRoute(origin: GeoPoint, destination: GeoPoint) {
+    /** Draws the road route, then asks for the price (the server's, with the Dash backend). */
+    private fun loadRoute(pickup: Place, destination: Place) {
         routeJob?.cancel()
         routeJob = viewModelScope.launch {
             val route = try {
-                routeService.route(origin, destination)
+                routeService.route(pickup.location, destination.location)
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
                 null
             }
-            _state.update { it.withRoute(route) }
+            if (route == null) {
+                _state.update { it.withRoute(null, null) }
+                return@launch
+            }
+            _state.update { it.copy(map = it.map.showing(route)) }
+            val quote = try {
+                fareQuotes.quote(pickup, destination, route)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                FareQuote.Unavailable
+            }
+            _state.update { it.withRoute(route, quote) }
         }
     }
 
-    private fun BookingUiState.withRoute(route: Route?): BookingUiState {
-        if (route == null) {
+    private fun BookingUiState.withRoute(route: Route?, quote: FareQuote?): BookingUiState {
+        if (route == null || quote == null || quote is FareQuote.Unavailable || quote is FareQuote.OutsideArea) {
             return copy(route = null, routeStatus = RouteStatus.Failed, map = map.copy(route = null))
         }
-        val tooFar = BodaFare.isTooFar(route.distanceMeters)
+        // The server's road route when it sent one: that's the distance the fare is for.
+        val shown = (quote as? FareQuote.Ready)?.route ?: route
         return copy(
-            route = route,
-            routeStatus = if (tooFar) RouteStatus.TooFar else RouteStatus.Ready,
-            distanceKm = route.distanceMeters / 1000.0,
-            etaMinutes = BodaFare.etaMinutes(route.durationSeconds),
-            fareKes = if (tooFar) null else BodaFare.quoteKes(route.distanceMeters, route.durationSeconds),
-            map = map.copy(
-                route = route,
-                camera = midpoint(route.origin, route.destination),
-                zoom = zoomFor(route.distanceMeters),
-                cameraRequestId = map.cameraRequestId + 1,
-            ),
+            route = shown,
+            routeStatus = if (quote is FareQuote.TooFar) RouteStatus.TooFar else RouteStatus.Ready,
+            distanceKm = shown.distanceMeters / 1000.0,
+            etaMinutes = BodaFare.etaMinutes(shown.durationSeconds),
+            fareKes = (quote as? FareQuote.Ready)?.fareKes,
+            map = if (shown === route) map else map.showing(shown),
         )
     }
+
+    private fun DashMapState.showing(route: Route) = copy(
+        route = route,
+        camera = midpoint(route.origin, route.destination),
+        zoom = zoomFor(route.distanceMeters),
+        cameraRequestId = cameraRequestId + 1,
+    )
 
     fun clearDestination() {
         routeJob?.cancel()

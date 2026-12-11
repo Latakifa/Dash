@@ -1,4 +1,4 @@
-package ke.dash.feature.booking
+package ke.dash.core.data.trip
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

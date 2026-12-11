@@ -17,3 +17,4 @@ $P -d dash_test -f seed.sql
 # The tests print expected errors (refused actions); read the output against the \echo headings.
 psql -q -d dash_test -f tests/flow_test.sql
 psql -q -d dash_test -f tests/flow_test_2.sql
+psql -q -d dash_test -f tests/customer_reads_test.sql

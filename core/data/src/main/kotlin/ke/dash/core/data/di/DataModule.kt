@@ -43,7 +43,16 @@ import ke.dash.core.data.profile.LocalProfileRepository
 import ke.dash.core.data.profile.ProfileRepository
 import ke.dash.core.data.profile.FileProfilePhoto
 import ke.dash.core.data.profile.ProfilePhotoRepository
+import ke.dash.core.data.supabase.RestTripsApi
+import ke.dash.core.data.supabase.SupabaseTripRepository
+import ke.dash.core.data.supabase.TripsApi
+import ke.dash.core.data.supabase.realtime.RealtimeChannels
+import ke.dash.core.data.supabase.realtime.SupabaseRealtime
+import ke.dash.core.data.trip.ClosedTrips
 import ke.dash.core.data.trip.FakeTripRepository
+import ke.dash.core.data.trip.FareQuotes
+import ke.dash.core.data.trip.LocalFareQuotes
+import ke.dash.core.data.trip.PrefsClosedTrips
 import ke.dash.core.data.trip.TripRepository
 import ke.dash.core.maps.Geocoder
 import ke.dash.core.maps.PlaceSearch
@@ -64,6 +73,9 @@ abstract class DataBindings {
     @Binds abstract fun supabaseAuthApi(impl: HttpSupabaseAuthApi): SupabaseAuthApi
     /** Only used by the Supabase classes, which exist only when Supabase is set up. */
     @Binds abstract fun sessionProvider(impl: SupabaseAuthRepository): SessionProvider
+    @Binds abstract fun tripsApi(impl: RestTripsApi): TripsApi
+    @Binds abstract fun realtimeChannels(impl: SupabaseRealtime): RealtimeChannels
+    @Binds abstract fun closedTrips(impl: PrefsClosedTrips): ClosedTrips
 
     @Binds abstract fun tokenStore(impl: EncryptedTokenStore): TokenStore
     @Binds abstract fun tokenCipher(impl: TinkTokenCipher): TokenCipher
@@ -75,9 +87,6 @@ abstract class DataBindings {
     @Binds abstract fun recentPlaces(impl: DataStoreRecentPlaces): RecentPlacesRepository
     @Binds abstract fun savedPlaces(impl: DataStoreSavedPlaces): SavedPlacesRepository
     @Binds abstract fun emergencyContacts(impl: DataStoreEmergencyContacts): EmergencyContactsRepository
-
-    // Swap for the real implementation once the backend exists.
-    @Binds abstract fun tripRepository(impl: FakeTripRepository): TripRepository
 }
 
 @Module
@@ -105,6 +114,16 @@ object DataProviders {
     @Provides @Singleton
     fun profilePhoto(synced: Provider<SyncedProfilePhoto>, local: Provider<FileProfilePhoto>): ProfilePhotoRepository =
         if (SupabaseConfig.fromBuildConfig == null) local.get() else synced.get()
+
+    /** Real rides on the Dash backend when Supabase is set up; the simulated ride otherwise. */
+    @Provides @Singleton
+    fun tripRepository(supabase: Provider<SupabaseTripRepository>, fake: Provider<FakeTripRepository>): TripRepository =
+        if (SupabaseConfig.fromBuildConfig == null) fake.get() else supabase.get()
+
+    /** Fares priced by the server when Supabase is set up; on the phone otherwise. */
+    @Provides @Singleton
+    fun fareQuotes(supabase: Provider<SupabaseTripRepository>, local: Provider<LocalFareQuotes>): FareQuotes =
+        if (SupabaseConfig.fromBuildConfig == null) local.get() else supabase.get()
 
     @Provides @Singleton
     fun sessionDataStore(@ApplicationContext context: Context): DataStore<Preferences> =

@@ -42,7 +42,8 @@ enum class TripStatus {
 data class Rider(
     val id: String,
     val name: String,
-    val rating: Double,
+    /** Average stars; null for a new rider with no ratings yet. */
+    val rating: Double?,
     val bike: String,
     val plate: String,
     /** Null until riders' numbers can be shared through the service (masked calling). */

@@ -70,6 +70,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import ke.dash.core.data.trip.BodaFare
 import ke.dash.core.designsystem.icon.DashIcons
 import ke.dash.core.designsystem.theme.isDark
 import ke.dash.core.designsystem.theme.raisedSurface

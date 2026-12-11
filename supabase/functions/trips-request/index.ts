@@ -116,5 +116,22 @@ Deno.serve(async (req) => {
     p_payment_method: paymentMethod,
   });
   if (error) return dbError(error);
+  startTestRider((data as { trip?: { id?: string } })?.trip?.id);
   return json(201, { ...data, polyline: r.polyline });
 });
+
+/**
+ * dash-dev only: hands a new trip to the pretend rider (functions/dev-rider) when the
+ * DEV_RIDER_BOT secret is "on". Never set that secret on the production project.
+ */
+function startTestRider(tripId: string | undefined) {
+  if (Deno.env.get("DEV_RIDER_BOT") !== "on" || !tripId) return;
+  const key = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
+  EdgeRuntime.waitUntil(
+    fetch(`${Deno.env.get("SUPABASE_URL")}/functions/v1/dev-rider`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ trip_id: tripId }),
+    }).then((res) => res.body?.cancel()).catch((e) => console.error("dev-rider not started", String(e))),
+  );
+}

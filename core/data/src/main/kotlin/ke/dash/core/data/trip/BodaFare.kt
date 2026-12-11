@@ -1,11 +1,12 @@
-package ke.dash.feature.booking
+package ke.dash.core.data.trip
 
 import kotlin.math.max
 import kotlin.math.roundToInt
 
 /**
- * Upfront boda fare from the road route (blueprint formula). The numbers are placeholders until
- * pricing is set in the admin panel; the backend will own them then.
+ * Upfront boda fare from the road route (blueprint formula), used when the app runs without the
+ * Dash backend. With Supabase the server prices every ride (quote_fare); its placeholder rule
+ * uses these same numbers until pricing is set in the admin panel.
  *
  * fare = max(MINIMUM, BASE + PER_KM × km + PER_MIN × min), rounded to the nearest KES 10.
  */

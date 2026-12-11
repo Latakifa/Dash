@@ -7,6 +7,7 @@ import ke.dash.core.data.maps.places.RecentPlacesRepository
 import ke.dash.core.data.maps.places.SavedPlacesRepository
 import ke.dash.core.model.SavedKind
 import ke.dash.core.model.SavedPlace
+import ke.dash.core.data.trip.LocalFareQuotes
 import ke.dash.core.data.trip.TripRepository
 import ke.dash.core.model.PaymentMethod
 import ke.dash.core.model.Trip
@@ -100,7 +101,7 @@ class BookingViewModelTest {
 
     @Before fun setUp() {
         Dispatchers.setMain(dispatcher)
-        vm = BookingViewModel(FakeSearch(listOf(kenol, hospital)), FakeGeocoder(), routes, location, recent, trips, savedPlaces)
+        vm = BookingViewModel(FakeSearch(listOf(kenol, hospital)), FakeGeocoder(), routes, location, recent, trips, savedPlaces, LocalFareQuotes())
     }
 
     @After fun tearDown() = Dispatchers.resetMain()

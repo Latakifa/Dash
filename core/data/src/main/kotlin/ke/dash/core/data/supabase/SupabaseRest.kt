@@ -34,6 +34,10 @@ class SupabaseRest internal constructor(
     suspend fun rpc(function: String, args: JsonObject): ApiResult =
         text(url("rest/v1/rpc/$function")) { post(args.toString().toRequestBody(JSON)) }
 
+    /** POST /functions/v1/<name>: one of the Edge Functions in supabase/functions. */
+    suspend fun function(name: String, body: JsonObject): ApiResult =
+        text(url("functions/v1/$name")) { post(body.toString().toRequestBody(JSON)) }
+
     /** GET /rest/v1/<table>?…: rows the person may read. */
     suspend fun select(table: String, query: Map<String, String>): ApiResult {
         val url = url("rest/v1/$table").newBuilder()
